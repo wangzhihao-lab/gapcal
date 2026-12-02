@@ -27,7 +27,7 @@ cd gapcal
 | `cloud_status/` | The job lists that produced the outputs read by the tables (one shell command per line). |
 | `splits/` | The deployment splits used in the paper, with checksum lists (`*_SHA256SUMS.txt`). |
 | `evidence/` | Summary tables of the experiments (CSV), which the table and figure scripts read; among them the selection table and the predictions written before the confirmation runs, with their checksums. `evidence/E23_timestamps/` and `evidence/E31_timestamps/` hold the time-stamp tokens of the second and third frozen records. |
-| `paper/figures/` | Figure scripts; `paper/figures/data/` holds the data behind Fig. 1 and the coverage figures (Fig. 4 and Fig. S3). |
+| `paper/figures/` | Figure scripts; `paper/figures/data/` holds the data behind Fig. 1 and the coverage figures (Figs. S3 and S4). |
 | `paper/tables/` | Generated LaTeX tables and the CSV files behind them, and the copies of eleven of them as the paper prints them (written by `code/paper_tables_printed.py`; see `REPRODUCE.md`). |
 | `DATA.md` | The data sets: source, licence, download and cleaning scripts, sha256 of the cleaned files. |
 | `REPRODUCE.md` | The script and command behind every table and figure, the names of the methods in the outputs, and the job lists of the experiments. |
@@ -59,7 +59,7 @@ python3.12 -m venv .venv
 
 The job lists call `.venv/bin/python`, so keep the environment in `.venv`. The figure scripts also need matplotlib,
 which is not part of the lock file; their docstrings show how they were run with `uv run --with matplotlib`. The two
-map figures (Fig. 1 and Fig. 4) also need geopandas (`--with geopandas`) and the boundary files below.
+map figures (Fig. 1 and Fig. S3) also need geopandas (`--with geopandas`) and the boundary files below.
 
 ## Data
 
@@ -71,7 +71,7 @@ from the authors on request. The summary tables computed from them are in `evide
 
 ## Map boundaries
 
-The maps of Fig. 1 (country borders) and Fig. 4 (state and country borders) are drawn from two public-domain boundary
+The maps of Fig. 1 (country borders) and Fig. S3 (state and country borders) are drawn from two public-domain boundary
 files, which are not part of this repository. The figure scripts read them from the zip archives under
 `external/geo/`:
 
