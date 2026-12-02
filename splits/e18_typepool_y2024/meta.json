@@ -1,0 +1,246 @@
+{
+ "design": "E18 type pool (post-hoc, after the E17 confirmation)",
+ "pool_rule": "type pool: full = the masks of the base full pool whose type is TYPE_OF_SCHEME[hold-out scheme] (cluster->cluster, isolated->isolated, random->random), in base order, fields subset alongside; T, f, K, xm copied from the base; nothing redrawn",
+ "type_of_scheme": {
+  "cluster": "cluster",
+  "isolated": "isolated",
+  "random": "random"
+ },
+ "mask_types": [
+  "random",
+  "cluster",
+  "disc",
+  "isolated",
+  "small"
+ ],
+ "min_masks": 5,
+ "expected_per_type": 50,
+ "n_off_expected": 0,
+ "off_expected": [],
+ "base_splits_dir": "splits/e17_conf_y2024_synth",
+ "out_dir": "splits/e18_typepool_y2024",
+ "base_files_sha256": {
+  "splits/e17_conf_y2024_synth/splits_aqs_pm25_cluster_0010-0020.npz": "f1f52f63ac6bc1c73cd3cff3f8b79318f757288923c0decd9fd840fd50a93165",
+  "splits/e17_conf_y2024_synth/splits_aqs_pm25_isolated_0010-0020.npz": "1476f5fb3e7fc48faee47f7cc7d2c539efc0fe8d7149f62864b75a39ca4add25"
+ },
+ "code_sha256": {
+  "e18_typepool.py": "09fac0642a9f9ec72c63b78bdfba47f8515eb7da89ab4984feb9c1f717f6b29e",
+  "e12_splits.py": "c4414d61a6d63fea217bf34811d9a8bfa8cae93ac6b841af403c88a6650d9c18",
+  "e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798"
+ },
+ "files": {
+  "splits_aqs_pm25_cluster_0010-0020.npz": {
+   "dataset": "aqs_pm25",
+   "scheme": "cluster",
+   "mask_type": "cluster",
+   "type_code": 1,
+   "n_deploy": 10,
+   "deploy_min": 10,
+   "deploy_max": 19,
+   "base_sha256": "f1f52f63ac6bc1c73cd3cff3f8b79318f757288923c0decd9fd840fd50a93165",
+   "npz_sha256": "748e7a89988924c4e6cfe96d1e408357b1580d778a235a40f69f24d822c9c4a1",
+   "n_masks_min": 50,
+   "n_masks_max": 50,
+   "deployments": [
+    {
+     "deploy": 10,
+     "n_targets": 162,
+     "n_observed": 698,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 7296,
+     "min_context": 445
+    },
+    {
+     "deploy": 11,
+     "n_targets": 151,
+     "n_observed": 709,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 8039,
+     "min_context": 483
+    },
+    {
+     "deploy": 12,
+     "n_targets": 172,
+     "n_observed": 688,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 7755,
+     "min_context": 469
+    },
+    {
+     "deploy": 13,
+     "n_targets": 226,
+     "n_observed": 634,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6678,
+     "min_context": 429
+    },
+    {
+     "deploy": 14,
+     "n_targets": 167,
+     "n_observed": 693,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 7729,
+     "min_context": 462
+    },
+    {
+     "deploy": 15,
+     "n_targets": 231,
+     "n_observed": 629,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6703,
+     "min_context": 420
+    },
+    {
+     "deploy": 16,
+     "n_targets": 226,
+     "n_observed": 634,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6697,
+     "min_context": 425
+    },
+    {
+     "deploy": 17,
+     "n_targets": 172,
+     "n_observed": 688,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 7095,
+     "min_context": 441
+    },
+    {
+     "deploy": 18,
+     "n_targets": 233,
+     "n_observed": 627,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6616,
+     "min_context": 427
+    },
+    {
+     "deploy": 19,
+     "n_targets": 148,
+     "n_observed": 712,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 7155,
+     "min_context": 500
+    }
+   ]
+  },
+  "splits_aqs_pm25_isolated_0010-0020.npz": {
+   "dataset": "aqs_pm25",
+   "scheme": "isolated",
+   "mask_type": "isolated",
+   "type_code": 3,
+   "n_deploy": 10,
+   "deploy_min": 10,
+   "deploy_max": 19,
+   "base_sha256": "1476f5fb3e7fc48faee47f7cc7d2c539efc0fe8d7149f62864b75a39ca4add25",
+   "npz_sha256": "4f598c2ec251c0c394b16b953177a5c6fe3a6694614629b2700ccf090e8a7d6e",
+   "n_masks_min": 50,
+   "n_masks_max": 50,
+   "deployments": [
+    {
+     "deploy": 10,
+     "n_targets": 138,
+     "n_observed": 722,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6295,
+     "min_context": 546
+    },
+    {
+     "deploy": 11,
+     "n_targets": 178,
+     "n_observed": 682,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 5819,
+     "min_context": 512
+    },
+    {
+     "deploy": 12,
+     "n_targets": 184,
+     "n_observed": 676,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 5820,
+     "min_context": 509
+    },
+    {
+     "deploy": 13,
+     "n_targets": 174,
+     "n_observed": 686,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6222,
+     "min_context": 516
+    },
+    {
+     "deploy": 14,
+     "n_targets": 198,
+     "n_observed": 662,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 5651,
+     "min_context": 497
+    },
+    {
+     "deploy": 15,
+     "n_targets": 182,
+     "n_observed": 678,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6062,
+     "min_context": 511
+    },
+    {
+     "deploy": 16,
+     "n_targets": 146,
+     "n_observed": 714,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6390,
+     "min_context": 542
+    },
+    {
+     "deploy": 17,
+     "n_targets": 186,
+     "n_observed": 674,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 5804,
+     "min_context": 506
+    },
+    {
+     "deploy": 18,
+     "n_targets": 152,
+     "n_observed": 708,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 5916,
+     "min_context": 531
+    },
+    {
+     "deploy": 19,
+     "n_targets": 150,
+     "n_observed": 710,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 6532,
+     "min_context": 535
+    }
+   ]
+  }
+ },
+ "created": "2026-11-13T08:16:14+00:00",
+ "command": ".venv/bin/python -I code/e18_typepool.py make-splits --base-splits-dir splits/e17_conf_y2024_synth --out-dir splits/e18_typepool_y2024",
+ "sec_total": 0.09949595900252461
+}

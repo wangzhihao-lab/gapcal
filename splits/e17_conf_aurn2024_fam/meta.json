@@ -1,0 +1,143 @@
+{
+ "design": "plan/E17_design.md section 2.1 (pool rule fam)",
+ "pool_rule": "fam: Gamma_adm(T) = the other kept administrative units of the same dataset (e13_admin.admin_units, ADMIN_RULES), one mask per unit = all its sensors, in unit order; stored with type label 'cluster' (MASK_TYPES code 1), within = 0..n-1, fracs = |M| / |O|, n_clusters = -1; xm copied from the base",
+ "type_label_note": "every 'full' mask is stored with type 'cluster' only because downstream code knows only MASK_TYPES; it is one whole other administrative unit, not a k-means cluster",
+ "k_context_min": 6,
+ "data_dir": "data_e17/aurn2024",
+ "base_splits_dir": "splits/e17_conf_aurn2024_admin",
+ "inputs_sha256": {
+  "splits/e17_conf_aurn2024_admin/admin_units.csv": "486e088b0f93569623dd9be68f35dbf78f6dbfa7fda8c7f3da9c6d4ed4646499",
+  "splits/e17_conf_aurn2024_admin/splits_aurn_pm25_cluster_1000-1012.npz": "534136b1d9e6d8e9ed9d4bcabcf299de4848286917fa0252ecc5cf3ce3c3ba91",
+  "data_e17/aurn2024/clean/aurn_pm25.npz": "c7aacc6dfb663be2920d345373a8bfd428e1cee5de48b6f104ed2f556797bad5"
+ },
+ "code_sha256": {
+  "e17_fampool.py": "6b07798e25d621cf4117136376937c571624ffdcce765961cf0c88f9e2f70489",
+  "e13_admin.py": "9c27278a53158233e6f29e7d822e93054a2d1d9c5f9498c75eb7a6aa006cd962",
+  "e12_splits.py": "c4414d61a6d63fea217bf34811d9a8bfa8cae93ac6b841af403c88a6650d9c18",
+  "e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798"
+ },
+ "admin_units_csv_sha256": "486e088b0f93569623dd9be68f35dbf78f6dbfa7fda8c7f3da9c6d4ed4646499",
+ "datasets": {
+  "aurn_pm25": {
+   "n_kept": 12,
+   "deploy_start": 1000,
+   "deploy_end": 1012,
+   "npz": "splits_aurn_pm25_cluster_1000-1012.npz",
+   "npz_sha256": "d7220e3c1c8876373b4ad05100ec92038bf14be63af0e391e732212cd13ee1ba",
+   "base_npz_sha256": "534136b1d9e6d8e9ed9d4bcabcf299de4848286917fa0252ecc5cf3ce3c3ba91",
+   "deployments": [
+    {
+     "deploy": 1000,
+     "unit_id": "Central Scotland",
+     "n_targets": 6,
+     "n_observed": 100,
+     "n_masks": 11,
+     "n_pseudo_units": 97,
+     "min_context": 87
+    },
+    {
+     "deploy": 1001,
+     "unit_id": "East Midlands",
+     "n_targets": 9,
+     "n_observed": 97,
+     "n_masks": 11,
+     "n_pseudo_units": 94,
+     "min_context": 84
+    },
+    {
+     "deploy": 1002,
+     "unit_id": "Eastern",
+     "n_targets": 10,
+     "n_observed": 96,
+     "n_masks": 11,
+     "n_pseudo_units": 93,
+     "min_context": 83
+    },
+    {
+     "deploy": 1003,
+     "unit_id": "Greater London",
+     "n_targets": 8,
+     "n_observed": 98,
+     "n_masks": 11,
+     "n_pseudo_units": 95,
+     "min_context": 85
+    },
+    {
+     "deploy": 1004,
+     "unit_id": "North East",
+     "n_targets": 6,
+     "n_observed": 100,
+     "n_masks": 11,
+     "n_pseudo_units": 97,
+     "min_context": 87
+    },
+    {
+     "deploy": 1005,
+     "unit_id": "North West & Merseyside",
+     "n_targets": 12,
+     "n_observed": 94,
+     "n_masks": 11,
+     "n_pseudo_units": 91,
+     "min_context": 81
+    },
+    {
+     "deploy": 1006,
+     "unit_id": "Northern Ireland",
+     "n_targets": 3,
+     "n_observed": 103,
+     "n_masks": 11,
+     "n_pseudo_units": 100,
+     "min_context": 90
+    },
+    {
+     "deploy": 1007,
+     "unit_id": "South East",
+     "n_targets": 13,
+     "n_observed": 93,
+     "n_masks": 11,
+     "n_pseudo_units": 90,
+     "min_context": 81
+    },
+    {
+     "deploy": 1008,
+     "unit_id": "South Wales",
+     "n_targets": 6,
+     "n_observed": 100,
+     "n_masks": 11,
+     "n_pseudo_units": 97,
+     "min_context": 87
+    },
+    {
+     "deploy": 1009,
+     "unit_id": "South West",
+     "n_targets": 10,
+     "n_observed": 96,
+     "n_masks": 11,
+     "n_pseudo_units": 93,
+     "min_context": 83
+    },
+    {
+     "deploy": 1010,
+     "unit_id": "West Midlands",
+     "n_targets": 8,
+     "n_observed": 98,
+     "n_masks": 11,
+     "n_pseudo_units": 95,
+     "min_context": 85
+    },
+    {
+     "deploy": 1011,
+     "unit_id": "Yorkshire & Humberside",
+     "n_targets": 12,
+     "n_observed": 94,
+     "n_masks": 11,
+     "n_pseudo_units": 91,
+     "min_context": 81
+    }
+   ]
+  }
+ },
+ "created": "2026-11-12T14:08:42+00:00",
+ "command": "/Users/wangzhihao/Developer/TKDE/TKDE1/.venv/bin/python -I code/e17_fampool.py make-splits --data-dir data_e17/aurn2024 --base-splits-dir splits/e17_conf_aurn2024_admin --out-dir splits/e17_conf_aurn2024_fam --datasets aurn_pm25",
+ "sec_total": 0.028688291989965364
+}

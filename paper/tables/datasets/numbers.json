@@ -1,0 +1,180 @@
+{
+ "generated": "Generated 2026-11-12T02:05:59-08:00 by: code/paper_datasets.py build --data-dir data/clean --splits-dir splits/cloud_c9i_20261111 --admin-dir splits/admin_20261111 --out-dir paper/tables/datasets",
+ "numbers": {
+  "aqi437_nn_median_km": {
+   "value": 5.963855345943604,
+   "definition": "AQI-437, all 437 stations: median of the great-circle distance to the nearest other station",
+   "reference": "paper/figures/out/fig1_motivation.log: 5.96 km"
+  },
+  "aqi437_city_gap_median_km": {
+   "value": 45.632832862527266,
+   "definition": "AQI-437, the 40 leave-one-city-out deployments: per deployment the median over the city's stations of the distance to the nearest remaining station, then the median over the 40",
+   "n_deploy": 40
+  },
+  "aqi437_admin_share_sparse_pooled": {
+   "value": 0.8106235565819861,
+   "definition": "AQI-437 administrative hold-out, all 433 targets of the 40 deployments pooled: share whose distance to the nearest observed sensor exceeds (strictly) the 0.9 quantile (np.quantile, linear) of the leave-one-out NN distances of the observed sensors of the same deployment",
+   "per_deploy_median": 1.0,
+   "reference_E13_10_3": 0.81,
+   "diff_pp": 0.062355658198609554
+  },
+  "aqs_pm25_admin_share_sparse_pooled": {
+   "value": 0.643603133159269,
+   "definition": "AQS administrative hold-out, all 766 targets of the 44 deployments pooled: share whose distance to the nearest observed sensor exceeds (strictly) the 0.9 quantile (np.quantile, linear) of the leave-one-out NN distances of the observed sensors of the same deployment",
+   "per_deploy_median": 0.6396103896103896,
+   "reference_E13_10_3": 0.64,
+   "diff_pp": 0.36031331592689675
+  },
+  "aurn_pm25_admin_share_sparse_pooled": {
+   "value": 0.5052631578947369,
+   "definition": "AURN administrative hold-out, all 95 targets of the 12 deployments pooled: share whose distance to the nearest observed sensor exceeds (strictly) the 0.9 quantile (np.quantile, linear) of the leave-one-out NN distances of the observed sensors of the same deployment",
+   "per_deploy_median": 0.5416666666666667,
+   "reference_E13_10_3": 0.51,
+   "diff_pp": -0.47368421052631504
+  },
+  "ratio_aqi36_random": {
+   "value": 1.0486954656296115,
+   "definition": "AQI-36, random hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 8.38279933587439,
+   "median_over_deploys_loo_nn_km": 7.306109201497419
+  },
+  "ratio_aqi36_cluster": {
+   "value": 3.279565126976353,
+   "definition": "AQI-36, cluster hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 21.643400608893813,
+   "median_over_deploys_loo_nn_km": 6.780717512823285
+  },
+  "ratio_aqi36_isolated": {
+   "value": 2.886675606909106,
+   "definition": "AQI-36, isolated hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 16.82785849854737,
+   "median_over_deploys_loo_nn_km": 6.417335542596747
+  },
+  "ratio_aqi437_random": {
+   "value": 0.9076699402327313,
+   "definition": "AQI-437, random hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 6.467039372895027,
+   "median_over_deploys_loo_nn_km": 6.968622946396557
+  },
+  "ratio_aqi437_cluster": {
+   "value": 16.061715326729704,
+   "definition": "AQI-437, cluster hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 97.35795105835126,
+   "median_over_deploys_loo_nn_km": 6.19139399038035
+  },
+  "ratio_aqi437_isolated": {
+   "value": 4.791317891502216,
+   "definition": "AQI-437, isolated hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 19.76646067007266,
+   "median_over_deploys_loo_nn_km": 4.123103390425842
+  },
+  "ratio_aqi437_admin": {
+   "value": 8.027685650504203,
+   "definition": "AQI-437, admin hold-out, 40 deployments 1000-1039: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 45.632832862527266,
+   "median_over_deploys_loo_nn_km": 5.963855345943604
+  },
+  "ratio_aqs_pm25_random": {
+   "value": 1.0486290671515943,
+   "definition": "AQS, random hold-out, 20 deployments 10-29: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 29.953682098316513,
+   "median_over_deploys_loo_nn_km": 28.57300616439067
+  },
+  "ratio_aqs_pm25_cluster": {
+   "value": 11.358106941200177,
+   "definition": "AQS, cluster hold-out, 20 deployments 10-29: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 299.6330764740279,
+   "median_over_deploys_loo_nn_km": 24.87255992915788
+  },
+  "ratio_aqs_pm25_isolated": {
+   "value": 4.042984355527986,
+   "definition": "AQS, isolated hold-out, 20 deployments 10-29: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 76.52502200424968,
+   "median_over_deploys_loo_nn_km": 18.770787699743178
+  },
+  "ratio_aqs_pm25_admin": {
+   "value": 4.629311357117244,
+   "definition": "AQS, admin hold-out, 44 deployments 1000-1043: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 118.27110905345873,
+   "median_over_deploys_loo_nn_km": 25.647771785146865
+  },
+  "ratio_aurn_pm25_random": {
+   "value": 1.1289193836794849,
+   "definition": "AURN, random hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 16.907482636134972,
+   "median_over_deploys_loo_nn_km": 16.685858745900344
+  },
+  "ratio_aurn_pm25_cluster": {
+   "value": 5.124775985725842,
+   "definition": "AURN, cluster hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 68.98380867423826,
+   "median_over_deploys_loo_nn_km": 13.188418727934156
+  },
+  "ratio_aurn_pm25_isolated": {
+   "value": 3.919768548301884,
+   "definition": "AURN, isolated hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 39.58502567010514,
+   "median_over_deploys_loo_nn_km": 10.23636858405731
+  },
+  "ratio_aurn_pm25_admin": {
+   "value": 3.324222030297935,
+   "definition": "AURN, admin hold-out, 12 deployments 1000-1011: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 47.77358864120424,
+   "median_over_deploys_loo_nn_km": 13.425355717673796
+  },
+  "ratio_nrel_al_random": {
+   "value": 1.0101513280032481,
+   "definition": "NREL-AL, random hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 9.52126476948697,
+   "median_over_deploys_loo_nn_km": 9.404076959138115
+  },
+  "ratio_nrel_al_cluster": {
+   "value": 6.165754892209344,
+   "definition": "NREL-AL, cluster hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 57.302531015440046,
+   "median_over_deploys_loo_nn_km": 9.296426515646274
+  },
+  "ratio_nrel_al_isolated": {
+   "value": 1.1971346844572823,
+   "definition": "NREL-AL, isolated hold-out, 50 deployments 30-79: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 11.119508023353307,
+   "median_over_deploys_loo_nn_km": 9.288435267744585
+  },
+  "ratio_metr_la_random": {
+   "value": 0.948677930083856,
+   "definition": "METR-LA, random hold-out, 50 deployments 20-69: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 0.18123845816095482,
+   "median_over_deploys_loo_nn_km": 0.18796811194501642
+  },
+  "ratio_metr_la_cluster": {
+   "value": 22.557266726697854,
+   "definition": "METR-LA, cluster hold-out, 50 deployments 20-69: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 2.3617325692290247,
+   "median_over_deploys_loo_nn_km": 0.10073474577845115
+  },
+  "ratio_metr_la_isolated": {
+   "value": 16.086034069187633,
+   "definition": "METR-LA, isolated hold-out, 50 deployments 20-69: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 0.53310190465755,
+   "median_over_deploys_loo_nn_km": 0.031900368303431396
+  },
+  "ratio_pems_bay_random": {
+   "value": 1.115235977012815,
+   "definition": "PEMS-BAY, random hold-out, 50 deployments 20-69: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 0.08968559451186792,
+   "median_over_deploys_loo_nn_km": 0.06977490550968396
+  },
+  "ratio_pems_bay_cluster": {
+   "value": 69.14812580025315,
+   "definition": "PEMS-BAY, cluster hold-out, 50 deployments 20-69: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 2.6763104508130224,
+   "median_over_deploys_loo_nn_km": 0.03910643400554595
+  },
+  "ratio_pems_bay_isolated": {
+   "value": 9.763986308915923,
+   "definition": "PEMS-BAY, isolated hold-out, 50 deployments 20-69: per deployment (median over targets of the distance to the nearest observed sensor) / (median over observed sensors of the leave-one-out NN distance), then the median over deployments",
+   "median_over_deploys_tgt_nn_km": 0.27835177365449654,
+   "median_over_deploys_loo_nn_km": 0.028404969740767734
+  }
+ }
+}

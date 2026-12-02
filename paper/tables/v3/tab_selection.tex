@@ -1,0 +1,26 @@
+% generated 2026-11-13 07:12:28 by: code/paper_tables_v3b.py build --out-dir paper/tables/v3
+% E17_dev_selection.csv; ratio = candidate / SW interval score (KRG), geometric mean; Mean = three networks weighted equally; first row (bold) = the chosen candidate
+\begin{tabular}{@{}lllrrrrrrcccl@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Min. cov.} & \multicolumn{4}{c}{Ratio to SW} & & & & \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-9}
+Pool & Lower bound & Calibration & Regions & Synthetic & AQI-437 & AQS & AURN & Mean & (a) & (b) & (c) & Admissible \\
+\midrule
+\textbf{regions} & \textbf{none} & \textbf{pooled} & \textbf{90.4} & \textbf{89.6} & \textbf{0.763} & \textbf{0.938} & \textbf{0.957} & \textbf{0.881} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{\checkmark} & \textbf{yes} \\ % 1 fam-f01-global (gam_t_global_f01)
+regions & none & matched & 90.4 & 90.0 & 0.764 & 0.953 & 0.957 & 0.886 & \checkmark & \checkmark & \checkmark & yes \\ % 2 fam-f01-match (gam_t_match_f01)
+regions & 25\% & pooled & 91.9 & 90.0 & 0.780 & 0.948 & 0.953 & 0.890 & \checkmark & \checkmark & \checkmark & yes \\ % 3 fam-o25-global (gam_t_global_o25)
+regions & 25\% & matched & 91.9 & 90.4 & 0.782 & 0.959 & 0.953 & 0.894 & \checkmark & \checkmark & \checkmark & yes \\ % 4 fam-o25-match (gam_t_match_o25)
+regions & 50\% & pooled & 94.1 & 90.8 & 0.855 & 0.989 & 0.979 & 0.939 & \checkmark & \checkmark & \checkmark & yes \\ % 5 fam-o50-global (gam_t_global_o50)
+regions & 50\% & matched & 94.1 & 91.2 & 0.859 & 0.996 & 0.979 & 0.943 & \checkmark & \checkmark & \checkmark & yes \\ % 6 fam-o50-match (gam_t_match_o50)
+regions & 75\% & pooled & 96.3 & 92.6 & 1.079 & 1.084 & 1.076 & 1.080 & \checkmark & \checkmark & $\times$ & no \\ % 7 fam-o75-global (gam_t_global_o75)
+regions & 75\% & matched & 96.3 & 92.9 & 1.089 & 1.087 & 1.076 & 1.084 & \checkmark & \checkmark & $\times$ & no \\ % 8 fam-o75-match (gam_t_match_o75)
+geometric masks & none & pooled & 88.5 & 89.6 & 0.759 & 0.907 & 0.931 & 0.862 & $\times$ & \checkmark & \checkmark & no \\ % 9 geo-f01-global (gam_t_global_f01)
+geometric masks & none & matched & 89.1 & 90.0 & 0.765 & 0.916 & 0.947 & 0.872 & $\times$ & \checkmark & \checkmark & no \\ % 10 geo-f01-match (gam_t_match_f01)
+geometric masks & 25\% & pooled & 90.4 & 90.0 & 0.773 & 0.907 & 0.929 & 0.867 & \checkmark & \checkmark & \checkmark & yes \\ % 11 geo-o25-global (gam_t_global_o25)
+geometric masks & 25\% & matched & 90.4 & 90.4 & 0.779 & 0.918 & 0.944 & 0.877 & \checkmark & \checkmark & \checkmark & yes \\ % 12 geo-o25-match (gam_t_match_o25)
+geometric masks & 50\% & pooled & 92.3 & 90.8 & 0.842 & 0.944 & 0.940 & 0.907 & \checkmark & \checkmark & \checkmark & yes \\ % 13 geo-o50-global (gam_t_global_o50)
+geometric masks & 50\% & matched & 92.3 & 91.2 & 0.853 & 0.958 & 0.956 & 0.921 & \checkmark & \checkmark & \checkmark & yes \\ % 14 geo-o50-match (gam_t_match_o50)
+geometric masks & 75\% & pooled & 94.7 & 92.6 & 1.048 & 1.026 & 0.991 & 1.021 & \checkmark & \checkmark & $\times$ & no \\ % 15 geo-o75-global (gam_t_global_o75)
+geometric masks & 75\% & matched & 94.7 & 92.9 & 1.070 & 1.047 & 1.009 & 1.042 & \checkmark & \checkmark & $\times$ & no \\ % 16 geo-o75-match (gam_t_match_o75)
+\bottomrule
+\end{tabular}

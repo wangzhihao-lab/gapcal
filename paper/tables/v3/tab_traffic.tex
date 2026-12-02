@@ -1,0 +1,26 @@
+% generated 2026-11-13 07:11:02 by: code/paper_tables_v3.py build --out-dir paper/tables/v3
+\begin{tabular}{@{}l*{12}{r}@{}}
+\toprule
+ & \multicolumn{6}{c}{METR-LA} & \multicolumn{6}{c}{PEMS-BAY} \\
+\cmidrule(lr){2-7} \cmidrule(lr){8-13}
+ & \multicolumn{2}{c}{Random} & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} & \multicolumn{2}{c}{Random} & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11} \cmidrule(lr){12-13}
+Method & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio \\
+\midrule
+Split CP & \textbf{90.3} & 1.32 & 88.2 & 1.19 & \textbf{91.7} & 1.23 & \textbf{90.0} & 1.59 & \textbf{90.0} & 1.38 & 88.8 & 1.56 \\ % scp_b abs
+Split CP (scaled) & \textbf{90.3} & 1.18 & 85.8 & 1.16 & 88.6 & 1.17 & \textbf{89.6} & 1.16 & 88.3 & 1.14 & 89.3 & 1.12 \\ % scp_a norm
+GeoCP & \textbf{90.9} & 1.23 & 86.2 & 1.16 & 89.4 & 1.18 & \textbf{90.1} & 1.54 & \textbf{90.1} & 1.42 & 89.3 & 1.55 \\ % geocp_alg1 abs
+Cluster-aware CP & \textbf{90.3} & 1.24 & 87.1 & 1.19 & \textbf{90.8} & 1.17 & \textbf{90.0} & 1.54 & \textbf{89.5} & 1.41 & 89.0 & 1.53 \\ % clustercp abs
+LSCP-QR$^{\ast}$ & \textbf{90.8} & 0.97 & 84.3 & 1.04 & 88.3 & 1.01 & \textbf{90.4} & 0.94 & 86.8 & 1.01 & 87.2 & 1.04 \\ % lscp_jx abs
+\midrule
+OmniST-M & \textbf{90.4} & 1.33 & 85.5 & 1.21 & \textbf{91.0} & 1.23 & \textbf{89.8} & 1.59 & \textbf{90.5} & 1.38 & 88.9 & 1.57 \\ % omnist abs
+Conditional CP & \textbf{90.9} & 1.33 & 83.7 & 1.25 & \textbf{92.1} & 1.25 & \textbf{90.0} & 1.61 & \textbf{92.7} & 1.45 & 88.5 & 1.58 \\ % condconf abs
+\midrule
+SW & \textbf{91.3} & 1.16 & \textbf{90.8} & 1.07 & \textbf{92.1} & 1.10 & \textbf{90.4} & 1.05 & \textbf{91.0} & 0.93 & 89.2 & 1.05 \\ % sw_snap_global abs
+GSCP & \textbf{91.3} & 1.18 & \textbf{90.5} & 1.08 & \textbf{91.9} & 1.11 & \textbf{90.4} & 1.06 & \textbf{91.0} & 0.94 & 89.1 & 1.06 \\ % gscp_snap_global abs
+DM-Mask$^{\dagger}$ & \textbf{90.1} & 1.33 & \textbf{89.4} & 1.19 & \textbf{91.4} & 1.24 & \textbf{89.7} & 1.59 & \textbf{90.4} & 1.38 & 88.4 & 1.57 \\ % cpmda_radius abs
+\midrule
+Split CP, learned scale & \textbf{91.2} & 1.03 & \textbf{89.3} & 1.19 & \textbf{90.2} & 1.04 & \textbf{90.1} & 1.03 & 88.6 & 1.11 & \textbf{89.6} & 1.03 \\ % loo_t_sc abs
+\GapCal{} & \textbf{90.8} & 1.00 & \textbf{90.6} & 1.00 & \textbf{90.4} & 1.00 & \textbf{90.0} & 1.00 & \textbf{91.4} & 1.00 & 89.4 & 1.00 \\ % gam_t_global abs
+\bottomrule
+\end{tabular}

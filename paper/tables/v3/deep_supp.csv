@@ -1,0 +1,15 @@
+cell,network,holdout,variant,n,cov,cov_lo,cov_hi,nominal,low_share,is_ratio,is_ratio_lo,is_ratio_hi,is_ratio_n
+AQI-36 · cluster,AQI-36,Cluster,loo_global_sc,20,0.8331619143,0.8076937866,0.8586300421,False,0.55,1.31905232,1.235468358,1.408291044,20
+AQI-36 · cluster,AQI-36,Cluster,gam_t_global_f01,20,0.9071085671,0.8814584347,0.9327586995,True,0.05,1,1,1,20
+AQI-36 · isolated,AQI-36,Isolated,loo_global_sc,20,0.8502373388,0.8252811005,0.8751935771,False,0.35,1.238499754,1.17777665,1.302353584,20
+AQI-36 · isolated,AQI-36,Isolated,gam_t_global_f01,20,0.8978632583,0.8753699547,0.9203565619,True,0.2,1,1,1,20
+AQI-36 · random,AQI-36,Random,loo_global_sc,20,0.8841397367,0.8657789775,0.9025004958,False,0.25,1.232269575,1.17680757,1.29034546,20
+AQI-36 · random,AQI-36,Random,gam_t_global_f01,20,0.9201036053,0.9055306629,0.9346765478,True,0,1,1,1,20
+AQI-437 · cluster,AQI-437,Cluster,loo_global_sc,20,0.7655530437,0.7003342646,0.8307718229,False,0.7,1.507458829,1.314020521,1.729373389,20
+AQI-437 · cluster,AQI-437,Cluster,gam_t_global_f01,20,0.9119841995,0.8908373493,0.9331310497,True,0.15,1,1,1,20
+AQI-437 · random,AQI-437,Random,loo_global_sc,20,0.9009251535,0.8931999155,0.9086503916,True,0,1.363115333,1.346297557,1.380143195,20
+AQI-437 · random,AQI-437,Random,gam_t_global_f01,20,0.9092353338,0.904664489,0.9138061787,True,0,1,1,1,20
+AQI-437 · leave-one-city-out · geometric pool,AQI-437,"Cities, geometric pool",loo_global_sc,40,0.847788097,0.7981117646,0.8974644293,False,0.4,1.424305405,1.303186095,1.556681655,40
+AQI-437 · leave-one-city-out · geometric pool,AQI-437,"Cities, geometric pool",gam_t_global_f01,40,0.9200362029,0.9037654935,0.9363069123,True,0.1,1,1,1,40
+AQI-437 · leave-one-city-out · administrative pool,AQI-437,"Cities, administrative pool",loo_global_sc,40,0.847788097,0.7981117646,0.8974644293,False,0.4,1.443201985,1.326816155,1.569796963,40
+AQI-437 · leave-one-city-out · administrative pool,AQI-437,"Cities, administrative pool",gam_t_global_f01,40,0.9098796046,0.8905413288,0.9292178805,True,0.1,1,1,1,40

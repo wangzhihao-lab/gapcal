@@ -1,0 +1,1 @@
+{"countries":["AD","AL","AT","BA","BE","BG","CH","CY","CZ","DE","DK","EE","ES","FI","FR","GB","GR","HR","HU","IE","IS","IT","LT","LU","LV","ME","MK","MT","NL","NO","PL","PT","RO","RS","SE","SI","SK","GI"],"cities":[],"pollutants":["PM2.5"],"dataset":2,"source":"Api","dateTimeStart":"2025-01-01T00:00:00Z","dateTimeEnd":"2025-12-31T23:59:59Z","aggregationType":"hour"}

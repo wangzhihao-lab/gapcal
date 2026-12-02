@@ -1,0 +1,40 @@
+% generated 2026-11-12 02:42:17 by: code/paper_tables_frozen.py build --full runs/e11_full --out-dir paper/tables/frozen
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+ & & & \multicolumn{2}{c}{KRG} & \multicolumn{2}{c}{LR} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Network & Hold-out & Dep. & Cov. & $<$85\% & Cov. & $<$85\% \\
+\midrule
+AQI-36 & Random & 270 & \textbf{91.5} & 2 & \textbf{91.7} & 2 \\ % aqi36 random
+ & Cluster & 270 & \textbf{92.8} & 3 & \textbf{92.6} & 4 \\ % aqi36 cluster
+ & Isolated & 270 & \textbf{91.7} & 1 & \textbf{91.5} & 1 \\ % aqi36 isolated
+\addlinespace[2pt]
+AQI-437 & Random & 170 & \textbf{91.1} & 0 & \textbf{91.1} & 0 \\ % aqi437 random
+ & Cluster & 170 & \textbf{90.8} & 11 & \textbf{90.2} & 18 \\ % aqi437 cluster
+ & Isolated & 170 & \textbf{92.1} & 0 & \textbf{92.2} & 0 \\ % aqi437 isolated
+\addlinespace[2pt]
+AQS & Random & 40 & \textbf{90.7} & 0 & \textbf{90.7} & 0 \\ % aqs_pm25 random
+ & Cluster & 40 & \textbf{90.1} & 2 & \textbf{90.0} & 5 \\ % aqs_pm25 cluster
+ & Isolated & 40 & \textbf{91.4} & 0 & \textbf{91.2} & 0 \\ % aqs_pm25 isolated
+\addlinespace[2pt]
+AURN & Random & 120 & \textbf{92.0} & 0 & \textbf{91.9} & 0 \\ % aurn_pm25 random
+ & Cluster & 120 & \textbf{90.6} & 5 & \textbf{90.3} & 5 \\ % aurn_pm25 cluster
+ & Isolated & 120 & \textbf{91.9} & 0 & \textbf{92.0} & 0 \\ % aurn_pm25 isolated
+\addlinespace[2pt]
+NREL-AL & Random & 120 & 88.8 & 3 & 88.7 & 3 \\ % nrel_al random
+ & Cluster & 120 & \textbf{93.1} & 1 & \textbf{92.9} & 1 \\ % nrel_al cluster
+ & Isolated & 120 & 86.5 & 29 & 86.3 & 31 \\ % nrel_al isolated
+\midrule
+METR-LA & Random & 130 & \textbf{91.9} & 1 & \textbf{91.1} & 2 \\ % metr_la random
+ & Cluster & 130 & \textbf{90.8} & 8 & \textbf{90.8} & 9 \\ % metr_la cluster
+ & Isolated & 130 & \textbf{89.9} & 3 & 88.8 & 13 \\ % metr_la isolated
+\addlinespace[2pt]
+PEMS-BAY & Random & 130 & \textbf{91.1} & 0 & \textbf{91.2} & 0 \\ % pems_bay random
+ & Cluster & 130 & \textbf{91.1} & 0 & \textbf{91.2} & 0 \\ % pems_bay cluster
+ & Isolated & 130 & \textbf{91.0} & 0 & \textbf{90.6} & 0 \\ % pems_bay isolated
+\bottomrule
+\end{tabular}
+% deployments in total: 2940 (sum of the Dep. column: each dataset x hold-out counted once, not per base; expected 2940)
+% nominal cells (mean >= 89% and t 95% CI upper >= 90%), all 21 cells: KRG 19/21, LR 18/21
+% nominal cells, the 15 cells of the five environmental networks: KRG 13/15, LR 13/15
+% nominal cells, the gap hold-outs (cluster, isolated) of the five environmental networks: KRG 9/10, LR 9/10 (together 18/20)

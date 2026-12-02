@@ -1,0 +1,16 @@
+% generated 2026-11-12 02:33:29 by: code/paper_tables_rq6.py build --ours runs/e12_ours --cheap runs/e12_cheap --heavy runs/e12_heavy --status-dir cloud_status --out-dir paper/tables/rq6
+\begin{tabular}{@{}l*{8}{r}@{}}
+\toprule
+ & \multicolumn{4}{c}{AQI-437} & \multicolumn{4}{c}{AQS} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+ & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Method & Loc.\,\% & Width & Loc.\,\% & Width & Loc.\,\% & Width & Loc.\,\% & Width \\
+\midrule
+Split CP & 22.8 & 0.56 & 27.8 & 0.63 & 16.3 & 0.74 & 47.8 & 0.88 \\ % scp_b abs
+SW & 60.7 & 1.19 & 52.4 & 0.83 & 75.0 & 1.20 & 68.5 & 1.11 \\ % sw_snap_global abs
+\midrule
+\GapCal{} & 64.4 & 1.00 & 68.8 & 1.00 & 54.7 & 1.00 & 67.6 & 1.00 \\ % gam_nt_global abs
+\GapCal{}-L & \textbf{92.2} & 1.47 & \textbf{91.8} & 1.27 & 89.7 & 1.47 & \textbf{91.5} & 1.45 \\ % pac_n abs
+\bottomrule
+\end{tabular}

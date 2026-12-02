@@ -1,0 +1,25 @@
+% generated 2026-11-13 07:12:28 by: code/paper_tables_v3b.py build --out-dir paper/tables/v3
+% not compared on interval score: deployment mean of the share of unbounded pairs > 5% or no finite interval score (Ratio --, Cov. not bold)
+% not judged: none
+% Ratio = interval-score ratio to \GapCal{} (geometric mean over deployments); $^{\circ}$: 95% interval contains 1; row 11 ($^{\S}$) computed afterwards on the local machine (E18_family section 5)
+\begin{tabular}{@{}lll*{12}{r}l@{}}
+\toprule
+ & & & \multicolumn{4}{c}{AQI-437 (40)} & \multicolumn{4}{c}{AQS 2024 (46)} & \multicolumn{4}{c}{AURN 2024 (12)} & \\
+\cmidrule(lr){4-7} \cmidrule(lr){8-11} \cmidrule(lr){12-15}
+Pool & Scale & Weights or rule & Cov. & $<$85 & $\ge$90 & Ratio & Cov. & $<$85 & $\ge$90 & Ratio & Cov. & $<$85 & $\ge$90 & Ratio & \\
+\midrule
+single sensors & none & sensors & 84.7 & 42 & 40 & 1.29 & 87.2 & 30 & 46 & 1.10 & 85.6 & 42 & 17 & 1.14 & Split CP \\ % 1 scp_b/abs [cheap]
+single sensors & learned & sensors & 85.3 & 35 & 25 & 0.99$^{\circ}$ & 88.5 & 22 & 50 & 0.99$^{\circ}$ & 87.2 & 33 & 33 & 0.99$^{\circ}$ & Split CP, learned scale \\ % 2 loo_t_sc [ours]
+\midrule
+geometric masks & none & sensors & \textbf{93.2} & 15 & 65 & 1.41 & \textbf{92.3} & 13 & 72 & 1.14 & \textbf{89.4} & 8 & 42 & 1.12 &  \\ % 3 gamma_global [ours]
+geometric masks & learned & sensors & \textbf{90.1} & 15 & 65 & 0.99$^{\circ}$ & 88.5 & 28 & 50 & 0.98 & 88.9 & 17 & 50 & 0.97$^{\circ}$ &  \\ % 4 gam_t_global [ours]
+geometric masks & location $\times$ learned & sensors & 84.8 & 40 & 50 & 1.07 & 86.8 & 28 & 43 & 0.99$^{\circ}$ & \textbf{89.4} & 8 & 33 & 0.97$^{\circ}$ & earlier version \\ % 5 gam_nt_global [ours]
+\midrule
+regions & none & regions & \textbf{92.4} & 15 & 65 & 1.38 & \textbf{91.9} & 15 & 72 & 1.13 & \textbf{98.2} & 0 & 100 & 1.53 & HCP-R$^{\dagger}$ \\ % 6 hcp_jk [e17fam]
+regions & none & sensors & \textbf{93.5} & 15 & 68 & 1.42 & \textbf{92.2} & 13 & 72 & 1.14 & \textbf{90.8} & 0 & 67 & 1.12 &  \\ % 7 gamma_global [e17fam]
+regions & learned & regions & \textbf{92.4} & 8 & 88 & 1.02 & \textbf{92.3} & 7 & 70 & 1.00$^{\circ}$ & \textbf{98.2} & 0 & 100 & 1.48 & \GapCal{}-RW \\ % 8 gam_t_global_f01_gw [e17fam]
+regions & location $\times$ learned & sensors & \textbf{89.9} & 12 & 55 & 1.00$^{\circ}$ & \textbf{90.9} & 15 & 61 & 0.99 & \textbf{90.5} & 17 & 58 & 1.00$^{\circ}$ &  \\ % 9 gam_nt_global [e17fam]
+regions & learned & sensors & \textbf{90.6} & 10 & 62 & 1.00 & \textbf{92.2} & 7 & 70 & 1.00 & \textbf{90.6} & 17 & 58 & 1.00 & \GapCal{} \\ % 10 gam_t_global_f01 [e17fam]
+regions & learned & order statistic & \textbf{95.1} & 5 & 90 & 1.11 & \textbf{95.2} & 0 & 96 & 1.08 & \textbf{95.2} & 8 & 92 & 1.15 & \GapCal{}-R$^{\S}$ \\ % 11 fam_pac_t [e18]
+\bottomrule
+\end{tabular}

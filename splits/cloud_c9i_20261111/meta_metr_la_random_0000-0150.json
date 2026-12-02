@@ -1,0 +1,99 @@
+{
+ "system": "Linux",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+ "numpy": "2.5.4",
+ "scipy": "1.18.1",
+ "sklearn": "1.9.1",
+ "threadpoolctl": "3.8.0",
+ "threadpool_info": [
+  {
+   "user_api": "openmp",
+   "internal_api": "openmp",
+   "num_threads": 1,
+   "prefix": "libgomp",
+   "filepath": "/root/gapcal/.venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+   "version": null
+  },
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "num_threads": 1,
+   "prefix": "libscipy_openblas",
+   "filepath": "/root/gapcal/.venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+   "version": "0.3.31.dev",
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  },
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "num_threads": 1,
+   "prefix": "libscipy_openblas",
+   "filepath": "/root/gapcal/.venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-f48b354e.so",
+   "version": "0.3.34.106.0",
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  }
+ ],
+ "files_sha256": {
+  "/root/gapcal/code/e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798",
+  "/root/gapcal/code/uk_gate1.py": "e0d139a99b8ebd3e76350f7c7fb7adb535d1fd11b78cc93d26f03c8141266e6c",
+  "data/clean/metr_la.npz": "bd814522a23fbd2ace3cb745aa28f118ce46d472276b909333965891d95b2b25",
+  "data/clean/metr_la_road.npz": "4eaa809bde26ccd3e22188fe82207be6798b382994362d4f7f2f1c65c23b7da9"
+ },
+ "cfg_fields_read": {
+  "gate1.frac_lo": 0.15,
+  "gate1.frac_hi": 0.25,
+  "n_per_type": 50,
+  "k": 5,
+  "isolated_pool_frac": 0.4,
+  "frac_random": [
+   0.1,
+   0.3
+  ],
+  "frac_cluster": [
+   0.1,
+   0.3
+  ],
+  "frac_disc": [
+   0.05,
+   0.3
+  ],
+  "frac_isolated": [
+   0.1,
+   0.25
+  ],
+  "max_redraw": 50,
+  "k_clusters_lo": 8,
+  "k_clusters_hi": 15,
+  "small_sizes": [
+   1,
+   2,
+   3
+  ]
+ },
+ "k_u_read": false,
+ "dataset": "metr_la",
+ "scheme": "random",
+ "deploy_start": 0,
+ "deploy_end": 150,
+ "created": "2026-11-11T10:48:47+00:00",
+ "argv": [
+  "code/e12_splits.py",
+  "dump",
+  "--data-dir",
+  "data",
+  "--out-dir",
+  "logs/splits_cloud",
+  "--datasets",
+  "metr_la",
+  "--schemes",
+  "random"
+ ],
+ "sec_per_deploy_mean": 0.2257699520867027,
+ "sec_per_deploy_max": 0.25758674799999426,
+ "sec_total": 33.8654928130054,
+ "npz_sha256": "0e10b8739aebbddaae1a6254a787f596c63fecc0109b918629fdb2888eda7f2c"
+}

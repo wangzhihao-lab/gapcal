@@ -1,0 +1,36 @@
+The files of this directory are rows exported from the code and data of
+
+  Ayush Baran Sen and Arkajyoti Saha, "Conformal Prediction for Spatially Dependent Data via Sequential Whitening",
+  https://github.com/ArkajyotiSaha/spatial-conformal-whitening, commit 8d5d6de50ffe7d602752f873a6b49d06743ac713.
+
+code/e33_export.R ran their functions (Simulation_codes/Utils.R, through Real_data_codes/Real_data_analysis.R) on
+their PM2.5 data (Real_data_codes/EPA_data/monitors.csv), and `code/e33_sw_compare.py fixture --fold 1` kept the rows
+of the first random fold for the methods SW (w_fc) and GSCP (gscp_rf_oob): the fitting, calibration and test
+monitors with their coordinates, responses, forest predictions, residuals, scores, kriging means and variances and
+interval bounds (points_*.csv.gz), the covariance parameters and thresholds (theta_*.csv), and the Matern kernel of
+the GSCP parameters on a grid of distances (matern_check_fold1.csv). Their GSCP calls the covariance functions of the
+R package scp (https://github.com/mhuiying/scp, GPL-3). No code of either repository is included here.
+
+The repository of Sen and Saha is released under the MIT licence, which reads:
+
+MIT License
+
+Copyright (c) 2026 Arkajyoti Saha and Ayush Baran Sen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

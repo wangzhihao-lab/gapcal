@@ -1,0 +1,99 @@
+{
+ "system": "Linux",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+ "numpy": "2.5.4",
+ "scipy": "1.18.1",
+ "sklearn": "1.9.1",
+ "threadpoolctl": "3.8.0",
+ "threadpool_info": [
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "num_threads": 1,
+   "prefix": "libscipy_openblas",
+   "filepath": "/root/gapcal/.venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+   "version": "0.3.31.dev",
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  },
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "num_threads": 1,
+   "prefix": "libscipy_openblas",
+   "filepath": "/root/gapcal/.venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-f48b354e.so",
+   "version": "0.3.34.106.0",
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  },
+  {
+   "user_api": "openmp",
+   "internal_api": "openmp",
+   "num_threads": 1,
+   "prefix": "libgomp",
+   "filepath": "/root/gapcal/.venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+   "version": null
+  }
+ ],
+ "files_sha256": {
+  "/root/gapcal/code/e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798",
+  "/root/gapcal/code/uk_gate1.py": "e0d139a99b8ebd3e76350f7c7fb7adb535d1fd11b78cc93d26f03c8141266e6c",
+  "data/clean/nrel_al.npz": "ddacbadb76b687fabf59008196d10118c7963de378f21519b24abec94a88b202"
+ },
+ "cfg_fields_read": {
+  "gate1.frac_lo": 0.15,
+  "gate1.frac_hi": 0.25,
+  "gate1.isolated_pool_frac": 0.4,
+  "n_per_type": 50,
+  "k": 5,
+  "isolated_pool_frac": 0.4,
+  "frac_random": [
+   0.1,
+   0.3
+  ],
+  "frac_cluster": [
+   0.1,
+   0.3
+  ],
+  "frac_disc": [
+   0.05,
+   0.3
+  ],
+  "frac_isolated": [
+   0.1,
+   0.25
+  ],
+  "max_redraw": 50,
+  "k_clusters_lo": 8,
+  "k_clusters_hi": 15,
+  "small_sizes": [
+   1,
+   2,
+   3
+  ]
+ },
+ "k_u_read": false,
+ "dataset": "nrel_al",
+ "scheme": "isolated",
+ "deploy_start": 0,
+ "deploy_end": 150,
+ "created": "2026-11-11T10:48:45+00:00",
+ "argv": [
+  "code/e12_splits.py",
+  "dump",
+  "--data-dir",
+  "data",
+  "--out-dir",
+  "logs/splits_cloud",
+  "--datasets",
+  "nrel_al",
+  "--schemes",
+  "isolated"
+ ],
+ "sec_per_deploy_mean": 0.2135054924399507,
+ "sec_per_deploy_max": 0.2546854189995429,
+ "sec_total": 32.025823865992606,
+ "npz_sha256": "6bdb8fb0609e65c709786fa2ac248614d23e80962582558ad5e2e519de05dca9"
+}

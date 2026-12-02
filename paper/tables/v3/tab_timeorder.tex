@@ -1,0 +1,48 @@
+% generated 2026-11-17 22:01:45 by: code/e20_report.py
+% added after the confirmation (confirmation data); evidence/E20_timeorder.md
+% bold = nominal (mean >= 89%, t 95% upper >= 90%) and at most 5% unbounded pairs; Ratio = R interval score / GapCal's, geometric mean over deployments, circle: 95% interval contains 1, --: more than 5% unbounded; $^{\ast}$ linear predictor only
+% Interl. = frozen interleaved draw (= Cov. of tab_admin*.tex); Rolling = rule R (calibration on the previous block, test on the block, five blocks pooled per deployment); minus/plus: paired R - frozen coverage difference, t 95% interval below/above 0
+% deployments pooled under R: AQS 2024 R 46/46; AQS 2022 R 42/42; AURN 2024 R 12/12
+\begin{tabular}{@{}l*{9}{r}@{}}
+\toprule
+ & \multicolumn{3}{c}{AQS 2024 (46)} & \multicolumn{3}{c}{AQS 2022 (42)} & \multicolumn{3}{c}{AURN 2024 (12)} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+Method & Interl. & Rolling & Ratio & Interl. & Rolling & Ratio & Interl. & Rolling & Ratio \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Kriging predictor}} \\
+Split CP & 88.1 & 87.4$^{-}$ & 1.06 & 87.4 & 85.8$^{-}$ & 1.03$^{\circ}$ & 85.9 & 83.1$^{-}$ & 1.15 \\ % scp_b abs [cheap]
+Split CP (scaled) & 84.6 & 84.7 & 1.15 & 85.6 & 85.6 & 1.11 & 86.6 & 86.7 & 1.11 \\ % scp_a norm [cheap]
+GeoCP & 85.9 & 85.1$^{-}$ & 1.06 & 86.4 & 84.5$^{-}$ & 1.04 & 86.4 & 83.4$^{-}$ & 1.15 \\ % geocp_alg1 abs [cheap]
+Cluster-aware CP & 85.1 & 84.1$^{-}$ & 1.09 & 85.3 & 83.0$^{-}$ & 1.07 & 86.2 & 83.4$^{-}$ & 1.16 \\ % clustercp abs [cheap]
+LSCP-QR$^{\ast}$ & 84.9 & 84.7 & 1.00$^{\circ}$ & 85.7 & 84.9$^{-}$ & 0.99$^{\circ}$ & 85.3 & 83.0$^{-}$ & 1.05 \\ % lscp_jx abs [heavy]
+\addlinespace[2pt]
+OmniST-M & \textbf{90.5} & \textbf{90.1}$^{-}$ & 1.06 & \textbf{89.6} & 88.2$^{-}$ & 1.03$^{\circ}$ & 87.7 & 84.4$^{-}$ & 1.14 \\ % omnist abs [cheap]
+Conditional CP & \textbf{91.0} & \textbf{90.9} & 1.06 & \textbf{90.3} & \textbf{89.2}$^{-}$ & 1.03 & 87.6 & 84.0$^{-}$ & 1.15 \\ % condconf abs [heavy]
+\addlinespace[2pt]
+SW & \textbf{90.1} & \textbf{90.6}$^{+}$ & 1.05 & \textbf{89.6} & \textbf{89.6} & 1.03 & \textbf{90.1} & \textbf{90.1} & 1.00$^{\circ}$ \\ % sw_snap_global abs [heavy]
+GSCP & \textbf{90.2} & \textbf{90.6}$^{+}$ & 1.06 & \textbf{89.7} & \textbf{89.7} & 1.05 & \textbf{90.2} & \textbf{90.1} & 1.02$^{\circ}$ \\ % gscp_snap_global abs [heavy]
+sLSCP & \textbf{91.2} & \textbf{91.4}$^{+}$ & 1.02$^{\circ}$ & \textbf{91.9} & \textbf{91.9} & 0.99$^{\circ}$ & \textbf{92.8} & \textbf{92.8} & 1.11 \\ % slscp_snap_global abs [heavy]
+DM-Mask$^{\dagger}$ & \textbf{91.7} & \textbf{91.0}$^{-}$ & 1.06 & \textbf{91.2} & \textbf{89.7}$^{-}$ & 1.03 & \textbf{90.4} & 87.5$^{-}$ & 1.13 \\ % cpmda_radius abs [cheap]
+\addlinespace[2pt]
+HCP-R$^{\dagger}$ & \textbf{92.0} & \textbf{91.6}$^{-}$ & 1.09 & \textbf{92.1} & \textbf{91.1}$^{-}$ & 1.07 & \textbf{98.2} & \textbf{96.8}$^{-}$ & 1.43 \\ % hcp_jk abs [e17fam]
+\GapCal{} & \textbf{92.1} & \textbf{91.7}$^{-}$ & 1.00 & \textbf{92.5} & \textbf{91.8}$^{-}$ & 1.00 & \textbf{90.7} & \textbf{89.8}$^{-}$ & 1.00 \\ % gam_t_global_f01 abs [e17fam]
+\midrule
+\multicolumn{10}{@{}l}{\emph{Linear predictor}} \\
+Split CP & 87.2 & 86.6$^{-}$ & 1.10 & 87.0 & 85.4$^{-}$ & 1.08 & 85.6 & 83.2$^{-}$ & 1.17 \\ % scp_b abs [cheap]
+Split CP (scaled) & 84.0 & 84.0 & 1.13 & 85.8 & 85.9 & 1.11 & 86.3 & 86.5 & 1.09 \\ % scp_a norm [cheap]
+GeoCP & 85.3 & 84.5$^{-}$ & 1.10 & 86.1 & 84.3$^{-}$ & 1.08 & 86.4 & 83.3$^{-}$ & 1.18 \\ % geocp_alg1 abs [cheap]
+Cluster-aware CP & 84.6 & 83.4$^{-}$ & 1.13 & 85.0 & 83.0$^{-}$ & 1.11 & 86.0 & 83.4$^{-}$ & 1.17 \\ % clustercp abs [cheap]
+LSCP-QR & 84.9 & 84.7 & 1.00$^{\circ}$ & 85.7 & 84.9$^{-}$ & 0.99$^{\circ}$ & 85.3 & 83.0$^{-}$ & 1.05 \\ % lscp_jx abs [heavy]
+\addlinespace[2pt]
+OmniST-M & \textbf{90.0} & \textbf{89.6}$^{-}$ & 1.09 & \textbf{89.2} & 87.8$^{-}$ & 1.07 & 87.5 & 84.4$^{-}$ & 1.16 \\ % omnist abs [cheap]
+Conditional CP & \textbf{90.6} & \textbf{90.3} & 1.09 & \textbf{89.9} & 88.8$^{-}$ & 1.07 & 87.4 & 84.1$^{-}$ & 1.17 \\ % condconf abs [heavy]
+\addlinespace[2pt]
+SW & \textbf{90.1} & \textbf{90.6}$^{+}$ & 1.02$^{\circ}$ & \textbf{89.6} & \textbf{89.6} & 1.03$^{\circ}$ & \textbf{90.1} & \textbf{90.1} & 0.98$^{\circ}$ \\ % sw_snap_global abs [heavy]
+GSCP & \textbf{90.2} & \textbf{90.6}$^{+}$ & 1.03 & \textbf{89.7} & \textbf{89.7} & 1.04 & \textbf{90.2} & \textbf{90.1} & 1.00$^{\circ}$ \\ % gscp_snap_global abs [heavy]
+sLSCP & \textbf{91.2} & \textbf{91.4}$^{+}$ & 0.99$^{\circ}$ & \textbf{91.9} & \textbf{91.9} & 0.98$^{\circ}$ & \textbf{92.8} & \textbf{92.8} & 1.08$^{\circ}$ \\ % slscp_snap_global abs [heavy]
+DM-Mask$^{\dagger}$ & \textbf{91.8} & \textbf{91.1}$^{-}$ & 1.09 & \textbf{91.2} & \textbf{89.7}$^{-}$ & 1.07 & \textbf{90.7} & 87.8$^{-}$ & 1.15 \\ % cpmda_radius abs [cheap]
+\addlinespace[2pt]
+HCP-R$^{\dagger}$ & \textbf{91.9} & \textbf{91.5}$^{-}$ & 1.13 & \textbf{92.2} & \textbf{91.1}$^{-}$ & 1.10 & \textbf{98.2} & \textbf{96.8}$^{-}$ & 1.46 \\ % hcp_jk abs [e17fam]
+\GapCal{} & \textbf{92.2} & \textbf{91.7}$^{-}$ & 1.00 & \textbf{92.5} & \textbf{92.0}$^{-}$ & 1.00 & \textbf{90.6} & \textbf{90.0} & 1.00 \\ % gam_t_global_f01 abs [e17fam]
+\bottomrule
+\end{tabular}

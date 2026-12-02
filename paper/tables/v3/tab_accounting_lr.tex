@@ -1,0 +1,25 @@
+% generated 2026-11-13 07:12:28 by: code/paper_tables_v3b.py build --out-dir paper/tables/v3
+% base lr; percentage points; A = l-bar - eps-bar + omega (E18_family section 6, identity_E)
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Rule & $\bar\ell$ & $\bar\varepsilon$ & $\omega$ & $A$ \\
+\midrule
+\multicolumn{5}{@{}l}{AQI-437 (cities, $K=39$)} \\
+Split CP & 93.08 & $+8.34$ & $-0.07$ & 84.67 \\ % aqi437_2023 scpb
+HCP-R$^{\dagger}$ & 92.31 & $-0.11$ & $-0.06$ & 92.35 \\ % aqi437_2023 hcp
+\GapCal{}-RW & 92.31 & $-0.16$ & $-0.05$ & 92.42 \\ % aqi437_2023 gw
+\GapCal{} & 90.41 & $-0.18$ & $-0.01$ & 90.58 \\ % aqi437_2023 mstar
+\addlinespace
+\multicolumn{5}{@{}l}{AQS 2024 (states, $K=45$)} \\
+Split CP & 91.47 & $+4.20$ & $-0.08$ & 87.19 \\ % aqs_pm25_y2024 scpb
+HCP-R$^{\dagger}$ & 92.00 & $-0.01$ & $-0.07$ & 91.94 \\ % aqs_pm25_y2024 hcp
+\GapCal{}-RW & 92.00 & $-0.33$ & $+0.01$ & 92.34 \\ % aqs_pm25_y2024 gw
+\GapCal{} & 91.87 & $-0.34$ & $-0.01$ & 92.20 \\ % aqs_pm25_y2024 mstar
+\addlinespace
+\multicolumn{5}{@{}l}{AURN 2024 (regions, $K=11$)} \\
+Split CP & 89.30 & $+3.61$ & $-0.06$ & 85.63 \\ % aurn_pm25_aurn2024 scpb
+HCP-R$^{\dagger}$ & 98.18 & $-0.05$ & $-0.02$ & 98.21 \\ % aurn_pm25_aurn2024 hcp
+\GapCal{}-RW & 98.18 & $-0.07$ & $-0.04$ & 98.21 \\ % aurn_pm25_aurn2024 gw
+\GapCal{} & 90.35 & $-0.20$ & $+0.09$ & 90.64 \\ % aurn_pm25_aurn2024 mstar
+\bottomrule
+\end{tabular}

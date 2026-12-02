@@ -1,0 +1,21 @@
+% generated 2026-11-13 07:12:28 by: code/paper_tables_v3b.py build --out-dir paper/tables/v3
+% base lr
+% nominal 95%: bold = mean >= 94% and t 95% upper >= 95%; empty = not run; -- = deployment-mean unbounded share > 5% / no finite interval score
+% written -- (not judged): sw AQI-36 cluster (cov 100.0%, unbounded 100.0%); sw AQI-36 isolated (cov 100.0%, unbounded 100.0%); hcp AURN regions (cov 100.0%, unbounded 100.0%); gw AURN regions (cov 100.0%, unbounded 100.0%)
+% expected but absent: none
+\begin{tabular}{@{}l*{13}{r}@{}}
+\toprule
+ & \multicolumn{10}{c}{Synthetic gaps} & \multicolumn{3}{c}{Regions held out} \\
+\cmidrule(lr){2-11} \cmidrule(lr){12-14}
+ & \multicolumn{2}{c}{AQI-36} & \multicolumn{2}{c}{AQI-437} & \multicolumn{2}{c}{AQS} & \multicolumn{2}{c}{AURN} & \multicolumn{2}{c}{NREL-AL} & AQI-437 & AQS & AURN \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11} \cmidrule(lr){12-14}
+Method & Clust. & Isol. & Clust. & Isol. & Clust. & Isol. & Clust. & Isol. & Clust. & Isol. & (40) & (44) & (12) \\
+\midrule
+Split CP & 90.5 & 90.5 & 85.8 & 89.7 & 87.6 & 92.8 & 91.5 & 94.5 & 89.1 & 90.6 & 92.3 & 92.4 & 93.1 \\ % synthetic ('e11', 'loo_global_sc'), regions loo_global_sc
+Split CP, learned scale & \textbf{95.1} & \textbf{94.1} & 90.9 & \textbf{95.3} & 91.3 & \textbf{94.9} & \textbf{95.2} & \textbf{95.7} & \textbf{96.6} & 93.4 &  &  &  \\ % synthetic ('e11', 'loo_t_sc'), regions None
+SW & -- & -- & \textbf{96.2} & 94.0 & \textbf{96.6} & \textbf{95.5} & \textbf{95.6} & \textbf{97.0} & \textbf{97.2} & 93.8 &  &  &  \\ % synthetic ('heavy', 'sw_snap_global'), regions None
+HCP-R$^{\dagger}$ &  &  &  &  &  &  &  &  &  &  & \textbf{97.4} & \textbf{97.1} & -- \\ % synthetic None, regions hcp_jk
+\GapCal{}-RW &  &  &  &  &  &  &  &  &  &  & \textbf{97.4} & \textbf{97.3} & -- \\ % synthetic None, regions gam_t_global_f01_gw
+\GapCal{} & \textbf{96.0} & \textbf{94.2} & \textbf{95.9} & \textbf{95.6} & \textbf{94.8} & \textbf{95.5} & \textbf{95.3} & \textbf{96.3} & \textbf{95.6} & 91.8 & \textbf{95.4} & \textbf{96.6} & \textbf{96.0} \\ % synthetic ('e11', 'gam_t_global'), regions gam_t_global_f01
+\bottomrule
+\end{tabular}

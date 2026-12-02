@@ -1,0 +1,44 @@
+{
+ "file": "E23_frozen.json",
+ "sha256": "f5191e28ba0edd58b8519c05217ed61e1d85c1ed726d6776dfc122d25ac38fdc",
+ "size": 30856,
+ "stamps": [
+  {
+   "authority": "digicert",
+   "url": "http://timestamp.digicert.com",
+   "request": "E23_frozen.json.digicert.tsq",
+   "requested": "2026-11-17T23:20:42+00:00",
+   "response": "E23_frozen.json.digicert.tsr",
+   "response_sha256": "310ddfe0f993300aad714622c228d740da2ecae9ff3d9e1de564e35cbac21d46",
+   "text": "E23_frozen.json.digicert.txt",
+   "status": "Granted.",
+   "time": "Nov 17 23:20:42 2026 GMT",
+   "serial": "0x966109EF98494043A565116708D1D2C2",
+   "hash": "sha256",
+   "digest": "f5191e28ba0edd58b8519c05217ed61e1d85c1ed726d6776dfc122d25ac38fdc",
+   "digest_matches": true,
+   "verified": true,
+   "openssl": "Verification: OK\nUsing configuration from /opt/homebrew/etc/openssl@4/openssl.cnf",
+   "ca_file": "/etc/ssl/cert.pem"
+  },
+  {
+   "authority": "sectigo",
+   "url": "http://timestamp.sectigo.com",
+   "request": "E23_frozen.json.sectigo.tsq",
+   "requested": "2026-11-17T23:20:42+00:00",
+   "response": "E23_frozen.json.sectigo.tsr",
+   "response_sha256": "016b5a145f31cb71ed6b9c44195ab7d0b0cecdf60338221a18dc068d24a91a28",
+   "text": "E23_frozen.json.sectigo.txt",
+   "status": "Granted.",
+   "time": "Nov 17 23:20:42 2026 GMT",
+   "serial": "0xB0C146A72F6A7D95905210AD372908C453DDF224",
+   "hash": "sha256",
+   "digest": "f5191e28ba0edd58b8519c05217ed61e1d85c1ed726d6776dfc122d25ac38fdc",
+   "digest_matches": true,
+   "verified": true,
+   "openssl": "Verification: OK\nUsing configuration from /opt/homebrew/etc/openssl@4/openssl.cnf",
+   "ca_file": "/etc/ssl/cert.pem"
+  }
+ ],
+ "note": "only the sha256 above was sent; verify with: openssl ts -verify -data <file> -in <response> -CAfile <roots.pem>"
+}

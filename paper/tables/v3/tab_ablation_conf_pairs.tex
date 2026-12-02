@@ -1,0 +1,31 @@
+% copy of tab_ablation_conf.tex made by code/paper_tables_printed.py: the two single-sensor rows pool all
+% valid (sensor, time) scores, so their weights read sensor--time pairs; edit the generator, not this file
+% generated 2026-11-19 04:23:40 by: code/paper_tables_v46.py build --out-dir paper/tables/v3
+% kriging predictor; rows and layout of tab_ablation*.tex (paper_tables_v3b.ABL_ROWS)
+% Cov. = deployment-mean coverage (%), frozen protocol; $<$85 / $\ge$90 = share of deployments below 85% / at least 90%; Ratio = interval-score ratio to \GapCal{} (geometric mean over deployments)
+% bold = nominal (deployment mean >= 89% and t 95% upper end >= 90%) and at most 5% unbounded (target, time) pairs; Ratio -- = more than 5% unbounded pairs or no finite interval score (not compared, Cov. not bold; unbounded pairs count as covered); $^{\circ}$ = 95% interval of the ratio contains 1; $^{\ast}$ = linear predictor only (its numbers in the kriging table); $^{\dagger}$ = our adaptation
+% row 11 ($^{\S}$, GapCal-R, fam_pac_t) computed afterwards on the local machine: AQS 2024 and AURN 2024 from evidence/E18_family_*.csv section 5, EEA 2024 from runs/e23_eea_family with code/e18_family_report.py (same section 5)
+% AQS 2024 and AURN 2024: paper_tables_v3b.ablation_frame (cells_admin.csv), equal cell by cell to tab_ablation*.tex; EEA 2024: rows 1 and 6-10 from runs/e23_eea/eea2024 (frozen protocol, cloud), rows 2-5 (ours group) from runs/e26_eea_ours/eea2024/ours (code/e12_ours.py run, frozen protocol, local machine, added after the confirmations; plan/E26_eea_ablation_design.md)
+% rows 2-5 of EEA 2024 read as the first confirmation read the ours group (load_group, frozen_records); checked: the same reading of runs/e17_conf/y2024/ours gives rows 2-5 of AQS 2024 string by string, and loo_global_sc (SCP-b) of runs/e26_eea_ours/eea2024/ours gives the Cov. of row 1 of EEA 2024; acceptance: evidence/E26_acceptance_checks.txt
+% not compared on interval score: none
+\begin{tabular}{@{}lll*{12}{r}l@{}}
+\toprule
+ & & & \multicolumn{4}{c}{AQS 2024 (46)} & \multicolumn{4}{c}{AURN 2024 (12)} & \multicolumn{4}{c}{EEA 2024 (23)} & \\
+\cmidrule(lr){4-7} \cmidrule(lr){8-11} \cmidrule(lr){12-15}
+Pool & Scale & Weights or rule & Cov. & $<$85 & $\ge$90 & Ratio & Cov. & $<$85 & $\ge$90 & Ratio & Cov. & $<$85 & $\ge$90 & Ratio & \\
+\midrule
+single sensors & none & sensor--time pairs & 88.1 & 26 & 57 & 1.07 & 85.9 & 25 & 17 & 1.11 & 76.2 & 61 & 22 & 1.30 & Split CP \\ % 1 scp_b/abs [cheap]
+single sensors & learned & sensor--time pairs & \textbf{89.2} & 17 & 52 & 1.00$^{\circ}$ & 88.2 & 25 & 50 & 0.99$^{\circ}$ & 84.1 & 52 & 35 & 1.01$^{\circ}$ & Split CP, learned scale \\ % 2 loo_t_sc [ours]
+\midrule
+geometric masks & none & sensors & \textbf{92.6} & 15 & 74 & 1.12 & \textbf{89.3} & 17 & 42 & 1.09 & 83.5 & 48 & 43 & 1.26 &  \\ % 3 gamma_global [ours]
+geometric masks & learned & sensors & 88.9 & 22 & 52 & 0.98$^{\circ}$ & 89.0 & 17 & 50 & 0.97$^{\circ}$ & 87.3 & 39 & 48 & 1.00$^{\circ}$ &  \\ % 4 gam_t_global [ours]
+geometric masks & location $\times$ learned & sensors & 87.4 & 26 & 48 & 0.98$^{\circ}$ & \textbf{89.5} & 8 & 50 & 0.96$^{\circ}$ & \textbf{90.7} & 13 & 57 & 1.06 & earlier version \\ % 5 gam_nt_global [ours]
+\midrule
+regions & none & regions & \textbf{92.0} & 17 & 72 & 1.10 & \textbf{98.2} & 0 & 100 & 1.49 & \textbf{94.1} & 13 & 74 & 1.48 & HCP-R$^{\dagger}$ \\ % 6 hcp_jk [e17fam]
+regions & none & sensors & \textbf{92.3} & 15 & 74 & 1.11 & \textbf{90.7} & 8 & 75 & 1.10 & 86.0 & 39 & 48 & 1.26 &  \\ % 7 gamma_global [e17fam]
+regions & learned & regions & \textbf{92.3} & 9 & 72 & 1.00$^{\circ}$ & \textbf{98.2} & 0 & 100 & 1.49 & \textbf{94.5} & 4 & 83 & 1.09 & \GapCal{}-RW \\ % 8 gam_t_global_f01_gw [e17fam]
+regions & location $\times$ learned & sensors & \textbf{91.0} & 15 & 63 & 0.99 & \textbf{90.5} & 17 & 67 & 0.99$^{\circ}$ & \textbf{89.2} & 26 & 52 & 1.00$^{\circ}$ &  \\ % 9 gam_nt_global [e17fam]
+regions & learned & sensors & \textbf{92.1} & 11 & 67 & 1.00 & \textbf{90.7} & 8 & 67 & 1.00 & \textbf{90.0} & 22 & 57 & 1.00 & \GapCal{} \\ % 10 gam_t_global_f01 [e17fam]
+regions & learned & order statistic & \textbf{95.5} & 0 & 93 & 1.09 & \textbf{95.4} & 8 & 92 & 1.16 & \textbf{96.3} & 0 & 96 & 1.19 & \GapCal{}-R$^{\S}$ \\ % 11 fam_pac_t [e18]
+\bottomrule
+\end{tabular}

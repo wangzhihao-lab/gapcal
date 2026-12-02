@@ -1,0 +1,18 @@
+% generated 2026-11-13 07:12:35 by: code/paper_tables_supp_v3.py build --out-dir paper/tables/v3
+% E17_deep_results.csv; IGNNK; Split CP = loo_global_sc, GapCal = gam_t_global_f01; bold = nominal (csv flag); <85 = share of deployments (%); ratio = Split CP / GapCal, geometric mean [t 95% CI]
+\begin{tabular}{@{}llrlrllr@{}}
+\toprule
+ & & & \multicolumn{3}{c}{Split CP} & \multicolumn{2}{c}{\GapCal{}} \\
+\cmidrule(lr){4-6} \cmidrule(lr){7-8}
+Network & Hold-out & Dep. & Cov. [95\% CI] & $<$85 & Ratio [95\% CI] & Cov. [95\% CI] & $<$85 \\
+\midrule
+AQI-36 & Cluster & 20 & 83.3 [80.8, 85.9] & 55 & 1.32 [1.24, 1.41] & \textbf{90.7} [88.1, 93.3] & 5 \\ %
+ & Isolated & 20 & 85.0 [82.5, 87.5] & 35 & 1.24 [1.18, 1.30] & \textbf{89.8} [87.5, 92.0] & 20 \\ %
+ & Random & 20 & 88.4 [86.6, 90.3] & 25 & 1.23 [1.18, 1.29] & \textbf{92.0} [90.6, 93.5] & 0 \\ %
+\addlinespace[2pt]
+AQI-437 & Cluster & 20 & 76.6 [70.0, 83.1] & 70 & 1.51 [1.31, 1.73] & \textbf{91.2} [89.1, 93.3] & 15 \\ %
+ & Random & 20 & \textbf{90.1} [89.3, 90.9] & 0 & 1.36 [1.35, 1.38] & \textbf{90.9} [90.5, 91.4] & 0 \\ %
+ & Cities, geometric pool & 40 & 84.8 [79.8, 89.7] & 40 & 1.42 [1.30, 1.56] & \textbf{92.0} [90.4, 93.6] & 10 \\ %
+ & Cities, administrative pool & 40 & 84.8 [79.8, 89.7] & 40 & 1.44 [1.33, 1.57] & \textbf{91.0} [89.1, 92.9] & 10 \\ %
+\bottomrule
+\end{tabular}

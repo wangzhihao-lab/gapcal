@@ -1,0 +1,35 @@
+% generated 2026-11-19 04:23:40 by: code/paper_tables_v46.py build --out-dir paper/tables/v3
+% linear predictor; data not used before the method was frozen; evidence/E17_frozen.json, evidence/E23_frozen.json
+% Cov. = deployment-mean coverage (%) under the frozen protocol (calibration and test times interleaved; = Cov. of tab_admin*.tex, tab_eea.tex); Roll. = deployment-mean coverage under rule R (calibration on the previous block, test on the block, test pairs of blocks 2-6 pooled per deployment; = Rolling of tab_timeorder.tex without its marks, E9 of evidence/E23_conf_report.md); $<$85 = share of deployments below 85% (frozen); Ratio = paired per-deployment interval-score ratio to \GapCal{} (frozen), geometric mean
+% bold = nominal (deployment mean >= 89% and t 95% upper end >= 90%) and at most 5% unbounded (target, time) pairs; Ratio -- = more than 5% unbounded pairs or no finite interval score (not compared, Cov. not bold; unbounded pairs count as covered); $^{\circ}$ = 95% interval of the ratio contains 1; $^{\ast}$ = linear predictor only (its numbers in the kriging table); $^{\dagger}$ = our adaptation
+% not run: rule R on EEA 2025 (no Roll. column); Split CP, learned scale (loo_t_sc, ours group), not run under rule R or on EEA, is not in this table (its frozen-protocol cells: row 2 of tab_ablation_conf*.tex)
+% Split CP (per time) = naive_snap of the heavy group (code/e7_opponents.py naive_snapshot: split conformal per test time on the monitored sensors, own centre gp); called 'Kriging interval' in paper_tables_v3.py and e19_weighted_coverage.py
+% sources: runs/e17_conf/{y2024,y2022,aurn2024}/{cheap,heavy,e17fam}, runs/e20_time/R_b2..R_b6/<set>/{cheap,heavy,e17fam}, runs/e23_eea/{eea2024,eea2025}/{cheap,heavy,e17fam}, runs/e23_eea/R_b2..R_b6/eea2024/...; numbers by e20_report.summarize / analyse (e17_conf_report.stats, ratio)
+% deployments pooled under rule R: AQS 2024 46/46; AQS 2022 42/42; AURN 2024 12/12; EEA 2024 23/23
+% not compared on interval score: EEA 2024 slscp (slscp_snap_global/abs, base lr, frozen): unbounded 36.6%; EEA 2024 slscp (slscp_snap_global/abs, base lr, rule R): unbounded 36.6%; EEA 2025 slscp (slscp_snap_global/abs, base lr, frozen): unbounded 37.3%
+\begin{tabular}{@{}l*{19}{r}@{}}
+\toprule
+ & \multicolumn{4}{c}{AQS 2024 (46)} & \multicolumn{4}{c}{AQS 2022 (42)} & \multicolumn{4}{c}{AURN 2024 (12)} & \multicolumn{4}{c}{EEA 2024 (23)} & \multicolumn{3}{c}{EEA 2025 (23)} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-13} \cmidrule(lr){14-17} \cmidrule(lr){18-20}
+Method & Cov. & Roll. & $<$85 & Ratio & Cov. & Roll. & $<$85 & Ratio & Cov. & Roll. & $<$85 & Ratio & Cov. & Roll. & $<$85 & Ratio & Cov. & $<$85 & Ratio \\
+\midrule
+Split CP & 87.2 & 86.6 & 30 & 1.10 & 87.0 & 85.4 & 26 & 1.09 & 85.6 & 83.2 & 42 & 1.14 & 75.0 & 69.5 & 65 & 1.38 & 75.3 & 65 & 1.39 \\ % scp_b abs [cheap]
+Split CP (scaled) & 84.0 & 84.0 & 41 & 1.13 & 85.8 & 85.9 & 45 & 1.13 & 86.3 & 86.5 & 25 & 1.11 & 81.7 & 81.9 & 52 & 1.15 & 81.2 & 57 & 1.14 \\ % scp_a norm [cheap]
+GeoCP & 85.3 & 84.5 & 50 & 1.09 & 86.1 & 84.3 & 43 & 1.08 & 86.4 & 83.3 & 25 & 1.13 & 83.1 & 76.4 & 48 & 1.26 & 82.0 & 57 & 1.28 \\ % geocp_alg1 abs [cheap]
+Cluster-aware CP & 84.6 & 83.4 & 50 & 1.11 & 85.0 & 83.0 & 48 & 1.10 & 86.0 & 83.4 & 33 & 1.14 & 81.8 & 74.6 & 57 & 1.28 & 81.2 & 48 & 1.30 \\ % clustercp abs [cheap]
+LSCP-QR & 84.9 & 84.7 & 48 & 1.00$^{\circ}$ & 85.7 & 84.9 & 40 & 0.99$^{\circ}$ & 85.3 & 83.0 & 42 & 1.02$^{\circ}$ & 78.2 & 75.0 & 74 & 1.11 & 77.8 & 78 & 1.11 \\ % lscp_jx abs [heavy]
+\midrule
+OmniST-M & \textbf{90.0} & \textbf{89.6} & 17 & 1.10 & \textbf{89.2} & 87.8 & 21 & 1.09 & 87.5 & 84.4 & 17 & 1.12 & 80.0 & 74.1 & 52 & 1.33 & 81.2 & 52 & 1.34 \\ % omnist abs [cheap]
+Conditional CP & \textbf{90.6} & \textbf{90.3} & 17 & 1.10 & \textbf{89.9} & 88.8 & 17 & 1.10 & 87.4 & 84.1 & 17 & 1.13 & 79.7 & 74.1 & 52 & 1.33 & 80.6 & 52 & 1.34 \\ % condconf abs [heavy]
+\midrule
+Split CP (per time) & \textbf{91.1} & \textbf{91.2} & 13 & 1.18 & \textbf{91.3} & \textbf{91.2} & 12 & 1.14 & \textbf{89.2} & \textbf{89.2} & 17 & 1.11 & 83.3 & 82.9 & 39 & 1.22 & 84.0 & 43 & 1.16 \\ % naive_snap abs [heavy]
+SW & \textbf{90.1} & \textbf{90.6} & 22 & 1.03 & \textbf{89.6} & \textbf{89.6} & 17 & 1.03$^{\circ}$ & \textbf{90.1} & \textbf{90.1} & 8 & 0.99$^{\circ}$ & 83.6 & 82.8 & 43 & 1.11 & 82.8 & 52 & 1.10 \\ % sw_snap_global abs [heavy]
+GSCP & \textbf{90.2} & \textbf{90.6} & 20 & 1.04 & \textbf{89.7} & \textbf{89.7} & 17 & 1.04 & \textbf{90.2} & \textbf{90.1} & 0 & 1.01$^{\circ}$ & 83.8 & 83.0 & 43 & 1.12 & 83.0 & 52 & 1.11 \\ % gscp_snap_global abs [heavy]
+sLSCP & \textbf{91.2} & \textbf{91.4} & 15 & 1.00$^{\circ}$ & \textbf{91.9} & \textbf{91.9} & 12 & 0.99$^{\circ}$ & \textbf{92.8} & \textbf{92.8} & 0 & 1.10 & 92.4 & 92.3 & 17 & -- & 92.1 & 17 & -- \\ % slscp_snap_global abs [heavy]
+DM-Mask$^{\dagger}$ & \textbf{91.8} & \textbf{91.1} & 13 & 1.10 & \textbf{91.2} & \textbf{89.7} & 12 & 1.10 & \textbf{90.7} & 87.8 & 0 & 1.12 & 83.3 & 78.2 & 48 & 1.32 & 83.4 & 48 & 1.33 \\ % cpmda_radius abs [cheap]
+\midrule
+HCP-R$^{\dagger}$ & \textbf{91.9} & \textbf{91.5} & 15 & 1.13 & \textbf{92.2} & \textbf{91.1} & 12 & 1.14 & \textbf{98.2} & \textbf{96.8} & 0 & 1.53 & \textbf{94.1} & \textbf{90.3} & 17 & 1.58 & \textbf{93.9} & 17 & 1.60 \\ % hcp_jk abs [e17fam]
+\GapCal{}-RW & \textbf{92.3} & \textbf{91.9} & 7 & 1.00$^{\circ}$ & \textbf{92.7} & \textbf{92.1} & 7 & 1.00 & \textbf{98.2} & \textbf{97.9} & 0 & 1.48 & \textbf{94.5} & \textbf{92.9} & 4 & 1.09 & \textbf{94.4} & 4 & 1.09 \\ % gam_t_global_f01_gw abs [e17fam]
+\GapCal{} & \textbf{92.2} & \textbf{91.7} & 7 & 1.00 & \textbf{92.5} & \textbf{92.0} & 7 & 1.00 & \textbf{90.6} & \textbf{90.0} & 17 & 1.00 & \textbf{90.1} & 88.1 & 22 & 1.00 & \textbf{90.1} & 17 & 1.00 \\ % gam_t_global_f01 abs [e17fam]
+\bottomrule
+\end{tabular}

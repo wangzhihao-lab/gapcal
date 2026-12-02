@@ -1,0 +1,34 @@
+% generated 2026-11-19 04:23:40 by: code/paper_tables_v46.py build --out-dir paper/tables/v3
+% Kriging interval (E25; $^{\S}$ in tab_confirm.tex): the kriging predictor's own interval f +- z sigma_OK, no calibration (code/e25_krigvar.py, plan/E25_krigvar_design.md); added after the confirmations, not in E5's list of opponents; numbers by code/e25_report.py (= evidence/E25_krigvar.csv)
+% Deployments = held-out units or synthetic gaps; Cov. = deployment-mean coverage (%); 95% CI = its t interval; $<$85 = share of deployments below 85%; Ratio = paired per-deployment interval-score ratio to \GapCal{} in the same setting, geometric mean [t 95% interval]; All readings = coverage of all (target, time) pairs pooled (sum n cov / sum n); \GapCal{} Cov. = \GapCal{}'s deployment-mean coverage in the same setting
+% bold = nominal (deployment mean >= 89% and t 95% upper end >= 90%) and at most 5% unbounded pairs (the kriging interval has none); Ratio -- = not compared
+% frozen protocol: development data (AQI-437 cities, AQS 2023 states, AURN 2023 regions), first confirmation (administrative hold-outs, then synthetic gaps), EEA; rule R: calibration on the previous block, test on the block, blocks 2-6 pooled per deployment, ratio to \GapCal{} under rule R
+% \GapCal{}: administrative hold-outs gam_t_global_f01 (e17fam), synthetic gaps gam_t_global (ours), as in tab_confirm.tex and the synthetic-gap tables
+\begin{tabular}{@{}l*{7}{r}@{}}
+\toprule
+Setting & Deployments & Cov. & 95\% CI & $<$85 & Ratio [95\% CI] & All readings & \GapCal{} Cov. \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Frozen protocol}} \\
+AQI-437, cities & 40 & 87.9 & [84.7, 91.0] & 38 & 1.25 [1.18, 1.31] & 82.8 & \textbf{90.4} \\ % aqi437_2023
+AQS 2023, states & 44 & \textbf{96.9} & [96.3, 97.5] & 0 & 1.33 [1.28, 1.38] & 96.4 & \textbf{92.3} \\ % aqs_2023
+AURN 2023, regions & 12 & \textbf{95.2} & [94.3, 96.0] & 0 & 1.20 [1.14, 1.26] & 95.1 & \textbf{90.9} \\ % aurn_2023
+\addlinespace[2pt]
+AQS 2024, states & 46 & \textbf{93.2} & [91.8, 94.6] & 11 & 1.10 [1.07, 1.13] & 91.5 & \textbf{92.1} \\ % aqs_2024
+AQS 2022, states & 42 & \textbf{94.6} & [93.0, 96.1] & 7 & 1.14 [1.11, 1.18] & 92.6 & \textbf{92.5} \\ % aqs_2022
+AURN 2024, regions & 12 & \textbf{92.0} & [90.3, 93.6] & 0 & 1.10 [1.06, 1.14] & 91.9 & \textbf{90.7} \\ % aurn_2024
+AQS 2024, cluster & 10 & \textbf{89.7} & [86.9, 92.4] & 10 & 1.09 [1.04, 1.14] & 89.6 & 88.0 \\ % aqs_2024_cluster
+AQS 2024, isolated & 10 & \textbf{91.3} & [90.9, 91.7] & 0 & 1.18 [1.17, 1.19] & 91.3 & \textbf{90.5} \\ % aqs_2024_isolated
+AURN 2024, random & 10 & \textbf{92.5} & [91.5, 93.6] & 0 & 1.13 [1.12, 1.15] & 92.6 & \textbf{90.9} \\ % aurn_2024_random
+AURN 2024, cluster & 10 & \textbf{92.0} & [91.1, 92.9] & 0 & 1.13 [1.11, 1.16] & 92.0 & \textbf{89.3} \\ % aurn_2024_cluster
+AURN 2024, isolated & 10 & \textbf{93.7} & [93.2, 94.2] & 0 & 1.22 [1.20, 1.23] & 93.7 & \textbf{92.6} \\ % aurn_2024_isolated
+\addlinespace[2pt]
+EEA 2024, countries & 23 & 88.5 & [84.2, 92.8] & 35 & 1.29 [1.20, 1.39] & 92.9 & \textbf{90.0} \\ % eea2024
+EEA 2025, countries & 23 & \textbf{91.3} & [87.6, 94.9] & 22 & 1.34 [1.25, 1.44] & 94.9 & \textbf{90.0} \\ % eea2025
+\midrule
+\multicolumn{8}{@{}l}{\emph{Rule R}} \\
+AQS 2024, states & 46 & \textbf{93.4} & [92.1, 94.7] & 11 & 1.09 [1.06, 1.12] & 91.8 & \textbf{91.7} \\ % aqs_2024_R
+AQS 2022, states & 42 & \textbf{94.1} & [92.3, 96.0] & 7 & 1.12 [1.08, 1.16] & 91.9 & \textbf{91.8} \\ % aqs_2022_R
+AURN 2024, regions & 12 & \textbf{91.2} & [89.4, 92.9] & 0 & 1.09 [1.05, 1.12] & 91.1 & \textbf{89.8} \\ % aurn_2024_R
+EEA 2024, countries & 23 & 86.7 & [81.8, 91.7] & 35 & 1.27 [1.19, 1.37] & 91.8 & 87.6 \\ % eea2024_R
+\bottomrule
+\end{tabular}

@@ -1,0 +1,25 @@
+% generated 2026-11-13 07:11:02 by: code/paper_tables_v3.py build --out-dir paper/tables/v3
+\begin{tabular}{@{}lllrrlrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{Best nominal competitor} & \multicolumn{2}{c}{\GapCal{}} \\
+\cmidrule(lr){3-6} \cmidrule(lr){7-8}
+Network & Hold-out & Method & Cov. & $<$85 & Ratio [95\% CI] & Cov. & $<$85 \\
+\midrule
+AQI-36 & Cluster & DM-Mask$^{\dagger}$ & \textbf{91.2} & 6 & 1.21 [1.18, 1.25] & \textbf{91.9} & 4 \\ % aqi36 cluster krg best=cpmda_radius/abs
+ & Isolated & none & -- & -- & -- & 89.0 & 14 \\ % aqi36 isolated krg best=none
+\addlinespace[2pt]
+AQI-437 & Cluster & SW & \textbf{90.7} & 18 & 1.27 [1.20, 1.35] & \textbf{90.3} & 6 \\ % aqi437 cluster krg best=sw_snap_global/abs
+ & Isolated & sLSCP & \textbf{92.7} & 0 & 1.18 [1.18, 1.19] & \textbf{91.3} & 0 \\ % aqi437 isolated krg best=slscp_snap_global/abs
+\addlinespace[2pt]
+AQS & Cluster & SW & \textbf{92.2} & 0 & 1.08 [1.06, 1.11] & \textbf{89.9} & 0 \\ % aqs_pm25 cluster krg best=sw_snap_global/abs
+ & Isolated & OmniST-M (scaled) & \textbf{89.7} & 0 & 1.15 [1.13, 1.16] & \textbf{90.8} & 0 \\ % aqs_pm25 isolated krg best=omnist/norm
+\addlinespace[2pt]
+AURN & Cluster & SW & \textbf{91.5} & 0 & 1.08 [1.07, 1.09] & \textbf{90.8} & 0 \\ % aurn_pm25 cluster krg best=sw_snap_global/abs
+ & Isolated & SW (local) & \textbf{93.3} & 0 & 1.11 [1.11, 1.12] & \textbf{91.5} & 0 \\ % aurn_pm25 isolated krg best=sw_snap_local/abs
+\addlinespace[2pt]
+NREL-AL & Cluster & SW (local) & \textbf{90.1} & 12 & 1.05 [1.04, 1.07] & \textbf{91.3} & 2 \\ % nrel_al cluster krg best=sw_snap_local/abs
+ & Isolated & none & -- & -- & -- & 85.1 & 50 \\ % nrel_al isolated krg best=none
+\bottomrule
+\end{tabular}
+% the 10 cells, base krg: GapCal nominal in 8/10; a competitor is nominal in 8; ratio best/GapCal 95% CI above 1 (GapCal significantly better) 8, below 1 0, contains 1 0, fewer than 2 pairs 0
+% the 8 air-quality cells, base krg: GapCal nominal in 7/8; a competitor is nominal in 7; ratio best/GapCal 95% CI above 1 (GapCal significantly better) 7, below 1 0, contains 1 0, fewer than 2 pairs 0

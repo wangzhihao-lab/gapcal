@@ -1,0 +1,14 @@
+% Generated 2026-11-12T02:05:59-08:00 by: code/paper_datasets.py build --data-dir data/clean --splits-dir splits/cloud_c9i_20261111 --admin-dir splits/admin_20261111 --out-dir paper/tables/datasets
+\begin{tabular}{@{}llrllrrl@{}}
+\toprule
+Dataset & Variable & Sensors & Step & Period & NN dist. (km) & Gap dist. (km) & Source \\
+\midrule
+AQI-36 & PM$_{2.5}$ ($\mu$g/m$^3$) & 36 & 1 h & 2014-05--2015-04 & 7.2 & 21.6 & TorchSpatiotemporal \\
+AQI-437 & PM$_{2.5}$ ($\mu$g/m$^3$) & 437 & 1 h & 2014-05--2015-04 & 6.0 & 97.4 & Urban Air / TorchSpatiotemporal \\
+AQS & PM$_{2.5}$ ($\mu$g/m$^3$) & 778 & 1 h & 2023-01--2023-12 & 25.7 & 299.6 & US EPA AQS \\
+AURN & PM$_{2.5}$ ($\mu$g/m$^3$) & 98 & 1 h & 2023-01--2023-12 & 13.5 & 69.0 & UK-AIR (Defra) \\
+NREL-AL$^{\ast}$ & PV capacity factor & 137 & 10 min & 2006-01--2006-12 & 9.3 & 57.3 & NREL / Zenodo 4656144 \\
+METR-LA & Speed (mph) & 207 & 5 min & 2012-03--2012-06 & 0.10 & 2.4 & TorchSpatiotemporal \\
+PEMS-BAY & Speed (mph) & 325 & 5 min & 2017-01--2017-06 & 0.04 & 2.7 & TorchSpatiotemporal \\
+\bottomrule
+\end{tabular}

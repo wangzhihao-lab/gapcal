@@ -1,0 +1,35 @@
+% generated 2026-11-25 03:55:57 by: code/paper_tables_width.py
+% mean interval width (ug/m3) of the rows of tab_confirm.tex (Table III): kriging predictor, frozen protocol (calibration and test times interleaved; the Cov. column of tab_confirm.tex), administrative hold-outs; nothing run
+% Width = mean over the held-out units (deployments) of the per-deployment mean interval width 2h over the valid (target, test time) pairs, in the unit of the readings (ug/m3); per deployment the opponents and the kriging interval (uk_e7.evaluate width_finite) average over the pairs with a bounded interval, the e17fam rows (GapCal, GapCal-RW, HCP-R; e10_local.deploy_metrics) over the pairs of the targets bounded at every test time; the deployment mean is e17_conf_report.stats (= width_mean of cells_v46.csv)
+% unbounded pairs (deployment mean of the share): sLSCP AQS 2024 2.6%, AQS 2022 3.9%, AURN 2024 2.8%, EEA 2024 36.6%, EEA 2025 37.3%; every other row none; cells with more than 5% unbounded pairs (Ratio -- in tab_confirm.tex) are unmarked, width over the bounded pairs only; the caption names them
+% marks as tab_confirm.tex: $^{\S}$ Kriging interval = E25 (added after the confirmations, f +- z sigma_OK, no calibration); $^{\ast}$ = linear predictor only (its LR numbers); $^{\dagger}$ = our adaptation
+% sources: evidence/E17_conf_report.csv (AQS, AURN) and evidence/E23_conf_report.csv (EEA), entry compare, metric width; evidence/E25_krigvar.csv width_mean (Kriging interval); not in E23: EEA 2024 fam_f01_gw: E18_family_eea2024; EEA 2025 fam_f01_gw: E18_family_eea2025; EEA 2024 naive_snap: cells_v46; EEA 2025 naive_snap: cells_v46 (E18 section 5 width_mean; cells_v46.csv width_mean checked against the mean of width_finite in runs/e23_eea/<year>/heavy); source of every cell in the row comment
+% Kriging MAE at the held-out sensors = mean over the held-out units of mae_krg (mean |reading - kriging prediction| over the valid test pairs of the held-out sensors, code/uk_e7.py) in deploy.csv of the cheap group (runs/e17_conf/y2024/cheap, runs/e17_conf/y2022/cheap, runs/e17_conf/aurn2024/cheap, runs/e23_eea/eea2024/cheap, runs/e23_eea/eea2025/cheap); equal per deployment to mae_krg of the heavy group
+\begin{tabular}{@{}l*{5}{r}@{}}
+\toprule
+Method & \multicolumn{1}{c}{AQS 2024 (46)} & \multicolumn{1}{c}{AQS 2022 (42)} & \multicolumn{1}{c}{AURN 2024 (12)} & \multicolumn{1}{c}{EEA 2024 (23)} & \multicolumn{1}{c}{EEA 2025 (23)} \\
+\midrule
+Kriging interval$^{\S}$ & 15.2 & 17.3 & 11.1 & 23.8 & 26.5 \\ % krig_int abs [krigvar] base krg, predictor krg; from E25
+\midrule
+Split CP & 11.7 & 11.6 & 8.3 & 13.5 & 12.5 \\ % scp_b abs [cheap] base krg, predictor krg; from E17, E23
+Split CP (scaled) & 15.4 & 16.8 & 11.1 & 27.5 & 25.7 \\ % scp_a norm [cheap] base krg, predictor krg; from E17, E23
+GeoCP & 11.0 & 11.5 & 8.8 & 23.2 & 21.6 \\ % geocp_alg1 abs [cheap] base krg, predictor krg; from E17, E23
+Cluster-aware CP & 11.0 & 11.6 & 8.5 & 22.4 & 22.2 \\ % clustercp abs [cheap] base krg, predictor krg; from E17, E23
+LSCP-QR$^{\ast}$ & 10.9 & 11.5 & 8.1 & 17.5 & 16.5 \\ % lscp_jx abs [heavy] base lr, predictor lr; from E17, E23
+\midrule
+OmniST-M & 13.1 & 12.7 & 9.0 & 16.1 & 15.4 \\ % omnist abs [cheap] base krg, predictor krg; from E17, E23
+Conditional CP & 13.6 & 13.3 & 8.9 & 16.1 & 16.0 \\ % condconf abs [heavy] base krg, predictor krg; from E17, E23
+\midrule
+Split CP (per time) & 15.7 & 15.6 & 11.5 & 19.8 & 17.5 \\ % naive_snap abs [heavy] base krg, predictor gp; from E17, cells_v46
+SW & 13.2 & 13.2 & 10.4 & 18.6 & 16.4 \\ % sw_snap_global abs [heavy] base krg, predictor gp; from E17, E23
+GSCP & 13.5 & 13.5 & 10.6 & 19.0 & 16.8 \\ % gscp_snap_global abs [heavy] base krg, predictor gp; from E17, E23
+sLSCP & 16.0 & 17.1 & 13.4 & 31.9 & 28.0 \\ % slscp_snap_global abs [heavy] base krg, predictor gp; from E17, E23
+DM-Mask$^{\dagger}$ & 13.8 & 13.7 & 10.2 & 18.0 & 16.5 \\ % cpmda_radius abs [cheap] base krg, predictor krg; from E17, E23
+\midrule
+HCP-R$^{\dagger}$ & 14.3 & 14.9 & 20.5 & 36.5 & 33.7 \\ % hcp_jk abs [e17fam] base krg, predictor krg; from E17, E23
+\GapCal{}-RW & 14.6 & 15.5 & 21.3 & 30.8 & 28.6 \\ % gam_t_global_f01_gw abs [e17fam] base krg, predictor krg; from E17, E18_family_eea2024, E18_family_eea2025
+\GapCal{} & 14.4 & 15.3 & 10.4 & 22.9 & 21.2 \\ % gam_t_global_f01 abs [e17fam] base krg, predictor krg; from E17, E23
+\midrule
+Kriging MAE at the held-out sensors & 3.0 & 3.2 & 2.2 & 5.9 & 5.5 \\ % mae_krg [cheap]
+\bottomrule
+\end{tabular}

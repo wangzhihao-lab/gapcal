@@ -1,0 +1,32 @@
+% generated 2026-11-25 01:07:10 by: code/e29_table.py
+% evidence/E29_ignnk_opp.csv (code/e29_report.py) and the IGNNK loo_t_sc rows of evidence/E22_ignnk_conf.csv; added after the confirmation
+\begin{tabular}{@{}l*{6}{r}@{}}
+\toprule
+ & \multicolumn{3}{c}{AQS 2024 (46)} & \multicolumn{3}{c}{AURN 2024 (12)} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Method & Cov. & $<$85 & Ratio & Cov. & $<$85 & Ratio \\
+\midrule
+Split CP & 78.0 & 67 & 1.19 & 85.8 & 42 & 1.14 \\ % loo_global_sc
+Split CP (scaled) & 81.1 & 54 & 1.27 & 88.2 & 17 & 1.16 \\ % scp_a_norm
+Split CP, random masks & 81.5 & 50 & 1.16 & 86.5 & 33 & 1.14 \\ % scp_a
+Split CP, masks of the gap's share & 77.8 & 70 & 1.19 & 86.2 & 42 & 1.14 \\ % scp_c
+GeoCP & 84.3 & 50 & 1.11 & 86.8 & 33 & 1.14 \\ % geocp_alg1
+GeoCP, weight at $+\infty$ & 84.8 & 50 & 1.10 & 90.2 & 17 & -- \\ % geocp_atom
+Cluster-aware CP & 83.4 & 52 & 1.13 & 86.2 & 33 & 1.15 \\ % clustercp
+Cluster-aware CP (scaled) & 84.6 & 48 & 1.29 & 87.7 & 17 & 1.17 \\ % clustercp_norm
+\midrule
+OmniST-M & 86.0 & 39 & 1.11 & 85.9 & 42 & 1.15 \\ % omnist
+OmniST-M (scaled) & 82.8 & 50 & 1.28 & 87.0 & 17 & 1.16 \\ % omnist_norm
+Conditional CP & 85.4 & 41 & 1.11 & 85.7 & 58 & 1.16 \\ % condconf
+Conditional CP (scaled) & 81.0 & 57 & 1.28 & 85.5 & 33 & 1.17 \\ % condconf_norm
+LSCP-QR-D$^{\dagger}$ & \textbf{89.4} & 15 & 0.74 & 84.8 & 50 & 0.98$^{\circ}$ \\ % lscp_jx_dist
+\midrule
+DM-Mask$^{\dagger}$ & \textbf{90.5} & 20 & 1.09 & \textbf{90.2} & 8 & 1.14 \\ % cpmda_radius
+\midrule
+HCP-R$^{\dagger}$ & \textbf{91.7} & 17 & 1.15 & \textbf{98.1} & 0 & 1.56 \\ % hcp_jk
+Split CP, learned scale & 85.5 & 43 & 0.99$^{\circ}$ & 86.7 & 33 & 1.01$^{\circ}$ \\ % loo_t_sc
+\GapCal{} & \textbf{92.8} & 9 & 1.00 & \textbf{92.9} & 0 & 1.00 \\ % gam_t_global_f01
+\GapCal{}-RW & \textbf{92.3} & 9 & 0.99 & \textbf{98.8} & 0 & 1.54 \\ % gam_t_global_f01_gw
+\GapCal{}-R & \textbf{95.9} & 0 & 1.09 & \textbf{96.7} & 0 & 1.18 \\ % fam_pac_t
+\bottomrule
+\end{tabular}

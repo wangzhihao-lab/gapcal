@@ -1,0 +1,7 @@
+aqs_pm25 exit 0
+aurn_pm25 exit 0
+nrel_al exit 0
+pems_bay exit 0
+metr_la exit 0
+aqi437 exit 0
+aqi36 exit 0

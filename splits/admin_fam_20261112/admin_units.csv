@@ -1,0 +1,97 @@
+dataset,deploy,unit_type,unit_id,n_targets,n_observed
+aqi437,1000,city,1,36,401
+aqi437,1001,city,4,11,426
+aqi437,1002,city,6,27,410
+aqi437,1003,city,9,42,395
+aqi437,1004,city,10,15,422
+aqi437,1005,city,11,25,412
+aqi437,1006,city,13,18,419
+aqi437,1007,city,14,9,428
+aqi437,1008,city,17,28,409
+aqi437,1009,city,19,20,417
+aqi437,1010,city,20,14,423
+aqi437,1011,city,21,16,421
+aqi437,1012,city,22,12,425
+aqi437,1013,city,23,13,424
+aqi437,1014,city,24,3,434
+aqi437,1015,city,25,5,432
+aqi437,1016,city,26,8,429
+aqi437,1017,city,27,6,431
+aqi437,1018,city,28,7,430
+aqi437,1019,city,29,7,430
+aqi437,1020,city,30,6,431
+aqi437,1021,city,31,4,433
+aqi437,1022,city,32,3,434
+aqi437,1023,city,33,4,433
+aqi437,1024,city,34,6,431
+aqi437,1025,city,35,3,434
+aqi437,1026,city,36,5,432
+aqi437,1027,city,37,3,434
+aqi437,1028,city,38,3,434
+aqi437,1029,city,40,3,434
+aqi437,1030,city,41,4,433
+aqi437,1031,city,42,4,433
+aqi437,1032,city,128,7,430
+aqi437,1033,city,149,15,422
+aqi437,1034,city,151,12,425
+aqi437,1035,city,152,6,431
+aqi437,1036,city,159,6,431
+aqi437,1037,city,160,8,429
+aqi437,1038,city,311,5,432
+aqi437,1039,city,371,4,433
+aqs_pm25,1000,state,01,11,767
+aqs_pm25,1001,state,04,18,760
+aqs_pm25,1002,state,06,105,673
+aqs_pm25,1003,state,08,15,763
+aqs_pm25,1004,state,09,8,770
+aqs_pm25,1005,state,10,8,770
+aqs_pm25,1006,state,12,25,753
+aqs_pm25,1007,state,13,16,762
+aqs_pm25,1008,state,17,19,759
+aqs_pm25,1009,state,18,22,756
+aqs_pm25,1010,state,19,6,772
+aqs_pm25,1011,state,20,7,771
+aqs_pm25,1012,state,21,18,760
+aqs_pm25,1013,state,22,5,773
+aqs_pm25,1014,state,23,9,769
+aqs_pm25,1015,state,24,11,767
+aqs_pm25,1016,state,25,18,760
+aqs_pm25,1017,state,26,22,756
+aqs_pm25,1018,state,27,21,757
+aqs_pm25,1019,state,28,8,770
+aqs_pm25,1020,state,29,12,766
+aqs_pm25,1021,state,30,18,760
+aqs_pm25,1022,state,31,6,772
+aqs_pm25,1023,state,32,20,758
+aqs_pm25,1024,state,33,6,772
+aqs_pm25,1025,state,34,15,763
+aqs_pm25,1026,state,35,12,766
+aqs_pm25,1027,state,36,6,772
+aqs_pm25,1028,state,37,21,757
+aqs_pm25,1029,state,38,9,769
+aqs_pm25,1030,state,39,28,750
+aqs_pm25,1031,state,40,13,765
+aqs_pm25,1032,state,41,14,764
+aqs_pm25,1033,state,42,38,740
+aqs_pm25,1034,state,44,6,772
+aqs_pm25,1035,state,45,11,767
+aqs_pm25,1036,state,46,9,769
+aqs_pm25,1037,state,47,18,760
+aqs_pm25,1038,state,48,46,732
+aqs_pm25,1039,state,49,20,758
+aqs_pm25,1040,state,51,10,768
+aqs_pm25,1041,state,53,20,758
+aqs_pm25,1042,state,55,20,758
+aqs_pm25,1043,state,56,16,762
+aurn_pm25,1000,region,Central Scotland,6,92
+aurn_pm25,1001,region,East Midlands,4,94
+aurn_pm25,1002,region,Eastern,9,89
+aurn_pm25,1003,region,Greater London,10,88
+aurn_pm25,1004,region,North East,6,92
+aurn_pm25,1005,region,North West & Merseyside,11,87
+aurn_pm25,1006,region,Northern Ireland,3,95
+aurn_pm25,1007,region,South East,11,87
+aurn_pm25,1008,region,South Wales,5,93
+aurn_pm25,1009,region,South West,10,88
+aurn_pm25,1010,region,West Midlands,8,90
+aurn_pm25,1011,region,Yorkshire & Humberside,12,86

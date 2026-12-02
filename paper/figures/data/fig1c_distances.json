@@ -1,0 +1,211 @@
+{
+ "generated": "2026-11-30T01:59:22+00:00",
+ "script": "code/fig1c_distances.py",
+ "inputs_sha256": {
+  "data_e23/eea2024/clean/aqs_pm25.npz": "4998037b721d451268790a6670077ceb1c7325522029f6c73c60861b99ec6553",
+  "splits/e23_eea2024_admin/splits_aqs_pm25_cluster_1000-1023.npz": "03b68653653d1ebd9b4f562a55f2420477659cb340c02926ccde69247265f1c6",
+  "splits/e23_eea2024_admin/admin_units.csv": "a8eaef4d675794581ae00511d5b02570b478e20432dcc61550ec0ba83fc4f116"
+ },
+ "n_sensors": 1520,
+ "n_deploy": 23,
+ "n_targets_pooled": 1513,
+ "share_sparse_pooled": 0.8678122934567085,
+ "share_sparse_median_over_deploy": 0.95,
+ "tgt_nn_median_pooled_km": 132.69674472451317,
+ "tgt_nn_median_of_deploy_medians_km": 137.80972452618207,
+ "loo_nn_median_of_deploy_medians_km": 8.463044700543294,
+ "loo_q90_median_over_deploy_km": 41.94314100463115,
+ "loo_q90_range_km": [
+  39.69074227591168,
+  47.8883703440046
+ ],
+ "full_network_nn_median_km": 8.499683198575443,
+ "full_network_nn_q90_km": 41.99155163069446,
+ "share_targets_beyond_full_q90": 0.8797091870456047,
+ "per_deploy": [
+  {
+   "deploy": 1000,
+   "n_targets": 65,
+   "loo_q90_km": 42.184499653285066,
+   "tgt_nn_med_km": 57.96601950314393,
+   "loo_nn_med_km": 8.547248386543885,
+   "share_sparse": 0.8769230769230769
+  },
+  {
+   "deploy": 1001,
+   "n_targets": 13,
+   "loo_q90_km": 41.90956603955114,
+   "tgt_nn_med_km": 112.20001303661574,
+   "loo_nn_med_km": 8.463044700543294,
+   "share_sparse": 0.9230769230769231
+  },
+  {
+   "deploy": 1002,
+   "n_targets": 81,
+   "loo_q90_km": 43.03566219469225,
+   "tgt_nn_med_km": 41.14539015722565,
+   "loo_nn_med_km": 8.822672823082266,
+   "share_sparse": 0.38271604938271603
+  },
+  {
+   "deploy": 1003,
+   "n_targets": 86,
+   "loo_q90_km": 42.96624650784782,
+   "tgt_nn_med_km": 49.85912465847565,
+   "loo_nn_med_km": 8.764625561751918,
+   "share_sparse": 0.5697674418604651
+  },
+  {
+   "deploy": 1004,
+   "n_targets": 325,
+   "loo_q90_km": 47.8883703440046,
+   "tgt_nn_med_km": 115.07180559534149,
+   "loo_nn_med_km": 8.585451744396817,
+   "share_sparse": 0.8584615384615385
+  },
+  {
+   "deploy": 1005,
+   "n_targets": 189,
+   "loo_q90_km": 42.21327407058974,
+   "tgt_nn_med_km": 243.11404673005276,
+   "loo_nn_med_km": 8.838337368806254,
+   "share_sparse": 0.9682539682539683
+  },
+  {
+   "deploy": 1006,
+   "n_targets": 22,
+   "loo_q90_km": 40.98464771526634,
+   "tgt_nn_med_km": 334.13021444177525,
+   "loo_nn_med_km": 8.443743210048563,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1007,
+   "n_targets": 225,
+   "loo_q90_km": 39.69074227591168,
+   "tgt_nn_med_km": 210.09284650609078,
+   "loo_nn_med_km": 8.117833670169258,
+   "share_sparse": 0.9377777777777778
+  },
+  {
+   "deploy": 1008,
+   "n_targets": 23,
+   "loo_q90_km": 41.73645168837755,
+   "tgt_nn_med_km": 231.65797525652073,
+   "loo_nn_med_km": 8.304951954672237,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1009,
+   "n_targets": 10,
+   "loo_q90_km": 41.75128208672906,
+   "tgt_nn_med_km": 69.4850021624928,
+   "loo_nn_med_km": 8.304951954672237,
+   "share_sparse": 0.7
+  },
+  {
+   "deploy": 1010,
+   "n_targets": 84,
+   "loo_q90_km": 42.86010746335753,
+   "tgt_nn_med_km": 199.98584812241546,
+   "loo_nn_med_km": 8.615991396049873,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1011,
+   "n_targets": 12,
+   "loo_q90_km": 41.73645168837755,
+   "tgt_nn_med_km": 116.57459161403537,
+   "loo_nn_med_km": 8.291637676862461,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1012,
+   "n_targets": 5,
+   "loo_q90_km": 41.891675769760404,
+   "tgt_nn_med_km": 103.37056344221917,
+   "loo_nn_med_km": 8.42444171955383,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1013,
+   "n_targets": 15,
+   "loo_q90_km": 41.9162044751572,
+   "tgt_nn_med_km": 139.36498638260977,
+   "loo_nn_med_km": 8.463044700543294,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1014,
+   "n_targets": 54,
+   "loo_q90_km": 42.86010746335753,
+   "tgt_nn_med_km": 70.6774953686119,
+   "loo_nn_med_km": 8.727104336290715,
+   "share_sparse": 0.8148148148148148
+  },
+  {
+   "deploy": 1015,
+   "n_targets": 49,
+   "loo_q90_km": 41.975013540575425,
+   "tgt_nn_med_km": 206.2259898134862,
+   "loo_nn_med_km": 8.687174094719994,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1016,
+   "n_targets": 95,
+   "loo_q90_km": 41.574266994748555,
+   "tgt_nn_med_km": 162.86342096388822,
+   "loo_nn_med_km": 7.570986732097826,
+   "share_sparse": 0.9157894736842105
+  },
+  {
+   "deploy": 1017,
+   "n_targets": 19,
+   "loo_q90_km": 41.88475567189249,
+   "tgt_nn_med_km": 216.68617658410713,
+   "loo_nn_med_km": 8.304951954672237,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1018,
+   "n_targets": 29,
+   "loo_q90_km": 42.140394441765515,
+   "tgt_nn_med_km": 357.2090353259381,
+   "loo_nn_med_km": 8.615991396049873,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1019,
+   "n_targets": 12,
+   "loo_q90_km": 41.94314100463115,
+   "tgt_nn_med_km": 137.80972452618207,
+   "loo_nn_med_km": 8.443743210048563,
+   "share_sparse": 1.0
+  },
+  {
+   "deploy": 1020,
+   "n_targets": 40,
+   "loo_q90_km": 40.629211069164626,
+   "tgt_nn_med_km": 196.801181615806,
+   "loo_nn_med_km": 8.547248386543885,
+   "share_sparse": 0.95
+  },
+  {
+   "deploy": 1021,
+   "n_targets": 13,
+   "loo_q90_km": 42.17011244463272,
+   "tgt_nn_med_km": 46.734568053659764,
+   "loo_nn_med_km": 8.51108441261946,
+   "share_sparse": 0.6923076923076923
+  },
+  {
+   "deploy": 1022,
+   "n_targets": 47,
+   "loo_q90_km": 42.37065730551888,
+   "tgt_nn_med_km": 74.7754135281587,
+   "loo_nn_med_km": 8.117833670169258,
+   "share_sparse": 0.7659574468085106
+  }
+ ]
+}

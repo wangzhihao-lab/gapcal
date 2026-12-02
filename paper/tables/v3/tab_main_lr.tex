@@ -1,0 +1,27 @@
+% generated 2026-11-13 07:11:02 by: code/paper_tables_v3.py build --out-dir paper/tables/v3
+\begin{tabular}{@{}l*{20}{r}@{}}
+\toprule
+ & \multicolumn{4}{c}{AQI-36} & \multicolumn{4}{c}{AQI-437} & \multicolumn{4}{c}{AQS} & \multicolumn{4}{c}{AURN} & \multicolumn{4}{c}{NREL-AL} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-13} \cmidrule(lr){14-17} \cmidrule(lr){18-21}
+ & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} & \multicolumn{2}{c}{Cluster} & \multicolumn{2}{c}{Isolated} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11} \cmidrule(lr){12-13} \cmidrule(lr){14-15} \cmidrule(lr){16-17} \cmidrule(lr){18-19} \cmidrule(lr){20-21}
+Method & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio \\
+\midrule
+Split CP & 83.4 & 1.30 & 82.2 & 1.33 & 73.4 & 1.57 & 81.7 & 1.46 & 79.6 & 1.28 & 86.4 & 1.26 & 84.7 & 1.22 & 89.1 & 1.20 & 81.0 & 1.17 & 82.7 & 1.13 \\ % scp_b abs
+Split CP (scaled) & 83.9 & 1.05 & 83.0 & 1.06 & 73.7 & 1.28 & 87.1 & 1.11 & 76.5 & 1.21 & 87.7 & 1.11 & 83.5 & 1.15 & \textbf{89.6} & 1.15 & 85.2 & 1.10 & 84.7 & 1.14 \\ % scp_a norm
+GeoCP & 82.8 & 1.31 & 81.8 & 1.34 & 75.9 & 1.41 & 86.6 & 1.28 & 78.4 & 1.29 & 87.3 & 1.21 & 83.8 & 1.24 & 89.4 & 1.19 & 83.8 & 1.11 & 86.4 & 1.09 \\ % geocp_alg1 abs
+Cluster-aware CP & 84.5 & 1.31 & 83.1 & 1.35 & 74.6 & 1.44 & 86.8 & 1.28 & 78.1 & 1.30 & 87.2 & 1.21 & 83.7 & 1.24 & 89.0 & 1.20 & 84.1 & 1.11 & 86.8 & 1.08 \\ % clustercp abs
+LSCP-QR & 82.6 & 1.03 & 83.0 & 1.04 & 70.7 & 1.32 & 86.0 & 1.08 & 76.3 & 1.18 & 87.2 & 1.06 & 83.3 & 1.10 & \textbf{89.6} & 1.03 & 82.9 & 1.04 & 85.1 & 1.05 \\ % lscp_jx abs
+\midrule
+OmniST-M & \textbf{90.2} & 1.25 & 88.3 & 1.27 & 82.6 & 1.42 & 89.4 & 1.37 & 84.6 & 1.23 & \textbf{90.0} & 1.24 & 87.5 & 1.20 & \textbf{90.2} & 1.20 & \textbf{90.5} & 1.09 & 88.0 & 1.04 \\ % omnist abs
+Conditional CP & \textbf{89.3} & 1.24 & 88.3 & 1.26 & 81.5 & 1.44 & 87.0 & 1.38 & 86.8 & 1.21 & \textbf{90.5} & 1.25 & 86.5 & 1.22 & \textbf{91.3} & 1.21 & \textbf{89.7} & 1.09 & 86.5 & 1.06 \\ % condconf abs
+\midrule
+SW & 89.9 & -- & 87.4 & -- & \textbf{90.7} & 1.25 & 88.0 & 1.13 & \textbf{92.2} & 1.06 & \textbf{90.9} & 1.16 & \textbf{91.5} & 1.05 & \textbf{93.3} & 1.10 & \textbf{90.1} & 1.02 & 84.6 & 1.05 \\ % sw_snap_global abs
+GSCP & 89.6 & -- & 87.2 & -- & \textbf{90.6} & 1.27 & 88.1 & 1.17 & \textbf{92.3} & 1.06 & \textbf{91.0} & 1.20 & \textbf{91.5} & 1.06 & \textbf{93.2} & 1.12 & \textbf{90.3} & 1.02 & 84.6 & 1.07 \\ % gscp_snap_global abs
+sLSCP & 99.6 & -- & 99.7 & -- & 96.2 & -- & \textbf{92.7} & 1.11 & 94.8 & -- & \textbf{93.4} & 1.14 & 93.8 & -- & 94.6 & -- & 95.3 & -- & 90.5 & -- \\ % slscp_snap_global abs
+DM-Mask$^{\dagger}$ & \textbf{91.0} & 1.24 & 88.1 & 1.24 & \textbf{89.5} & 1.46 & 89.2 & 1.38 & \textbf{90.5} & 1.19 & \textbf{91.5} & 1.25 & \textbf{90.5} & 1.19 & \textbf{92.4} & 1.20 & \textbf{89.2} & 1.07 & 85.3 & 1.07 \\ % cpmda_radius abs
+\midrule
+Split CP, learned scale & \textbf{89.6} & 1.00 & 88.9 & 1.02 & 82.7 & 1.05 & \textbf{90.4} & 1.01 & 86.6 & 1.03 & \textbf{89.9} & 1.01 & \textbf{90.9} & 1.04 & \textbf{90.4} & 1.01 & \textbf{93.6} & 1.06 & 88.1 & 0.96 \\ % loo_t_sc abs
+\GapCal{} & \textbf{91.7} & 1.00 & 88.6 & 1.00 & \textbf{90.9} & 1.00 & \textbf{91.1} & 1.00 & \textbf{89.7} & 1.00 & \textbf{90.7} & 1.00 & \textbf{90.5} & 1.00 & \textbf{91.4} & 1.00 & \textbf{90.9} & 1.00 & 85.4 & 1.00 \\ % gam_t_global abs
+\bottomrule
+\end{tabular}

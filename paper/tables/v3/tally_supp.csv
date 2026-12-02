@@ -1,0 +1,22 @@
+name,label,n_cells,n_nominal,n_nominal_judged,nom_wider,nom_tie,nom_sharper,nom_no_ratio,min_cov,max_inf_share
+cpmda_radius/abs,DM-Mask$^{\dagger}$,16,14,14,14,0,0,0,0.8652878764,0
+naive_snap/abs,Kriging interval,16,14,14,14,0,0,0,0.8674843644,0
+slscp_snap_global/abs,sLSCP,16,16,12,8,4,0,0,0.9084793873,0.4229519214
+sw_snap_local/abs,SW (local),16,12,12,8,4,0,0,0.851226361,0
+sw_snap_global/abs,SW,16,12,12,9,3,0,0,0.8468770001,0
+gscp_snap_global/abs,GSCP,16,12,12,10,2,0,0,0.8519207841,0
+condconf/abs,Conditional CP,16,10,10,10,0,0,0,0.824690142,0
+omnist/abs,OmniST-M,16,10,10,10,0,0,0,0.8092927003,0
+hcp_jk/abs,HCP-R$^{\dagger}$,6,6,6,6,0,0,0,0.9193946516,0
+omnist/norm,OmniST-M (scaled),16,6,6,6,0,0,0,0.7948470258,0
+lscp_jx_dist/abs,LSCP-QR-D$^{\dagger}$,8,5,5,3,2,0,0,0.8437968483,0
+clustercp/abs,Cluster-aware CP,16,4,4,4,0,0,0,0.7830493562,0
+clustercp/norm,Cluster-aware CP (scaled),16,4,4,4,0,0,0,0.782455429,0
+geocp_alg1/abs,GeoCP,16,4,4,4,0,0,0,0.7917580019,0
+scp_a/abs,"Split CP, random masks",16,4,4,4,0,0,0,0.7655415114,0
+scp_a/norm,Split CP (scaled),16,4,4,4,0,0,0,0.7811469367,0
+scp_c/abs,"Split CP, masks of the gap's share",16,4,4,4,0,0,0,0.7675685999,0
+scp_b/abs,Split CP,16,3,3,3,0,0,0,0.7589294963,0
+lscp_jx/abs,LSCP-QR,8,2,2,1,1,0,0,0.7493666129,0
+condconf/norm,Conditional CP (scaled),8,2,2,2,0,0,0,0.7992024152,0
+geocp_atom/abs,"GeoCP, weight at $+\infty$",16,6,2,2,0,0,0,0.856821794,0.319258558

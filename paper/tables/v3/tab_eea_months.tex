@@ -1,0 +1,25 @@
+% generated 2026-11-18 02:33:45 by: code/paper_tables_e24.py
+% post hoc (by month; computed after the outcome of the external confirmation was known; E9 is the five blocks pooled); EEA 2024, each of the 23 countries held out (one deployment each); read with read_group and t_interval of code/e23_indep_check.py
+% Split CP = loo_global_sc, HCP-R = hcp_jk ($^{\dagger}$ our adaptation), GapCal-RW = gam_t_global_f01_gw (region weights), GapCal = gam_t_global_f01, all four of the e17fam group; every cell = mean deployment coverage (%) over the countries
+% bold = nominal (mean >= 89% and upper end of the t 95% interval >= 90%)
+% Aug. ... Dec. = rule R: test block 2 ... 6 of the six blocks of the second half of the year (about one month each; first test hour of each block checked against the month of the header), calibrated on the block before; runs/e23_eea/R_b{2..6}/eea2024/e17fam
+% 3 mo., 5 mo. = rule L: calibrated once on block 1, tested on block 4 and block 6 (about 3 and 5 months after the calibration block); runs/e24_eea_lag/L_b{4,6}/eea2024/e17fam
+\begin{tabular}{@{}l*{7}{r}@{}}
+\toprule
+ & \multicolumn{5}{c}{Calibration on the block before} & \multicolumn{2}{c}{On block 1} \\
+\cmidrule(lr){2-6} \cmidrule(lr){7-8}
+Method & Aug. & Sep. & Oct. & Nov. & Dec. & 3 mo. & 5 mo. \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Kriging predictor}} \\
+Split CP & 76.8 & 76.0 & 68.9 & 60.4 & 69.5 & 66.6 & 50.5 \\ % loo_global_sc
+HCP-R$^{\dagger}$ & \textbf{93.1} & \textbf{92.2} & 88.8 & 84.3 & \textbf{93.0} & 85.1 & 69.4 \\ % hcp_jk
+\GapCal{}-RW & \textbf{94.3} & \textbf{93.4} & \textbf{92.5} & \textbf{89.5} & \textbf{93.4} & \textbf{90.1} & 79.3 \\ % gam_t_global_f01_gw
+\GapCal{} & \textbf{91.6} & \textbf{90.5} & 87.5 & 82.0 & 86.2 & 85.8 & 73.5 \\ % gam_t_global_f01
+\midrule
+\multicolumn{8}{@{}l}{\emph{Linear predictor}} \\
+Split CP & 75.7 & 74.4 & 68.5 & 60.0 & 68.4 & 66.3 & 51.7 \\ % loo_global_sc
+HCP-R$^{\dagger}$ & \textbf{92.9} & \textbf{92.2} & 88.7 & 84.6 & \textbf{92.9} & 85.0 & 70.3 \\ % hcp_jk
+\GapCal{}-RW & \textbf{94.2} & \textbf{93.5} & \textbf{93.0} & \textbf{90.1} & \textbf{93.7} & \textbf{91.4} & 83.5 \\ % gam_t_global_f01_gw
+\GapCal{} & \textbf{91.2} & \textbf{90.4} & 88.1 & 83.5 & 87.3 & 87.1 & 78.0 \\ % gam_t_global_f01
+\bottomrule
+\end{tabular}

@@ -1,0 +1,34 @@
+% generated 2026-11-13 07:04:57 by: code/e19_weighted_coverage.py
+% row label corrected by code/paper_tables_relabel.py: 'Kriging interval' -> 'Split CP (per time)' (naive_snap is split conformal prediction at every test time around the mean of the fitting set, not a kriging interval)
+% post-hoc (added after the confirmation data were read): reading-weighted pooling over all (location, time) pairs of the held-out units; evidence/E19_weighted_coverage.md
+% Cov. = sum n cov / sum n; minus/plus: paired deployment-bootstrap 95% interval of the difference to GapCal below/above 0; Unb. = pooled share of unbounded pairs; Ratio = pooled interval score over bounded pairs (weights n_b = n (1 - inf)) / GapCal's, circle: interval contains 1, --: not comparable (Unb. above 5%)
+% incomplete deployment sets (no numbers): none
+\begin{tabular}{@{}l*{18}{r}@{}}
+\toprule
+ & \multicolumn{9}{c}{Development data} & \multicolumn{9}{c}{Data not used before the method was frozen} \\
+\cmidrule(lr){2-10} \cmidrule(lr){11-19}
+ & \multicolumn{3}{c}{AQI-437 (40)} & \multicolumn{3}{c}{AQS 2023 (44)} & \multicolumn{3}{c}{AURN 2023 (12)} & \multicolumn{3}{c}{AQS 2024 (46)} & \multicolumn{3}{c}{AQS 2022 (42)} & \multicolumn{3}{c}{AURN 2024 (12)} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10} \cmidrule(lr){11-13} \cmidrule(lr){14-16} \cmidrule(lr){17-19}
+Method & Cov. & Unb. & Ratio & Cov. & Unb. & Ratio & Cov. & Unb. & Ratio & Cov. & Unb. & Ratio & Cov. & Unb. & Ratio & Cov. & Unb. & Ratio \\
+\midrule
+Split CP & 79.4$^{-}$ & 0.0 & 1.55 & 82.7$^{-}$ & 0.0 & 1.20 & 87.1$^{-}$ & 0.0 & 1.17 & 84.0$^{-}$ & 0.0 & 1.14 & 83.9$^{-}$ & 0.0 & 1.26 & 86.4$^{-}$ & 0.0 & 1.14 \\ % scp_b abs [cheap]
+Split CP (scaled) & 79.5$^{-}$ & 0.0 & 1.18 & 80.6$^{-}$ & 0.0 & 1.14 & 88.2$^{-}$ & 0.0 & 1.14 & 81.6$^{-}$ & 0.0 & 1.15 & 83.1$^{-}$ & 0.0 & 1.15 & 87.1$^{-}$ & 0.0 & 1.11 \\ % scp_a norm [cheap]
+GeoCP & 80.3$^{-}$ & 0.0 & 1.37 & 83.1$^{-}$ & 0.0 & 1.16 & 87.9$^{-}$ & 0.0 & 1.17 & 83.6$^{-}$ & 0.0 & 1.10 & 84.2$^{-}$ & 0.0 & 1.20 & 87.2$^{-}$ & 0.0 & 1.13 \\ % geocp_alg1 abs [cheap]
+Cluster-aware CP & 78.7$^{-}$ & 0.0 & 1.42 & 81.9$^{-}$ & 0.0 & 1.18 & 87.7$^{-}$ & 0.0 & 1.17 & 82.9$^{-}$ & 0.0 & 1.11 & 83.0$^{-}$ & 0.0 & 1.21 & 86.9$^{-}$ & 0.0 & 1.14 \\ % clustercp abs [cheap]
+LSCP-QR & 77.7$^{-}$ & 0.0 & 1.21 & 80.7$^{-}$ & 0.0 & 1.09 & 87.3$^{-}$ & 0.0 & 1.03$^{\circ}$ & 81.8$^{-}$ & 0.0 & 1.06$^{\circ}$ & 82.4$^{-}$ & 0.0 & 1.06$^{\circ}$ & 86.3$^{-}$ & 0.0 & 1.02$^{\circ}$ \\ % lscp_jx abs [heavy]
+\midrule
+OmniST-M & 86.8 & 0.0 & 1.42 & 86.7$^{-}$ & 0.0 & 1.15 & 88.8$^{-}$ & 0.0 & 1.16 & 87.7$^{-}$ & 0.0 & 1.10 & 86.6$^{-}$ & 0.0 & 1.23 & 88.1$^{-}$ & 0.0 & 1.12 \\ % omnist abs [cheap]
+Conditional CP & 84.2$^{-}$ & 0.0 & 1.48 & 87.3$^{-}$ & 0.0 & 1.15 & 88.4$^{-}$ & 0.0 & 1.17 & 88.6$^{-}$ & 0.0 & 1.09 & 88.0$^{-}$ & 0.0 & 1.21 & 87.9$^{-}$ & 0.0 & 1.13 \\ % condconf abs [heavy]
+\midrule
+SW & 90.3 & 0.0 & 1.12 & 90.7 & 0.0 & 1.03$^{\circ}$ & 91.2 & 0.0 & 1.05 & 87.8$^{-}$ & 0.0 & 1.02$^{\circ}$ & 87.1$^{-}$ & 0.0 & 1.11 & 90.2 & 0.0 & 0.99$^{\circ}$ \\ % sw_snap_global abs [heavy]
+GSCP & 90.4 & 0.0 & 1.14 & 91.0 & 0.0 & 1.03$^{\circ}$ & 91.2 & 0.0 & 1.07 & 88.0$^{-}$ & 0.0 & 1.03 & 87.3$^{-}$ & 0.0 & 1.11 & 90.2 & 0.0 & 1.00$^{\circ}$ \\ % gscp_snap_global abs [heavy]
+sLSCP & 93.4$^{+}$ & 2.7 & 1.12 & 93.1 & 3.6 & 1.08 & 92.5$^{+}$ & 0.6 & 1.11 & 91.5 & 5.1 & -- & 91.9 & 7.3 & -- & 92.7$^{+}$ & 1.0 & 1.07 \\ % slscp_snap_global abs [heavy]
+DM-Mask$^{\dagger}$ & 89.4 & 0.0 & 1.38 & 89.4 & 0.0 & 1.13 & 90.6 & 0.0 & 1.16 & 89.8 & 0.0 & 1.08 & 89.0$^{-}$ & 0.0 & 1.21 & 90.7 & 0.0 & 1.12 \\ % cpmda_radius abs [cheap]
+Split CP (per time) & 89.2 & 0.0 & 1.65 & 89.6 & 0.0 & 1.16 & 91.2 & 0.0 & 1.18 & 89.6 & 0.0 & 1.09 & 89.7 & 0.0 & 1.05$^{\circ}$ & 90.1 & 0.0 & 1.11 \\ % naive_snap abs [heavy]
+\midrule
+HCP-R$^{\dagger}$ & 88.3 & 0.0 & 1.41 & 90.0 & 0.0 & 1.14 & 98.4$^{+}$ & 0.0 & 1.65 & 89.7 & 0.0 & 1.10 & 89.9 & 0.0 & 1.22 & 98.3$^{+}$ & 0.0 & 1.54 \\ % hcp_jk abs [e17fam]
+Split CP, learned scale & 85.9$^{-}$ & 0.0 & 1.01$^{\circ}$ & 84.9$^{-}$ & 0.0 & 1.01$^{\circ}$ & 90.3 & 0.0 & 1.00$^{\circ}$ & 87.0$^{-}$ & 0.0 & 1.00$^{\circ}$ & 86.9$^{-}$ & 0.0 & 0.99$^{\circ}$ & 87.9$^{-}$ & 0.0 & 0.99$^{\circ}$ \\ % loo_t_sc abs [ours]
+\GapCal{}-RW & 92.7$^{+}$ & 0.0 & 1.01 & 90.5 & 0.0 & 0.99 & 98.5$^{+}$ & 0.0 & 1.48 & 90.8$^{+}$ & 0.0 & 1.00$^{\circ}$ & 91.1$^{+}$ & 0.0 & 0.99$^{\circ}$ & 98.4$^{+}$ & 0.0 & 1.51 \\ % gam_t_global_f01_gw abs [e17fam]
+\GapCal{} & 90.7 & 0.0 & 1.00 & 90.3 & 0.0 & 1.00 & 91.3 & 0.0 & 1.00 & 90.4 & 0.0 & 1.00 & 90.6 & 0.0 & 1.00 & 91.3 & 0.0 & 1.00 \\ % gam_t_global_f01 abs [e17fam]
+\bottomrule
+\end{tabular}

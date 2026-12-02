@@ -1,0 +1,84 @@
+{
+ "system": "Darwin",
+ "machine": "arm64",
+ "processor": "arm",
+ "python": "3.12.12 (main, Feb 12 2026, 00:42:34) [Clang 21.1.4 ]",
+ "numpy": "2.5.4",
+ "scipy": "1.18.1",
+ "sklearn": "1.9.1",
+ "threadpoolctl": "3.8.0",
+ "threadpool_info": [
+  {
+   "user_api": "openmp",
+   "internal_api": "openmp",
+   "num_threads": 1,
+   "prefix": "libomp",
+   "filepath": "/Users/wangzhihao/Developer/TKDE/TKDE1/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+   "version": null
+  }
+ ],
+ "files_sha256": {
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798",
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/uk_gate1.py": "e0d139a99b8ebd3e76350f7c7fb7adb535d1fd11b78cc93d26f03c8141266e6c",
+  "data_e17/aurn2024/clean/aurn_pm25.npz": "c7aacc6dfb663be2920d345373a8bfd428e1cee5de48b6f104ed2f556797bad5"
+ },
+ "cfg_fields_read": {
+  "gate1.frac_lo": 0.15,
+  "gate1.frac_hi": 0.25,
+  "n_per_type": 50,
+  "k": 5,
+  "isolated_pool_frac": 0.4,
+  "frac_random": [
+   0.1,
+   0.3
+  ],
+  "frac_cluster": [
+   0.1,
+   0.3
+  ],
+  "frac_disc": [
+   0.05,
+   0.3
+  ],
+  "frac_isolated": [
+   0.1,
+   0.25
+  ],
+  "max_redraw": 50,
+  "k_clusters_lo": 8,
+  "k_clusters_hi": 15,
+  "small_sizes": [
+   1,
+   2,
+   3
+  ]
+ },
+ "k_u_read": false,
+ "dataset": "aurn_pm25",
+ "scheme": "random",
+ "deploy_start": 30,
+ "deploy_end": 40,
+ "created": "2026-11-12T14:08:54+00:00",
+ "argv": [
+  "code/e12_splits.py",
+  "dump",
+  "--data-dir",
+  "data_e17/aurn2024",
+  "--out-dir",
+  "splits/e17_conf_aurn2024_synth",
+  "--datasets",
+  "aurn_pm25",
+  "--schemes",
+  "cluster",
+  "isolated",
+  "random",
+  "--deploy-start",
+  "30",
+  "--deploy-end",
+  "40"
+ ],
+ "sec_per_deploy_mean": 0.09409999149938812,
+ "sec_per_deploy_max": 0.10494320800353307,
+ "sec_total": 0.9409999149938812,
+ "npz_sha256": "b5e9312ca665fbe2bf696b0f2c7d1a7319dd479ac967afed581c49d4dd87be16"
+}

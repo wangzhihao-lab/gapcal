@@ -1,0 +1,449 @@
+{
+ "design": "plan/E17_design.md section 2.1 (pool rule fam)",
+ "pool_rule": "fam: Gamma_adm(T) = the other kept administrative units of the same dataset (e13_admin.admin_units, ADMIN_RULES), one mask per unit = all its sensors, in unit order; stored with type label 'cluster' (MASK_TYPES code 1), within = 0..n-1, fracs = |M| / |O|, n_clusters = -1; xm copied from the base",
+ "type_label_note": "every 'full' mask is stored with type 'cluster' only because downstream code knows only MASK_TYPES; it is one whole other administrative unit, not a k-means cluster",
+ "k_context_min": 6,
+ "data_dir": "data_e17/y2024",
+ "base_splits_dir": "splits/e17_conf_y2024_admin",
+ "inputs_sha256": {
+  "splits/e17_conf_y2024_admin/admin_units.csv": "412bc653221232138b741118059d9ad141c46bcb7ed8dbcad0ac464e2f931107",
+  "splits/e17_conf_y2024_admin/splits_aqs_pm25_cluster_1000-1046.npz": "1bdbfb6e8cef25913a90bc31cfb777622f94c4824f65034548c785d16fd3eb69",
+  "data_e17/y2024/clean/aqs_pm25.npz": "69c41647c569bf9ff0219ef6c34cea65d6c35bddbd067be62b9a4e6bc7432efc"
+ },
+ "code_sha256": {
+  "e17_fampool.py": "6b07798e25d621cf4117136376937c571624ffdcce765961cf0c88f9e2f70489",
+  "e13_admin.py": "9c27278a53158233e6f29e7d822e93054a2d1d9c5f9498c75eb7a6aa006cd962",
+  "e12_splits.py": "c4414d61a6d63fea217bf34811d9a8bfa8cae93ac6b841af403c88a6650d9c18",
+  "e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798"
+ },
+ "admin_units_csv_sha256": "412bc653221232138b741118059d9ad141c46bcb7ed8dbcad0ac464e2f931107",
+ "datasets": {
+  "aqs_pm25": {
+   "n_kept": 46,
+   "deploy_start": 1000,
+   "deploy_end": 1046,
+   "npz": "splits_aqs_pm25_cluster_1000-1046.npz",
+   "npz_sha256": "2f3b99a905222796ef64946f5aec03a14d0175b103f986c6ff80a486c0fd3577",
+   "base_npz_sha256": "1bdbfb6e8cef25913a90bc31cfb777622f94c4824f65034548c785d16fd3eb69",
+   "deployments": [
+    {
+     "deploy": 1000,
+     "unit_id": "01",
+     "n_targets": 14,
+     "n_observed": 846,
+     "n_masks": 45,
+     "n_pseudo_units": 841,
+     "min_context": 736
+    },
+    {
+     "deploy": 1001,
+     "unit_id": "04",
+     "n_targets": 18,
+     "n_observed": 842,
+     "n_masks": 45,
+     "n_pseudo_units": 837,
+     "min_context": 732
+    },
+    {
+     "deploy": 1002,
+     "unit_id": "06",
+     "n_targets": 110,
+     "n_observed": 750,
+     "n_masks": 45,
+     "n_pseudo_units": 745,
+     "min_context": 701
+    },
+    {
+     "deploy": 1003,
+     "unit_id": "08",
+     "n_targets": 23,
+     "n_observed": 837,
+     "n_masks": 45,
+     "n_pseudo_units": 832,
+     "min_context": 727
+    },
+    {
+     "deploy": 1004,
+     "unit_id": "09",
+     "n_targets": 8,
+     "n_observed": 852,
+     "n_masks": 45,
+     "n_pseudo_units": 847,
+     "min_context": 742
+    },
+    {
+     "deploy": 1005,
+     "unit_id": "10",
+     "n_targets": 8,
+     "n_observed": 852,
+     "n_masks": 45,
+     "n_pseudo_units": 847,
+     "min_context": 742
+    },
+    {
+     "deploy": 1006,
+     "unit_id": "11",
+     "n_targets": 5,
+     "n_observed": 855,
+     "n_masks": 45,
+     "n_pseudo_units": 850,
+     "min_context": 745
+    },
+    {
+     "deploy": 1007,
+     "unit_id": "12",
+     "n_targets": 29,
+     "n_observed": 831,
+     "n_masks": 45,
+     "n_pseudo_units": 826,
+     "min_context": 721
+    },
+    {
+     "deploy": 1008,
+     "unit_id": "13",
+     "n_targets": 18,
+     "n_observed": 842,
+     "n_masks": 45,
+     "n_pseudo_units": 837,
+     "min_context": 732
+    },
+    {
+     "deploy": 1009,
+     "unit_id": "17",
+     "n_targets": 23,
+     "n_observed": 837,
+     "n_masks": 45,
+     "n_pseudo_units": 832,
+     "min_context": 727
+    },
+    {
+     "deploy": 1010,
+     "unit_id": "18",
+     "n_targets": 26,
+     "n_observed": 834,
+     "n_masks": 45,
+     "n_pseudo_units": 829,
+     "min_context": 724
+    },
+    {
+     "deploy": 1011,
+     "unit_id": "19",
+     "n_targets": 6,
+     "n_observed": 854,
+     "n_masks": 45,
+     "n_pseudo_units": 849,
+     "min_context": 744
+    },
+    {
+     "deploy": 1012,
+     "unit_id": "20",
+     "n_targets": 8,
+     "n_observed": 852,
+     "n_masks": 45,
+     "n_pseudo_units": 847,
+     "min_context": 742
+    },
+    {
+     "deploy": 1013,
+     "unit_id": "21",
+     "n_targets": 16,
+     "n_observed": 844,
+     "n_masks": 45,
+     "n_pseudo_units": 839,
+     "min_context": 734
+    },
+    {
+     "deploy": 1014,
+     "unit_id": "22",
+     "n_targets": 8,
+     "n_observed": 852,
+     "n_masks": 45,
+     "n_pseudo_units": 847,
+     "min_context": 742
+    },
+    {
+     "deploy": 1015,
+     "unit_id": "23",
+     "n_targets": 11,
+     "n_observed": 849,
+     "n_masks": 45,
+     "n_pseudo_units": 844,
+     "min_context": 739
+    },
+    {
+     "deploy": 1016,
+     "unit_id": "24",
+     "n_targets": 11,
+     "n_observed": 849,
+     "n_masks": 45,
+     "n_pseudo_units": 844,
+     "min_context": 739
+    },
+    {
+     "deploy": 1017,
+     "unit_id": "25",
+     "n_targets": 17,
+     "n_observed": 843,
+     "n_masks": 45,
+     "n_pseudo_units": 838,
+     "min_context": 733
+    },
+    {
+     "deploy": 1018,
+     "unit_id": "26",
+     "n_targets": 25,
+     "n_observed": 835,
+     "n_masks": 45,
+     "n_pseudo_units": 830,
+     "min_context": 725
+    },
+    {
+     "deploy": 1019,
+     "unit_id": "27",
+     "n_targets": 22,
+     "n_observed": 838,
+     "n_masks": 45,
+     "n_pseudo_units": 833,
+     "min_context": 728
+    },
+    {
+     "deploy": 1020,
+     "unit_id": "28",
+     "n_targets": 8,
+     "n_observed": 852,
+     "n_masks": 45,
+     "n_pseudo_units": 847,
+     "min_context": 742
+    },
+    {
+     "deploy": 1021,
+     "unit_id": "29",
+     "n_targets": 12,
+     "n_observed": 848,
+     "n_masks": 45,
+     "n_pseudo_units": 843,
+     "min_context": 738
+    },
+    {
+     "deploy": 1022,
+     "unit_id": "30",
+     "n_targets": 19,
+     "n_observed": 841,
+     "n_masks": 45,
+     "n_pseudo_units": 836,
+     "min_context": 731
+    },
+    {
+     "deploy": 1023,
+     "unit_id": "31",
+     "n_targets": 6,
+     "n_observed": 854,
+     "n_masks": 45,
+     "n_pseudo_units": 849,
+     "min_context": 744
+    },
+    {
+     "deploy": 1024,
+     "unit_id": "32",
+     "n_targets": 20,
+     "n_observed": 840,
+     "n_masks": 45,
+     "n_pseudo_units": 835,
+     "min_context": 730
+    },
+    {
+     "deploy": 1025,
+     "unit_id": "33",
+     "n_targets": 5,
+     "n_observed": 855,
+     "n_masks": 45,
+     "n_pseudo_units": 850,
+     "min_context": 745
+    },
+    {
+     "deploy": 1026,
+     "unit_id": "34",
+     "n_targets": 18,
+     "n_observed": 842,
+     "n_masks": 45,
+     "n_pseudo_units": 837,
+     "min_context": 732
+    },
+    {
+     "deploy": 1027,
+     "unit_id": "35",
+     "n_targets": 13,
+     "n_observed": 847,
+     "n_masks": 45,
+     "n_pseudo_units": 842,
+     "min_context": 737
+    },
+    {
+     "deploy": 1028,
+     "unit_id": "36",
+     "n_targets": 13,
+     "n_observed": 847,
+     "n_masks": 45,
+     "n_pseudo_units": 842,
+     "min_context": 737
+    },
+    {
+     "deploy": 1029,
+     "unit_id": "37",
+     "n_targets": 21,
+     "n_observed": 839,
+     "n_masks": 45,
+     "n_pseudo_units": 834,
+     "min_context": 729
+    },
+    {
+     "deploy": 1030,
+     "unit_id": "38",
+     "n_targets": 9,
+     "n_observed": 851,
+     "n_masks": 45,
+     "n_pseudo_units": 846,
+     "min_context": 741
+    },
+    {
+     "deploy": 1031,
+     "unit_id": "39",
+     "n_targets": 39,
+     "n_observed": 821,
+     "n_masks": 45,
+     "n_pseudo_units": 816,
+     "min_context": 711
+    },
+    {
+     "deploy": 1032,
+     "unit_id": "40",
+     "n_targets": 14,
+     "n_observed": 846,
+     "n_masks": 45,
+     "n_pseudo_units": 841,
+     "min_context": 736
+    },
+    {
+     "deploy": 1033,
+     "unit_id": "41",
+     "n_targets": 17,
+     "n_observed": 843,
+     "n_masks": 45,
+     "n_pseudo_units": 838,
+     "min_context": 733
+    },
+    {
+     "deploy": 1034,
+     "unit_id": "42",
+     "n_targets": 47,
+     "n_observed": 813,
+     "n_masks": 45,
+     "n_pseudo_units": 808,
+     "min_context": 703
+    },
+    {
+     "deploy": 1035,
+     "unit_id": "44",
+     "n_targets": 5,
+     "n_observed": 855,
+     "n_masks": 45,
+     "n_pseudo_units": 850,
+     "min_context": 745
+    },
+    {
+     "deploy": 1036,
+     "unit_id": "45",
+     "n_targets": 11,
+     "n_observed": 849,
+     "n_masks": 45,
+     "n_pseudo_units": 844,
+     "min_context": 739
+    },
+    {
+     "deploy": 1037,
+     "unit_id": "46",
+     "n_targets": 9,
+     "n_observed": 851,
+     "n_masks": 45,
+     "n_pseudo_units": 846,
+     "min_context": 741
+    },
+    {
+     "deploy": 1038,
+     "unit_id": "47",
+     "n_targets": 19,
+     "n_observed": 841,
+     "n_masks": 45,
+     "n_pseudo_units": 836,
+     "min_context": 731
+    },
+    {
+     "deploy": 1039,
+     "unit_id": "48",
+     "n_targets": 49,
+     "n_observed": 811,
+     "n_masks": 45,
+     "n_pseudo_units": 806,
+     "min_context": 701
+    },
+    {
+     "deploy": 1040,
+     "unit_id": "49",
+     "n_targets": 22,
+     "n_observed": 838,
+     "n_masks": 45,
+     "n_pseudo_units": 833,
+     "min_context": 728
+    },
+    {
+     "deploy": 1041,
+     "unit_id": "51",
+     "n_targets": 14,
+     "n_observed": 846,
+     "n_masks": 45,
+     "n_pseudo_units": 841,
+     "min_context": 736
+    },
+    {
+     "deploy": 1042,
+     "unit_id": "53",
+     "n_targets": 21,
+     "n_observed": 839,
+     "n_masks": 45,
+     "n_pseudo_units": 834,
+     "min_context": 729
+    },
+    {
+     "deploy": 1043,
+     "unit_id": "54",
+     "n_targets": 5,
+     "n_observed": 855,
+     "n_masks": 45,
+     "n_pseudo_units": 850,
+     "min_context": 745
+    },
+    {
+     "deploy": 1044,
+     "unit_id": "55",
+     "n_targets": 18,
+     "n_observed": 842,
+     "n_masks": 45,
+     "n_pseudo_units": 837,
+     "min_context": 732
+    },
+    {
+     "deploy": 1045,
+     "unit_id": "56",
+     "n_targets": 15,
+     "n_observed": 845,
+     "n_masks": 45,
+     "n_pseudo_units": 840,
+     "min_context": 735
+    }
+   ]
+  }
+ },
+ "created": "2026-11-12T13:16:03+00:00",
+ "command": "/Users/wangzhihao/Developer/TKDE/TKDE1/.venv/bin/python -I code/e17_fampool.py make-splits --data-dir data_e17/y2024 --base-splits-dir splits/e17_conf_y2024_admin --out-dir splits/e17_conf_y2024_fam --datasets aqs_pm25",
+ "sec_total": 0.31272429099772125
+}

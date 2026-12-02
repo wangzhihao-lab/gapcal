@@ -1,0 +1,57 @@
+% generated 2026-11-19 04:23:40 by: code/paper_tables_v46.py build --out-dir paper/tables/v3
+% EEA 2024, rule R (added after the confirmation; E9 of evidence/E23_conf_report.md)
+% Interl. = frozen protocol (= Cov. of tab_eea.tex); Rolling = rule R (calibration on the previous block, test on the block, blocks 2-6 pooled per deployment); $^{-}$/$^{+}$: paired R - frozen coverage difference, t 95% interval below/above 0; Ratio = rule-R interval score / \GapCal{}'s under rule R, geometric mean over deployments
+% bold = nominal (deployment mean >= 89% and t 95% upper end >= 90%) and at most 5% unbounded (target, time) pairs; Ratio -- = more than 5% unbounded pairs or no finite interval score (not compared, Cov. not bold; unbounded pairs count as covered); $^{\circ}$ = 95% interval of the ratio contains 1; $^{\ast}$ = linear predictor only (its numbers in the kriging table); $^{\dagger}$ = our adaptation
+% Split CP (per time) = naive_snap of the heavy group (code/e7_opponents.py naive_snapshot: split conformal per test time on the monitored sensors, own centre gp); called 'Kriging interval' in paper_tables_v3.py and e19_weighted_coverage.py
+% $^{\S}$ Kriging interval = E25, added after the confirmations and not in E5's list of opponents: the kriging predictor's own interval f +- z sigma_OK (ordinary-kriging variance with the nugget, the predictor's neighbours and covariance, z = Phi^-1(0.95)), no calibration (code/e25_krigvar.py, plan/E25_krigvar_design.md); numbers by code/e25_report.py (evidence/E25_krigvar.csv) with the statistics of every other row (kriging panel only)
+% deployments pooled under rule R: 23/23
+% not compared on interval score (rule R): EEA 2024 slscp (slscp_snap_global/abs, base krg, rule R): unbounded 36.6%; EEA 2024 slscp (slscp_snap_global/abs, base lr, rule R): unbounded 36.6%
+\begin{tabular}{@{}l*{3}{r}@{}}
+\toprule
+ & \multicolumn{3}{c}{EEA 2024 (23)} \\
+\cmidrule(lr){2-4}
+Method & Interl. & Rolling & Ratio \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Kriging predictor}} \\
+Kriging interval$^{\S}$ & 88.5 & 86.7$^{-}$ & 1.27 \\ % krig_int abs [krigvar]
+\addlinespace[2pt]
+Split CP & 76.2 & 70.4$^{-}$ & 1.32 \\ % scp_b abs [cheap]
+Split CP (scaled) & 82.1 & 82.1 & 1.15 \\ % scp_a norm [cheap]
+GeoCP & 83.9 & 77.1$^{-}$ & 1.20 \\ % geocp_alg1 abs [cheap]
+Cluster-aware CP & 82.6 & 75.9$^{-}$ & 1.23 \\ % clustercp abs [cheap]
+LSCP-QR$^{\ast}$ & 78.2 & 75.0$^{-}$ & 1.13 \\ % lscp_jx abs [heavy]
+\addlinespace[2pt]
+OmniST-M & 81.0 & 74.9$^{-}$ & 1.27 \\ % omnist abs [cheap]
+Conditional CP & 80.7 & 75.4$^{-}$ & 1.25 \\ % condconf abs [heavy]
+\addlinespace[2pt]
+Split CP (per time) & 83.3 & 82.9 & 1.27 \\ % naive_snap abs [heavy]
+SW & 83.6 & 82.8$^{-}$ & 1.15 \\ % sw_snap_global abs [heavy]
+GSCP & 83.8 & 83.0$^{-}$ & 1.16 \\ % gscp_snap_global abs [heavy]
+sLSCP & 92.4 & 92.3 & -- \\ % slscp_snap_global abs [heavy]
+DM-Mask$^{\dagger}$ & 83.5 & 78.0$^{-}$ & 1.24 \\ % cpmda_radius abs [cheap]
+\addlinespace[2pt]
+HCP-R$^{\dagger}$ & \textbf{94.1} & \textbf{90.3}$^{-}$ & 1.28 \\ % hcp_jk abs [e17fam]
+\GapCal{}-RW & \textbf{94.5} & \textbf{92.6}$^{-}$ & 1.04$^{\circ}$ \\ % gam_t_global_f01_gw abs [e17fam]
+\GapCal{} & \textbf{90.0} & 87.6$^{-}$ & 1.00 \\ % gam_t_global_f01 abs [e17fam]
+\midrule
+\multicolumn{4}{@{}l}{\emph{Linear predictor}} \\
+Split CP & 75.0 & 69.5$^{-}$ & 1.40 \\ % scp_b abs [cheap]
+Split CP (scaled) & 81.7 & 81.9 & 1.13 \\ % scp_a norm [cheap]
+GeoCP & 83.1 & 76.4$^{-}$ & 1.25 \\ % geocp_alg1 abs [cheap]
+Cluster-aware CP & 81.8 & 74.6$^{-}$ & 1.29 \\ % clustercp abs [cheap]
+LSCP-QR & 78.2 & 75.0$^{-}$ & 1.13 \\ % lscp_jx abs [heavy]
+\addlinespace[2pt]
+OmniST-M & 80.0 & 74.1$^{-}$ & 1.33 \\ % omnist abs [cheap]
+Conditional CP & 79.7 & 74.1$^{-}$ & 1.33 \\ % condconf abs [heavy]
+\addlinespace[2pt]
+Split CP (per time) & 83.3 & 82.9 & 1.22 \\ % naive_snap abs [heavy]
+SW & 83.6 & 82.8$^{-}$ & 1.11 \\ % sw_snap_global abs [heavy]
+GSCP & 83.8 & 83.0$^{-}$ & 1.11 \\ % gscp_snap_global abs [heavy]
+sLSCP & 92.4 & 92.3 & -- \\ % slscp_snap_global abs [heavy]
+DM-Mask$^{\dagger}$ & 83.3 & 78.2$^{-}$ & 1.30 \\ % cpmda_radius abs [cheap]
+\addlinespace[2pt]
+HCP-R$^{\dagger}$ & \textbf{94.1} & \textbf{90.3}$^{-}$ & 1.37 \\ % hcp_jk abs [e17fam]
+\GapCal{}-RW & \textbf{94.5} & \textbf{92.9}$^{-}$ & 1.05 \\ % gam_t_global_f01_gw abs [e17fam]
+\GapCal{} & \textbf{90.1} & 88.1$^{-}$ & 1.00 \\ % gam_t_global_f01 abs [e17fam]
+\bottomrule
+\end{tabular}

@@ -1,0 +1,46 @@
+% generated 2026-11-13 07:05:01 by: code/paper_tables_w.py build --out-dir paper/tables/v3
+% percentage points; A = l-bar - eps-bar + omega; readings = units weighted by their valid pairs (E18_family section 8, identity_W, <rule>@pairs), regions = equal unit weights (section 6, identity_E)
+% $^{\ast}$ = data not used before the method was frozen
+\begin{tabular}{@{}ll*{8}{r}@{}}
+\toprule
+ & & \multicolumn{4}{c}{Kriging predictor} & \multicolumn{4}{c}{Linear predictor} \\
+\cmidrule(lr){3-6} \cmidrule(lr){7-10}
+Rule & Weights & $\bar\ell$ & $\bar\varepsilon$ & $\omega$ & $A^{\pi}$ & $\bar\ell$ & $\bar\varepsilon$ & $\omega$ & $A^{\pi}$ \\
+\midrule
+\multicolumn{10}{@{}l}{AQI-437 (cities, $K=39$)} \\
+Split CP & readings & 90.06 & $+9.64$ & $-0.27$ & 80.15 & 90.07 & $+10.35$ & $-0.27$ & 79.44 \\ % aqi437_2023 scpb@pairs
+\GapCal{} & readings & 90.34 & $-0.37$ & $+0.03$ & 90.74 & 90.35 & $-0.41$ & $-0.01$ & 90.75 \\ % aqi437_2023 mstar@pairs
+HCP-R$^{\dagger}$ & regions & 92.31 & $-0.07$ & $-0.07$ & 92.32 & 92.31 & $-0.11$ & $-0.06$ & 92.35 \\ % aqi437_2023 hcp
+\GapCal{}-RW & regions & 92.31 & $-0.12$ & $-0.03$ & 92.40 & 92.31 & $-0.16$ & $-0.05$ & 92.42 \\ % aqi437_2023 gw
+\addlinespace
+\multicolumn{10}{@{}l}{AQS 2023 (states, $K=43$)} \\
+Split CP & readings & 90.01 & $+6.46$ & $-0.36$ & 83.18 & 90.00 & $+6.95$ & $-0.32$ & 82.74 \\ % aqs_pm25_2023 scpb@pairs
+\GapCal{} & readings & 90.12 & $-0.29$ & $-0.09$ & 90.32 & 90.12 & $-0.35$ & $-0.17$ & 90.30 \\ % aqs_pm25_2023 mstar@pairs
+HCP-R$^{\dagger}$ & regions & 92.09 & $-0.01$ & $-0.07$ & 92.03 & 92.09 & $+0.01$ & $-0.07$ & 92.02 \\ % aqs_pm25_2023 hcp
+\GapCal{}-RW & regions & 92.09 & $-0.26$ & $-0.03$ & 92.33 & 92.09 & $-0.20$ & $-0.02$ & 92.28 \\ % aqs_pm25_2023 gw
+\addlinespace
+\multicolumn{10}{@{}l}{AURN 2023 (regions, $K=11$)} \\
+Split CP & readings & 90.06 & $+2.90$ & $+0.03$ & 87.19 & 90.08 & $+3.00$ & $+0.05$ & 87.12 \\ % aurn_pm25_2023 scpb@pairs
+\GapCal{} & readings & 91.32 & $-0.39$ & $+0.01$ & 91.72 & 91.36 & $-0.01$ & $-0.05$ & 91.33 \\ % aurn_pm25_2023 mstar@pairs
+HCP-R$^{\dagger}$ & regions & 98.18 & $-0.12$ & $-0.05$ & 98.26 & 98.18 & $-0.14$ & $-0.03$ & 98.29 \\ % aurn_pm25_2023 hcp
+\GapCal{}-RW & regions & 98.18 & $-0.19$ & $-0.08$ & 98.29 & 98.18 & $-0.05$ & $-0.10$ & 98.14 \\ % aurn_pm25_2023 gw
+\addlinespace
+\multicolumn{10}{@{}l}{AQS 2024$^{\ast}$ (states, $K=45$)} \\
+Split CP & readings & 90.03 & $+4.68$ & $-0.52$ & 84.83 & 90.03 & $+5.57$ & $-0.42$ & 84.04 \\ % aqs_pm25_y2024 scpb@pairs
+\GapCal{} & readings & 90.14 & $-0.15$ & $-0.09$ & 90.21 & 90.13 & $-0.30$ & $-0.07$ & 90.36 \\ % aqs_pm25_y2024 mstar@pairs
+HCP-R$^{\dagger}$ & regions & 92.00 & $-0.04$ & $-0.06$ & 91.98 & 92.00 & $-0.01$ & $-0.07$ & 91.94 \\ % aqs_pm25_y2024 hcp
+\GapCal{}-RW & regions & 92.00 & $-0.29$ & $+0.02$ & 92.31 & 92.00 & $-0.33$ & $+0.01$ & 92.34 \\ % aqs_pm25_y2024 gw
+\addlinespace
+\multicolumn{10}{@{}l}{AQS 2022$^{\ast}$ (states, $K=41$)} \\
+Split CP & readings & 89.92 & $+5.74$ & $-0.28$ & 83.90 & 89.92 & $+5.75$ & $-0.31$ & 83.86 \\ % aqs_pm25_y2022 scpb@pairs
+\GapCal{} & readings & 90.10 & $-0.31$ & $+0.11$ & 90.52 & 90.09 & $-0.37$ & $+0.12$ & 90.59 \\ % aqs_pm25_y2022 mstar@pairs
+HCP-R$^{\dagger}$ & regions & 92.20 & $-0.02$ & $-0.09$ & 92.12 & 92.20 & $-0.04$ & $-0.09$ & 92.15 \\ % aqs_pm25_y2022 hcp
+\GapCal{}-RW & regions & 92.20 & $-0.45$ & $+0.05$ & 92.69 & 92.20 & $-0.44$ & $+0.05$ & 92.68 \\ % aqs_pm25_y2022 gw
+\addlinespace
+\multicolumn{10}{@{}l}{AURN 2024$^{\ast}$ (regions, $K=11$)} \\
+Split CP & readings & 90.09 & $+3.36$ & $+0.05$ & 86.78 & 90.12 & $+3.73$ & $+0.02$ & 86.41 \\ % aurn_pm25_aurn2024 scpb@pairs
+\GapCal{} & readings & 91.11 & $-0.27$ & $+0.05$ & 91.43 & 91.10 & $-0.08$ & $+0.16$ & 91.34 \\ % aurn_pm25_aurn2024 mstar@pairs
+HCP-R$^{\dagger}$ & regions & 98.18 & $-0.04$ & $-0.03$ & 98.19 & 98.18 & $-0.05$ & $-0.02$ & 98.21 \\ % aurn_pm25_aurn2024 hcp
+\GapCal{}-RW & regions & 98.18 & $-0.15$ & $-0.09$ & 98.23 & 98.18 & $-0.07$ & $-0.04$ & 98.21 \\ % aurn_pm25_aurn2024 gw
+\bottomrule
+\end{tabular}

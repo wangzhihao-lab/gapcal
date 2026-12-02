@@ -1,0 +1,445 @@
+alpha,variant,source,dataset,scheme,base,metric,value
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,n_deploy,40.0
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,cov_mean,0.9532045689869421
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,cov_lo,0.9374610301399525
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,cov_hi,0.9689481078339316
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,nominal,1.0
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,low_share,0.1
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,width_mean,118.63532030660394
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,inf_share,0.0
+0.05,gam_t_global_f01,cell,aqi437,cluster,krg,is_mean,162.924380235426
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,n_deploy,40.0
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,cov_mean,0.953915727767302
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,cov_lo,0.9367208476348058
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,cov_hi,0.9711106078997983
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,nominal,1.0
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,low_share,0.1
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,width_mean,124.75915756286363
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,inf_share,0.0
+0.05,gam_t_global_f01,cell,aqi437,cluster,lr,is_mean,170.7476581956001
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,n_deploy,44.0
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,cov_mean,0.9653283291192633
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,cov_lo,0.9558587532713363
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,cov_hi,0.9747979049671902
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,nominal,1.0
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,low_share,0.045454545454545456
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,width_mean,23.01737749896603
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,inf_share,0.0
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,krg,is_mean,32.168864426973514
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,n_deploy,44.0
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,cov_mean,0.9660079757937651
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,cov_lo,0.9568857910962473
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,cov_hi,0.9751301604912829
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,nominal,1.0
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,low_share,0.045454545454545456
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,width_mean,23.570818727163054
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,inf_share,0.0
+0.05,gam_t_global_f01,cell,aqs_pm25,cluster,lr,is_mean,32.881973491114486
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,n_deploy,12.0
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,cov_mean,0.960580250709354
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,cov_lo,0.9428603046472849
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,cov_hi,0.9783001967714232
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,nominal,1.0
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,low_share,0.08333333333333333
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,width_mean,14.430574666637268
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,inf_share,0.0
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,krg,is_mean,19.745312973702877
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,n_deploy,12.0
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,cov_mean,0.9597526922924492
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,cov_lo,0.9415694605975015
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,cov_hi,0.9779359239873969
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,nominal,1.0
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,low_share,0.08333333333333333
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,width_mean,14.352399394115908
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,inf_share,0.0
+0.05,gam_t_global_f01,cell,aurn_pm25,cluster,lr,is_mean,19.903061774483806
+0.05,gam_t_global_f01,÷ M*,aqi437,cluster,krg,ratio_logmean,0.0
+0.05,gam_t_global_f01,÷ M*,aqi437,cluster,krg,ratio_gm,1.0
+0.05,gam_t_global_f01,÷ M*,aqi437,cluster,krg,ratio_lo,1.0
+0.05,gam_t_global_f01,÷ M*,aqi437,cluster,krg,ratio_hi,1.0
+0.05,gam_t_global_f01,÷ M*,aqi437,cluster,krg,ratio_n,40.0
+0.05,gam_t_global_f01,÷ M*,aqi437,cluster,krg,ratio_excluded,0.0
+0.05,gam_t_global_f01,÷ M*,aqs_pm25,cluster,krg,ratio_logmean,0.0
+0.05,gam_t_global_f01,÷ M*,aqs_pm25,cluster,krg,ratio_gm,1.0
+0.05,gam_t_global_f01,÷ M*,aqs_pm25,cluster,krg,ratio_lo,1.0
+0.05,gam_t_global_f01,÷ M*,aqs_pm25,cluster,krg,ratio_hi,1.0
+0.05,gam_t_global_f01,÷ M*,aqs_pm25,cluster,krg,ratio_n,44.0
+0.05,gam_t_global_f01,÷ M*,aqs_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gam_t_global_f01,÷ M*,aurn_pm25,cluster,krg,ratio_logmean,0.0
+0.05,gam_t_global_f01,÷ M*,aurn_pm25,cluster,krg,ratio_gm,1.0
+0.05,gam_t_global_f01,÷ M*,aurn_pm25,cluster,krg,ratio_lo,1.0
+0.05,gam_t_global_f01,÷ M*,aurn_pm25,cluster,krg,ratio_hi,1.0
+0.05,gam_t_global_f01,÷ M*,aurn_pm25,cluster,krg,ratio_n,12.0
+0.05,gam_t_global_f01,÷ M*,aurn_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gam_t_global_f01,÷ M*,,,krg,ratio_eq_logmean,0.0
+0.05,gam_t_global_f01,÷ M*,,,krg,ratio_eq_gm,1.0
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,n_deploy,40.0
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,cov_mean,0.9743330739858326
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,cov_lo,0.9628647935425851
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,cov_hi,0.98580135442908
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,nominal,1.0
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,low_share,0.025
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,width_mean,148.89493341162242
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,inf_share,0.0
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,krg,is_mean,176.77230497562476
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,n_deploy,40.0
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,cov_mean,0.9741913468907679
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,cov_lo,0.9608020553142728
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,cov_hi,0.9875806384672631
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,nominal,1.0
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,low_share,0.025
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,width_mean,155.73768587838745
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,inf_share,0.0
+0.05,gam_t_global_f01_gw,cell,aqi437,cluster,lr,is_mean,185.98655675669474
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,n_deploy,44.0
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,cov_mean,0.9737620497759818
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,cov_lo,0.9663718869773438
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,cov_hi,0.9811522125746198
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,nominal,1.0
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,low_share,0.022727272727272728
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,width_mean,25.566678059932237
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,inf_share,0.0
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,krg,is_mean,33.26745442748186
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,n_deploy,44.0
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,cov_mean,0.9734756628026762
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,cov_lo,0.9661711514530602
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,cov_hi,0.9807801741522921
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,nominal,1.0
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,low_share,0.045454545454545456
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,width_mean,25.897426116626544
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,inf_share,0.0
+0.05,gam_t_global_f01_gw,cell,aqs_pm25,cluster,lr,is_mean,33.87728693625275
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,n_deploy,12.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,cov_mean,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,cov_lo,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,cov_hi,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,nominal,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,low_share,0.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,width_mean,
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,inf_share,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,krg,is_mean,
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,n_deploy,12.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,cov_mean,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,cov_lo,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,cov_hi,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,nominal,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,low_share,0.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,width_mean,
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,inf_share,1.0
+0.05,gam_t_global_f01_gw,cell,aurn_pm25,cluster,lr,is_mean,
+0.05,gam_t_global_f01_gw,÷ M*,aqi437,cluster,krg,ratio_logmean,0.09853426969068489
+0.05,gam_t_global_f01_gw,÷ M*,aqi437,cluster,krg,ratio_gm,1.1035522221396938
+0.05,gam_t_global_f01_gw,÷ M*,aqi437,cluster,krg,ratio_lo,1.071604173248357
+0.05,gam_t_global_f01_gw,÷ M*,aqi437,cluster,krg,ratio_hi,1.1364527475642914
+0.05,gam_t_global_f01_gw,÷ M*,aqi437,cluster,krg,ratio_n,40.0
+0.05,gam_t_global_f01_gw,÷ M*,aqi437,cluster,krg,ratio_excluded,0.0
+0.05,gam_t_global_f01_gw,÷ M*,aqs_pm25,cluster,krg,ratio_logmean,0.04279207130714465
+0.05,gam_t_global_f01_gw,÷ M*,aqs_pm25,cluster,krg,ratio_gm,1.0437208527741337
+0.05,gam_t_global_f01_gw,÷ M*,aqs_pm25,cluster,krg,ratio_lo,1.031539316366825
+0.05,gam_t_global_f01_gw,÷ M*,aqs_pm25,cluster,krg,ratio_hi,1.0560462419914018
+0.05,gam_t_global_f01_gw,÷ M*,aqs_pm25,cluster,krg,ratio_n,44.0
+0.05,gam_t_global_f01_gw,÷ M*,aqs_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gam_t_global_f01_gw,÷ M*,aurn_pm25,cluster,krg,ratio_logmean,
+0.05,gam_t_global_f01_gw,÷ M*,aurn_pm25,cluster,krg,ratio_gm,
+0.05,gam_t_global_f01_gw,÷ M*,aurn_pm25,cluster,krg,ratio_lo,
+0.05,gam_t_global_f01_gw,÷ M*,aurn_pm25,cluster,krg,ratio_hi,
+0.05,gam_t_global_f01_gw,÷ M*,aurn_pm25,cluster,krg,ratio_n,0.0
+0.05,gam_t_global_f01_gw,÷ M*,aurn_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gam_t_global_f01_gw,÷ M*,,,krg,ratio_eq_logmean,
+0.05,gam_t_global_f01_gw,÷ M*,,,krg,ratio_eq_gm,
+0.05,hcp_jk,cell,aqi437,cluster,krg,n_deploy,40.0
+0.05,hcp_jk,cell,aqi437,cluster,krg,cov_mean,0.974065456859272
+0.05,hcp_jk,cell,aqi437,cluster,krg,cov_lo,0.9636216416341215
+0.05,hcp_jk,cell,aqi437,cluster,krg,cov_hi,0.9845092720844226
+0.05,hcp_jk,cell,aqi437,cluster,krg,nominal,1.0
+0.05,hcp_jk,cell,aqi437,cluster,krg,low_share,0.05
+0.05,hcp_jk,cell,aqi437,cluster,krg,width_mean,181.18646773749998
+0.05,hcp_jk,cell,aqi437,cluster,krg,inf_share,0.0
+0.05,hcp_jk,cell,aqi437,cluster,krg,is_mean,227.32468113783042
+0.05,hcp_jk,cell,aqi437,cluster,lr,n_deploy,40.0
+0.05,hcp_jk,cell,aqi437,cluster,lr,cov_mean,0.974202487738469
+0.05,hcp_jk,cell,aqi437,cluster,lr,cov_lo,0.9635252864579141
+0.05,hcp_jk,cell,aqi437,cluster,lr,cov_hi,0.9848796890190238
+0.05,hcp_jk,cell,aqi437,cluster,lr,nominal,1.0
+0.05,hcp_jk,cell,aqi437,cluster,lr,low_share,0.05
+0.05,hcp_jk,cell,aqi437,cluster,lr,width_mean,197.90979195
+0.05,hcp_jk,cell,aqi437,cluster,lr,inf_share,0.0
+0.05,hcp_jk,cell,aqi437,cluster,lr,is_mean,250.4355006724354
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,n_deploy,44.0
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,cov_mean,0.9715021276403182
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,cov_lo,0.963312462152808
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,cov_hi,0.9796917931278284
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,nominal,1.0
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,low_share,0.022727272727272728
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,width_mean,26.706898472272734
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,inf_share,0.0
+0.05,hcp_jk,cell,aqs_pm25,cluster,krg,is_mean,39.915762185175076
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,n_deploy,44.0
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,cov_mean,0.9714610758644571
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,cov_lo,0.9637288076663718
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,cov_hi,0.9791933440625423
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,nominal,1.0
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,low_share,0.022727272727272728
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,width_mean,28.136010083181805
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,inf_share,0.0
+0.05,hcp_jk,cell,aqs_pm25,cluster,lr,is_mean,41.87166818123731
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,n_deploy,12.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,cov_mean,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,cov_lo,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,cov_hi,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,nominal,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,low_share,0.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,width_mean,
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,inf_share,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,krg,is_mean,
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,n_deploy,12.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,cov_mean,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,cov_lo,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,cov_hi,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,nominal,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,low_share,0.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,width_mean,
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,inf_share,1.0
+0.05,hcp_jk,cell,aurn_pm25,cluster,lr,is_mean,
+0.05,hcp_jk,÷ M*,aqi437,cluster,krg,ratio_logmean,0.3998387888561085
+0.05,hcp_jk,÷ M*,aqi437,cluster,krg,ratio_gm,1.491584218259777
+0.05,hcp_jk,÷ M*,aqi437,cluster,krg,ratio_lo,1.3568198422082858
+0.05,hcp_jk,÷ M*,aqi437,cluster,krg,ratio_hi,1.639733891671741
+0.05,hcp_jk,÷ M*,aqi437,cluster,krg,ratio_n,40.0
+0.05,hcp_jk,÷ M*,aqi437,cluster,krg,ratio_excluded,0.0
+0.05,hcp_jk,÷ M*,aqs_pm25,cluster,krg,ratio_logmean,0.2221876348515242
+0.05,hcp_jk,÷ M*,aqs_pm25,cluster,krg,ratio_gm,1.248805675349886
+0.05,hcp_jk,÷ M*,aqs_pm25,cluster,krg,ratio_lo,1.19260406912991
+0.05,hcp_jk,÷ M*,aqs_pm25,cluster,krg,ratio_hi,1.307655788835152
+0.05,hcp_jk,÷ M*,aqs_pm25,cluster,krg,ratio_n,44.0
+0.05,hcp_jk,÷ M*,aqs_pm25,cluster,krg,ratio_excluded,0.0
+0.05,hcp_jk,÷ M*,aurn_pm25,cluster,krg,ratio_logmean,
+0.05,hcp_jk,÷ M*,aurn_pm25,cluster,krg,ratio_gm,
+0.05,hcp_jk,÷ M*,aurn_pm25,cluster,krg,ratio_lo,
+0.05,hcp_jk,÷ M*,aurn_pm25,cluster,krg,ratio_hi,
+0.05,hcp_jk,÷ M*,aurn_pm25,cluster,krg,ratio_n,0.0
+0.05,hcp_jk,÷ M*,aurn_pm25,cluster,krg,ratio_excluded,0.0
+0.05,hcp_jk,÷ M*,,,krg,ratio_eq_logmean,
+0.05,hcp_jk,÷ M*,,,krg,ratio_eq_gm,
+0.05,gamma_global,cell,aqi437,cluster,krg,n_deploy,40.0
+0.05,gamma_global,cell,aqi437,cluster,krg,cov_mean,0.9700197743869736
+0.05,gamma_global,cell,aqi437,cluster,krg,cov_lo,0.9580739287297126
+0.05,gamma_global,cell,aqi437,cluster,krg,cov_hi,0.9819656200442346
+0.05,gamma_global,cell,aqi437,cluster,krg,nominal,1.0
+0.05,gamma_global,cell,aqi437,cluster,krg,low_share,0.05
+0.05,gamma_global,cell,aqi437,cluster,krg,width_mean,170.6363994575
+0.05,gamma_global,cell,aqi437,cluster,krg,inf_share,0.0
+0.05,gamma_global,cell,aqi437,cluster,krg,is_mean,222.7588579740076
+0.05,gamma_global,cell,aqi437,cluster,lr,n_deploy,40.0
+0.05,gamma_global,cell,aqi437,cluster,lr,cov_mean,0.9711540608114667
+0.05,gamma_global,cell,aqi437,cluster,lr,cov_lo,0.9592937990582233
+0.05,gamma_global,cell,aqi437,cluster,lr,cov_hi,0.9830143225647101
+0.05,gamma_global,cell,aqi437,cluster,lr,nominal,1.0
+0.05,gamma_global,cell,aqi437,cluster,lr,low_share,0.05
+0.05,gamma_global,cell,aqi437,cluster,lr,width_mean,188.39559250000002
+0.05,gamma_global,cell,aqi437,cluster,lr,inf_share,0.0
+0.05,gamma_global,cell,aqi437,cluster,lr,is_mean,246.2729922061532
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,n_deploy,44.0
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,cov_mean,0.961894780316202
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,cov_lo,0.9518818572950792
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,cov_hi,0.9719077033373248
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,nominal,1.0
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,low_share,0.045454545454545456
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,width_mean,23.130858811136363
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,inf_share,0.0
+0.05,gamma_global,cell,aqs_pm25,cluster,krg,is_mean,38.65311186279143
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,n_deploy,44.0
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,cov_mean,0.9616247183271991
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,cov_lo,0.951980094600772
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,cov_hi,0.9712693420536261
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,nominal,1.0
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,low_share,0.045454545454545456
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,width_mean,24.346423018409094
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,inf_share,0.0
+0.05,gamma_global,cell,aqs_pm25,cluster,lr,is_mean,40.533237718439864
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,n_deploy,12.0
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,cov_mean,0.9623935617165477
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,cov_lo,0.9536675624847747
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,cov_hi,0.9711195609483206
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,nominal,1.0
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,low_share,0.0
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,width_mean,14.994347890833334
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,inf_share,0.0
+0.05,gamma_global,cell,aurn_pm25,cluster,krg,is_mean,22.27262590746031
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,n_deploy,12.0
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,cov_mean,0.9622083731698662
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,cov_lo,0.9529670714390215
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,cov_hi,0.9714496749007109
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,nominal,1.0
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,low_share,0.0
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,width_mean,15.428990919999999
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,inf_share,0.0
+0.05,gamma_global,cell,aurn_pm25,cluster,lr,is_mean,22.94069384636093
+0.05,gamma_global,÷ M*,aqi437,cluster,krg,ratio_logmean,0.3699917814301203
+0.05,gamma_global,÷ M*,aqi437,cluster,krg,ratio_gm,1.44772271640412
+0.05,gamma_global,÷ M*,aqi437,cluster,krg,ratio_lo,1.322782681776774
+0.05,gamma_global,÷ M*,aqi437,cluster,krg,ratio_hi,1.584463640525812
+0.05,gamma_global,÷ M*,aqi437,cluster,krg,ratio_n,40.0
+0.05,gamma_global,÷ M*,aqi437,cluster,krg,ratio_excluded,0.0
+0.05,gamma_global,÷ M*,aqs_pm25,cluster,krg,ratio_logmean,0.17084010772290972
+0.05,gamma_global,÷ M*,aqs_pm25,cluster,krg,ratio_gm,1.1863010534799343
+0.05,gamma_global,÷ M*,aqs_pm25,cluster,krg,ratio_lo,1.1384653764949506
+0.05,gamma_global,÷ M*,aqs_pm25,cluster,krg,ratio_hi,1.2361466747634935
+0.05,gamma_global,÷ M*,aqs_pm25,cluster,krg,ratio_n,44.0
+0.05,gamma_global,÷ M*,aqs_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gamma_global,÷ M*,aurn_pm25,cluster,krg,ratio_logmean,0.12587351820886786
+0.05,gamma_global,÷ M*,aurn_pm25,cluster,krg,ratio_gm,1.1341387113152697
+0.05,gamma_global,÷ M*,aurn_pm25,cluster,krg,ratio_lo,1.082911466512044
+0.05,gamma_global,÷ M*,aurn_pm25,cluster,krg,ratio_hi,1.187789266510232
+0.05,gamma_global,÷ M*,aurn_pm25,cluster,krg,ratio_n,12.0
+0.05,gamma_global,÷ M*,aurn_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gamma_global,÷ M*,,,krg,ratio_eq_logmean,0.22223513578729928
+0.05,gamma_global,÷ M*,,,krg,ratio_eq_gm,1.248864996196953
+0.05,gam_nt_global,cell,aqi437,cluster,krg,n_deploy,40.0
+0.05,gam_nt_global,cell,aqi437,cluster,krg,cov_mean,0.9493139743026628
+0.05,gam_nt_global,cell,aqi437,cluster,krg,cov_lo,0.9336950263146603
+0.05,gam_nt_global,cell,aqi437,cluster,krg,cov_hi,0.9649329222906654
+0.05,gam_nt_global,cell,aqi437,cluster,krg,nominal,1.0
+0.05,gam_nt_global,cell,aqi437,cluster,krg,low_share,0.1
+0.05,gam_nt_global,cell,aqi437,cluster,krg,width_mean,114.60006400312969
+0.05,gam_nt_global,cell,aqi437,cluster,krg,inf_share,0.0
+0.05,gam_nt_global,cell,aqi437,cluster,krg,is_mean,161.8634596865192
+0.05,gam_nt_global,cell,aqi437,cluster,lr,n_deploy,40.0
+0.05,gam_nt_global,cell,aqi437,cluster,lr,cov_mean,0.9476027920417696
+0.05,gam_nt_global,cell,aqi437,cluster,lr,cov_lo,0.9295418929077509
+0.05,gam_nt_global,cell,aqi437,cluster,lr,cov_hi,0.9656636911757882
+0.05,gam_nt_global,cell,aqi437,cluster,lr,nominal,1.0
+0.05,gam_nt_global,cell,aqi437,cluster,lr,low_share,0.1
+0.05,gam_nt_global,cell,aqi437,cluster,lr,width_mean,119.29760341243357
+0.05,gam_nt_global,cell,aqi437,cluster,lr,inf_share,0.0
+0.05,gam_nt_global,cell,aqi437,cluster,lr,is_mean,170.0669177758163
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,n_deploy,44.0
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,cov_mean,0.9565502428002283
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,cov_lo,0.9456489214097321
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,cov_hi,0.9674515641907244
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,nominal,1.0
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,low_share,0.045454545454545456
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,width_mean,21.160444021077364
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,inf_share,0.0
+0.05,gam_nt_global,cell,aqs_pm25,cluster,krg,is_mean,31.607188175696194
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,n_deploy,44.0
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,cov_mean,0.9568251299501493
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,cov_lo,0.9462993687810183
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,cov_hi,0.9673508911192804
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,nominal,1.0
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,low_share,0.06818181818181818
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,width_mean,21.426986670936397
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,inf_share,0.0
+0.05,gam_nt_global,cell,aqs_pm25,cluster,lr,is_mean,32.20461209586117
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,n_deploy,12.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,cov_mean,0.9611596082106818
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,cov_lo,0.9449543615087848
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,cov_hi,0.9773648549125789
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,nominal,1.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,low_share,0.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,width_mean,14.40828999978733
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,inf_share,0.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,krg,is_mean,19.69133522606088
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,n_deploy,12.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,cov_mean,0.9584079645741584
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,cov_lo,0.94117972871833
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,cov_hi,0.9756362004299869
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,nominal,1.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,low_share,0.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,width_mean,14.089885747147852
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,inf_share,0.0
+0.05,gam_nt_global,cell,aurn_pm25,cluster,lr,is_mean,19.74787974756033
+0.05,gam_nt_global,÷ M*,aqi437,cluster,krg,ratio_logmean,-0.009156868034742298
+0.05,gam_nt_global,÷ M*,aqi437,cluster,krg,ratio_gm,0.9908849284092306
+0.05,gam_nt_global,÷ M*,aqi437,cluster,krg,ratio_lo,0.9860447320149736
+0.05,gam_nt_global,÷ M*,aqi437,cluster,krg,ratio_hi,0.9957488838687453
+0.05,gam_nt_global,÷ M*,aqi437,cluster,krg,ratio_n,40.0
+0.05,gam_nt_global,÷ M*,aqi437,cluster,krg,ratio_excluded,0.0
+0.05,gam_nt_global,÷ M*,aqs_pm25,cluster,krg,ratio_logmean,-0.02558482759589358
+0.05,gam_nt_global,÷ M*,aqs_pm25,cluster,krg,ratio_gm,0.9747396906340859
+0.05,gam_nt_global,÷ M*,aqs_pm25,cluster,krg,ratio_lo,0.9643499025329046
+0.05,gam_nt_global,÷ M*,aqs_pm25,cluster,krg,ratio_hi,0.9852414170436592
+0.05,gam_nt_global,÷ M*,aqs_pm25,cluster,krg,ratio_n,44.0
+0.05,gam_nt_global,÷ M*,aqs_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gam_nt_global,÷ M*,aurn_pm25,cluster,krg,ratio_logmean,-0.0031139371454250125
+0.05,gam_nt_global,÷ M*,aurn_pm25,cluster,krg,ratio_gm,0.9968909061283269
+0.05,gam_nt_global,÷ M*,aurn_pm25,cluster,krg,ratio_lo,0.9748678751447518
+0.05,gam_nt_global,÷ M*,aurn_pm25,cluster,krg,ratio_hi,1.019411454679225
+0.05,gam_nt_global,÷ M*,aurn_pm25,cluster,krg,ratio_n,12.0
+0.05,gam_nt_global,÷ M*,aurn_pm25,cluster,krg,ratio_excluded,0.0
+0.05,gam_nt_global,÷ M*,,,krg,ratio_eq_logmean,-0.012618544258686963
+0.05,gam_nt_global,÷ M*,,,krg,ratio_eq_gm,0.9874607357544396
+0.05,loo_global_sc,cell,aqi437,cluster,krg,n_deploy,40.0
+0.05,loo_global_sc,cell,aqi437,cluster,krg,cov_mean,0.925295631916039
+0.05,loo_global_sc,cell,aqi437,cluster,krg,cov_lo,0.9018937991394099
+0.05,loo_global_sc,cell,aqi437,cluster,krg,cov_hi,0.9486974646926681
+0.05,loo_global_sc,cell,aqi437,cluster,krg,nominal,0.0
+0.05,loo_global_sc,cell,aqi437,cluster,krg,low_share,0.375
+0.05,loo_global_sc,cell,aqi437,cluster,krg,width_mean,112.11448687749998
+0.05,loo_global_sc,cell,aqi437,cluster,krg,inf_share,0.0
+0.05,loo_global_sc,cell,aqi437,cluster,krg,is_mean,221.12594232171654
+0.05,loo_global_sc,cell,aqi437,cluster,lr,n_deploy,40.0
+0.05,loo_global_sc,cell,aqi437,cluster,lr,cov_mean,0.9227842687324295
+0.05,loo_global_sc,cell,aqi437,cluster,lr,cov_lo,0.8985914062536104
+0.05,loo_global_sc,cell,aqi437,cluster,lr,cov_hi,0.9469771312112485
+0.05,loo_global_sc,cell,aqi437,cluster,lr,nominal,0.0
+0.05,loo_global_sc,cell,aqi437,cluster,lr,low_share,0.35
+0.05,loo_global_sc,cell,aqi437,cluster,lr,width_mean,118.090736765
+0.05,loo_global_sc,cell,aqi437,cluster,lr,inf_share,0.0
+0.05,loo_global_sc,cell,aqi437,cluster,lr,is_mean,243.7046525227519
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,n_deploy,44.0
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,cov_mean,0.9270757371540393
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,cov_lo,0.9119386102789666
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,cov_hi,0.9422128640291121
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,nominal,0.0
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,low_share,0.20454545454545456
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,width_mean,16.716559345454545
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,inf_share,0.0
+0.05,loo_global_sc,cell,aqs_pm25,cluster,krg,is_mean,38.926527284824466
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,n_deploy,44.0
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,cov_mean,0.9244599469452008
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,cov_lo,0.9094379437270373
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,cov_hi,0.9394819501633643
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,nominal,0.0
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,low_share,0.22727272727272727
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,width_mean,17.256712566590913
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,inf_share,0.0
+0.05,loo_global_sc,cell,aqs_pm25,cluster,lr,is_mean,41.01340513726048
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,n_deploy,12.0
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,cov_mean,0.9328106070816863
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,cov_lo,0.9189040260104316
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,cov_hi,0.9467171881529409
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,nominal,0.0
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,low_share,0.08333333333333333
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,width_mean,11.605003753333335
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,inf_share,0.0
+0.05,loo_global_sc,cell,aurn_pm25,cluster,krg,is_mean,22.28270286347517
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,n_deploy,12.0
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,cov_mean,0.9309136060827986
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,cov_lo,0.9159716289629048
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,cov_hi,0.9458555832026924
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,nominal,0.0
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,low_share,0.08333333333333333
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,width_mean,11.795011044166666
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,inf_share,0.0
+0.05,loo_global_sc,cell,aurn_pm25,cluster,lr,is_mean,23.00601206255486
+0.05,loo_global_sc,÷ M*,aqi437,cluster,krg,ratio_logmean,0.2625217094863293
+0.05,loo_global_sc,÷ M*,aqi437,cluster,krg,ratio_gm,1.3002046946381425
+0.05,loo_global_sc,÷ M*,aqi437,cluster,krg,ratio_lo,1.211644131758928
+0.05,loo_global_sc,÷ M*,aqi437,cluster,krg,ratio_hi,1.3952382582045286
+0.05,loo_global_sc,÷ M*,aqi437,cluster,krg,ratio_n,40.0
+0.05,loo_global_sc,÷ M*,aqi437,cluster,krg,ratio_excluded,0.0
+0.05,loo_global_sc,÷ M*,aqs_pm25,cluster,krg,ratio_logmean,0.13325739913490506
+0.05,loo_global_sc,÷ M*,aqs_pm25,cluster,krg,ratio_gm,1.1425440503350521
+0.05,loo_global_sc,÷ M*,aqs_pm25,cluster,krg,ratio_lo,1.0899736569046357
+0.05,loo_global_sc,÷ M*,aqs_pm25,cluster,krg,ratio_hi,1.19764996033316
+0.05,loo_global_sc,÷ M*,aqs_pm25,cluster,krg,ratio_n,44.0
+0.05,loo_global_sc,÷ M*,aqs_pm25,cluster,krg,ratio_excluded,0.0
+0.05,loo_global_sc,÷ M*,aurn_pm25,cluster,krg,ratio_logmean,0.1187099470895712
+0.05,loo_global_sc,÷ M*,aurn_pm25,cluster,krg,ratio_gm,1.126043258791893
+0.05,loo_global_sc,÷ M*,aurn_pm25,cluster,krg,ratio_lo,1.0698985444310294
+0.05,loo_global_sc,÷ M*,aurn_pm25,cluster,krg,ratio_hi,1.1851342608798228
+0.05,loo_global_sc,÷ M*,aurn_pm25,cluster,krg,ratio_n,12.0
+0.05,loo_global_sc,÷ M*,aurn_pm25,cluster,krg,ratio_excluded,0.0
+0.05,loo_global_sc,÷ M*,,,krg,ratio_eq_logmean,0.17149635190360182
+0.05,loo_global_sc,÷ M*,,,krg,ratio_eq_gm,1.1870798121428017

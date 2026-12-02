@@ -1,0 +1,352 @@
+{
+ "design": "E18 type pool (post-hoc, after the E17 confirmation)",
+ "pool_rule": "type pool: full = the masks of the base full pool whose type is TYPE_OF_SCHEME[hold-out scheme] (cluster->cluster, isolated->isolated, random->random), in base order, fields subset alongside; T, f, K, xm copied from the base; nothing redrawn",
+ "type_of_scheme": {
+  "cluster": "cluster",
+  "isolated": "isolated",
+  "random": "random"
+ },
+ "mask_types": [
+  "random",
+  "cluster",
+  "disc",
+  "isolated",
+  "small"
+ ],
+ "min_masks": 5,
+ "expected_per_type": 50,
+ "n_off_expected": 0,
+ "off_expected": [],
+ "base_splits_dir": "splits/e17_conf_aurn2024_synth",
+ "out_dir": "splits/e18_typepool_aurn2024",
+ "base_files_sha256": {
+  "splits/e17_conf_aurn2024_synth/splits_aurn_pm25_cluster_0030-0040.npz": "584f7b5b30ad31b7aea2dcf0f6f95ec2fb45a2f434ad65e57003c269cbe666dd",
+  "splits/e17_conf_aurn2024_synth/splits_aurn_pm25_isolated_0030-0040.npz": "8f65f4660f51ca5b422c971a17c1c64fd5ecb53a138b247216c8f8d0254c42fe",
+  "splits/e17_conf_aurn2024_synth/splits_aurn_pm25_random_0030-0040.npz": "b5e9312ca665fbe2bf696b0f2c7d1a7319dd479ac967afed581c49d4dd87be16"
+ },
+ "code_sha256": {
+  "e18_typepool.py": "09fac0642a9f9ec72c63b78bdfba47f8515eb7da89ab4984feb9c1f717f6b29e",
+  "e12_splits.py": "c4414d61a6d63fea217bf34811d9a8bfa8cae93ac6b841af403c88a6650d9c18",
+  "e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798"
+ },
+ "files": {
+  "splits_aurn_pm25_cluster_0030-0040.npz": {
+   "dataset": "aurn_pm25",
+   "scheme": "cluster",
+   "mask_type": "cluster",
+   "type_code": 1,
+   "n_deploy": 10,
+   "deploy_min": 30,
+   "deploy_max": 39,
+   "base_sha256": "584f7b5b30ad31b7aea2dcf0f6f95ec2fb45a2f434ad65e57003c269cbe666dd",
+   "npz_sha256": "7b582606643ea46a9217d9f8da6f5de0fc0df392390464cb20f1860b1daaf082",
+   "n_masks_min": 50,
+   "n_masks_max": 50,
+   "deployments": [
+    {
+     "deploy": 30,
+     "n_targets": 18,
+     "n_observed": 88,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 918,
+     "min_context": 61
+    },
+    {
+     "deploy": 31,
+     "n_targets": 23,
+     "n_observed": 83,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 921,
+     "min_context": 51
+    },
+    {
+     "deploy": 32,
+     "n_targets": 25,
+     "n_observed": 81,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 884,
+     "min_context": 48
+    },
+    {
+     "deploy": 33,
+     "n_targets": 24,
+     "n_observed": 82,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 891,
+     "min_context": 51
+    },
+    {
+     "deploy": 34,
+     "n_targets": 23,
+     "n_observed": 83,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 918,
+     "min_context": 54
+    },
+    {
+     "deploy": 35,
+     "n_targets": 27,
+     "n_observed": 79,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 832,
+     "min_context": 54
+    },
+    {
+     "deploy": 36,
+     "n_targets": 26,
+     "n_observed": 80,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 869,
+     "min_context": 52
+    },
+    {
+     "deploy": 37,
+     "n_targets": 25,
+     "n_observed": 81,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 900,
+     "min_context": 56
+    },
+    {
+     "deploy": 38,
+     "n_targets": 24,
+     "n_observed": 82,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 844,
+     "min_context": 54
+    },
+    {
+     "deploy": 39,
+     "n_targets": 21,
+     "n_observed": 85,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 871,
+     "min_context": 58
+    }
+   ]
+  },
+  "splits_aurn_pm25_isolated_0030-0040.npz": {
+   "dataset": "aurn_pm25",
+   "scheme": "isolated",
+   "mask_type": "isolated",
+   "type_code": 3,
+   "n_deploy": 10,
+   "deploy_min": 30,
+   "deploy_max": 39,
+   "base_sha256": "8f65f4660f51ca5b422c971a17c1c64fd5ecb53a138b247216c8f8d0254c42fe",
+   "npz_sha256": "04ea648fd6b7211a849d637c8e387759ed35df9b7d7debf224c4c4213b57c53f",
+   "n_masks_min": 50,
+   "n_masks_max": 50,
+   "deployments": [
+    {
+     "deploy": 30,
+     "n_targets": 16,
+     "n_observed": 90,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 814,
+     "min_context": 68
+    },
+    {
+     "deploy": 31,
+     "n_targets": 20,
+     "n_observed": 86,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 767,
+     "min_context": 65
+    },
+    {
+     "deploy": 32,
+     "n_targets": 21,
+     "n_observed": 85,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 702,
+     "min_context": 64
+    },
+    {
+     "deploy": 33,
+     "n_targets": 25,
+     "n_observed": 81,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 655,
+     "min_context": 61
+    },
+    {
+     "deploy": 34,
+     "n_targets": 19,
+     "n_observed": 87,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 789,
+     "min_context": 65
+    },
+    {
+     "deploy": 35,
+     "n_targets": 18,
+     "n_observed": 88,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 780,
+     "min_context": 66
+    },
+    {
+     "deploy": 36,
+     "n_targets": 23,
+     "n_observed": 83,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 748,
+     "min_context": 63
+    },
+    {
+     "deploy": 37,
+     "n_targets": 17,
+     "n_observed": 89,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 762,
+     "min_context": 67
+    },
+    {
+     "deploy": 38,
+     "n_targets": 22,
+     "n_observed": 84,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 733,
+     "min_context": 63
+    },
+    {
+     "deploy": 39,
+     "n_targets": 20,
+     "n_observed": 86,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 743,
+     "min_context": 65
+    }
+   ]
+  },
+  "splits_aurn_pm25_random_0030-0040.npz": {
+   "dataset": "aurn_pm25",
+   "scheme": "random",
+   "mask_type": "random",
+   "type_code": 0,
+   "n_deploy": 10,
+   "deploy_min": 30,
+   "deploy_max": 39,
+   "base_sha256": "b5e9312ca665fbe2bf696b0f2c7d1a7319dd479ac967afed581c49d4dd87be16",
+   "npz_sha256": "a77ab9bcb0d120b1a924e385b1334c405a4ba2a0a499c8a6d9727309946eef04",
+   "n_masks_min": 50,
+   "n_masks_max": 50,
+   "deployments": [
+    {
+     "deploy": 30,
+     "n_targets": 19,
+     "n_observed": 87,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 828,
+     "min_context": 61
+    },
+    {
+     "deploy": 31,
+     "n_targets": 19,
+     "n_observed": 87,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 812,
+     "min_context": 61
+    },
+    {
+     "deploy": 32,
+     "n_targets": 17,
+     "n_observed": 89,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 938,
+     "min_context": 63
+    },
+    {
+     "deploy": 33,
+     "n_targets": 19,
+     "n_observed": 87,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 881,
+     "min_context": 61
+    },
+    {
+     "deploy": 34,
+     "n_targets": 21,
+     "n_observed": 85,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 821,
+     "min_context": 60
+    },
+    {
+     "deploy": 35,
+     "n_targets": 21,
+     "n_observed": 85,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 838,
+     "min_context": 60
+    },
+    {
+     "deploy": 36,
+     "n_targets": 21,
+     "n_observed": 85,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 864,
+     "min_context": 60
+    },
+    {
+     "deploy": 37,
+     "n_targets": 22,
+     "n_observed": 84,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 842,
+     "min_context": 59
+    },
+    {
+     "deploy": 38,
+     "n_targets": 16,
+     "n_observed": 90,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 947,
+     "min_context": 63
+    },
+    {
+     "deploy": 39,
+     "n_targets": 20,
+     "n_observed": 86,
+     "n_masks_base": 250,
+     "n_masks": 50,
+     "n_pseudo_units": 857,
+     "min_context": 60
+    }
+   ]
+  }
+ },
+ "created": "2026-11-13T08:16:16+00:00",
+ "command": ".venv/bin/python -I code/e18_typepool.py make-splits --base-splits-dir splits/e17_conf_aurn2024_synth --out-dir splits/e18_typepool_aurn2024",
+ "sec_total": 0.055468999984441325
+}

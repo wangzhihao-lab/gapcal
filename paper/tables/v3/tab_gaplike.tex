@@ -1,0 +1,28 @@
+% generated 2026-11-19 06:45:58 by: code/e27_gaplikeness.py
+% E27 (post hoc; design plan/E27_gaplikeness_design.md, written before the numbers): administrative hold-outs of the 2024 confirmation data, frozen protocol, kriging predictor; numbers = evidence/E27_gaplikeness.md, per area evidence/E27_gaplikeness.csv
+% Areas = held-out units (AQS states, AURN regions, EEA countries); coverage of an area = its per-deployment coverage (figure fig_deploy, table III); gap distance of an area = median over its held-out locations of the great-circle distance to the nearest monitored sensor; Gap (km) = median of the areas' gap distances; Sensors = median number of held-out locations of an area
+% Rank correlation = Spearman correlation of area coverage with the gap distance and with the number of held-out locations, 95% percentile bootstrap over areas (10,000 resamples, seed 20261119); Nearer / Farther = mean coverage (%) of the areas at or below / above the network's median gap distance (nearer/farther areas: AQS 2024 23/23, AURN 2024 6/6, EEA 2024 12/11); Diff. = Farther minus Nearer (percentage points), Welch 95% interval
+% bold = nominal (mean >= 89% and t 95% upper end >= 90%); Pooled: coverage and the measure as ranks within each network divided by its number of areas, then pooled (bootstrap within each network); halves formed within each network, then pooled; dagger = our adaptation (as in the other tables)
+\begin{tabular}{@{}ll*{8}{r}@{}}
+\toprule
+ & & & & & \multicolumn{2}{c}{Rank correlation of the coverage with} & \multicolumn{3}{c}{Halves by gap distance} \\
+\cmidrule(lr){6-7}\cmidrule(l){8-10}
+Data set & Method & Areas & Gap (km) & Sensors & gap distance [95\% CI] & sensors [95\% CI] & Nearer & Farther & Diff. [95\% CI] \\
+\midrule
+AQS 2024 & \GapCal{} & 46 & 115.2 & 15.5 & $-0.14$ [$-0.47$, 0.20] & $-0.18$ [$-0.46$, 0.14] & \textbf{92.8} & \textbf{91.3} & $-1.5$ [$-4.5$, 1.5] \\ % aqs_2024 gapcal
+ & Split CP &  &  &  & $-0.75$ [$-0.85$, $-0.58$] & $-0.40$ [$-0.61$, $-0.13$] & \textbf{93.4} & 82.9 & $-10.5$ [$-14.3$, $-6.8$] \\ % aqs_2024 scp_b
+ & HCP-R$^{\dagger}$ &  &  &  & $-0.78$ [$-0.88$, $-0.63$] & $-0.41$ [$-0.62$, $-0.15$] & \textbf{96.1} & 87.8 & $-8.3$ [$-11.1$, $-5.4$] \\ % aqs_2024 hcp
+\addlinespace[2pt]
+AURN 2024 & \GapCal{} & 12 & 45.6 & 8.5 & 0.05 [$-0.59$, 0.75] & 0.40 [$-0.32$, 0.89] & \textbf{91.5} & \textbf{89.8} & $-1.7$ [$-8.5$, 5.2] \\ % aurn_2024 gapcal
+ & Split CP &  &  &  & $-0.55$ [$-0.85$, 0.01] & 0.52 [$-0.18$, 0.90] & 87.4 & 84.4 & $-3.0$ [$-8.6$, 2.6] \\ % aurn_2024 scp_b
+ & HCP-R$^{\dagger}$ &  &  &  & $-0.05$ [$-0.60$, 0.68] & 0.19 [$-0.52$, 0.68] & \textbf{98.2} & \textbf{98.2} & 0.1 [$-1.3$, 1.4] \\ % aurn_2024 hcp
+\addlinespace[2pt]
+EEA 2024 & \GapCal{} & 23 & 137.8 & 40.0 & 0.00 [$-0.43$, 0.42] & $-0.03$ [$-0.47$, 0.40] & \textbf{89.8} & \textbf{90.2} & 0.3 [$-5.3$, 5.9] \\ % eea2024 gapcal
+ & Split CP &  &  &  & $-0.09$ [$-0.50$, 0.35] & 0.28 [$-0.18$, 0.67] & 76.9 & 75.4 & $-1.5$ [$-13.5$, 10.5] \\ % eea2024 scp_b
+ & HCP-R$^{\dagger}$ &  &  &  & $-0.07$ [$-0.48$, 0.36] & 0.29 [$-0.12$, 0.65] & \textbf{93.9} & \textbf{94.3} & 0.4 [$-5.3$, 6.2] \\ % eea2024 hcp
+\midrule
+Pooled & \GapCal{} & 81 & -- & -- & $-0.07$ [$-0.32$, 0.18] & $-0.05$ [$-0.28$, 0.18] & \textbf{91.8} & \textbf{90.8} & $-1.0$ [$-3.4$, 1.4] \\ % pooled gapcal
+ & Split CP &  &  &  & $-0.53$ [$-0.67$, $-0.35$] & $-0.07$ [$-0.27$, 0.13] & 87.7 & 81.1 & $-6.6$ [$-11.3$, $-2.0$] \\ % pooled scp_b
+ & HCP-R$^{\dagger}$ &  &  &  & $-0.47$ [$-0.62$, $-0.28$] & $-0.12$ [$-0.32$, 0.07] & \textbf{95.8} & \textbf{91.2} & $-4.6$ [$-7.2$, $-2.0$] \\ % pooled hcp
+\bottomrule
+\end{tabular}

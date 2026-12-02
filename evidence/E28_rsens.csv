@@ -1,0 +1,239 @@
+section,factor,item,base,metric,value
+gate,1.0,all,krg,n_deploy,660
+gate,1.0,all,krg,max_rel,3.707029451791295e-05
+gate,1.0,all,krg,n_above_rtol,0
+gate,1.0,all,lr,n_deploy,660
+gate,1.0,all,lr,max_rel,4.739151102391379e-10
+gate,1.0,all,lr,n_above_rtol,0
+gate,1.0,all,all,pass,True
+check,1.0,i_full,all,rho_min,0.8571428571428571
+check,1.0,i_full,all,rho_max,0.9107142857142855
+check,1.0,i_full,all,max_abs_diff_cell_delta,0.0
+check,1.0,i_full,all,max_abs_diff_cell_cov,0.0
+check,1.0,i_full,all,pass,True
+check,1.0,ii_2024,krg,rho_frozen_predictions,0.76404563675609
+check,1.0,ii_2024,krg,max_abs_diff_pred,4.95631919950057e-07
+check,1.0,ii_2024,krg,max_abs_diff_delta_mean,4.943211958374771e-07
+check,1.0,ii_2024,lr,rho_frozen_predictions,0.792291088498304
+check,1.0,ii_2024,lr,max_abs_diff_pred,4.794987349399094e-07
+check,1.0,ii_2024,lr,max_abs_diff_delta_mean,4.9018928074962e-07
+check,1.0,ii_2022,krg,rho_frozen_predictions,0.7317883477838102
+check,1.0,ii_2022,krg,max_abs_diff_pred,4.909675106468114e-07
+check,1.0,ii_2022,krg,max_abs_diff_delta_mean,4.938139758214888e-07
+check,1.0,ii_2022,lr,rho_frozen_predictions,0.7465359371201685
+check,1.0,ii_2022,lr,max_abs_diff_pred,4.743694888009742e-07
+check,1.0,ii_2022,lr,max_abs_diff_delta_mean,4.969488277550838e-07
+check,1.0,ii_frozen,all,pass,True
+check,1.0,geometry,all,max_abs_diff_z,0.0
+check,1.0,geometry,all,max_abs_diff_zl,0.0
+i,0.5,clustercp / abs / krg,krg,rho_cell_env,0.9035714285714285
+i,0.5,clustercp / abs / krg,krg,n_cell_env,15
+i,0.5,clustercp / abs / krg,krg,n_dep,660
+i,0.5,clustercp / abs / krg,krg,slope_pp,23.573780219893433
+i,0.5,clustercp / norm / krg,krg,rho_cell_env,0.8714285714285712
+i,0.5,clustercp / norm / krg,krg,n_cell_env,15
+i,0.5,clustercp / norm / krg,krg,n_dep,660
+i,0.5,clustercp / norm / krg,krg,slope_pp,23.952708477865112
+i,0.5,geocp_alg1 / abs / krg,krg,rho_cell_env,0.9035714285714285
+i,0.5,geocp_alg1 / abs / krg,krg,n_cell_env,15
+i,0.5,geocp_alg1 / abs / krg,krg,n_dep,660
+i,0.5,geocp_alg1 / abs / krg,krg,slope_pp,22.314874887505614
+i,0.5,scp_a / abs / krg,krg,rho_cell_env,0.9107142857142855
+i,0.5,scp_a / abs / krg,krg,n_cell_env,15
+i,0.5,scp_a / abs / krg,krg,n_dep,660
+i,0.5,scp_a / abs / krg,krg,slope_pp,22.176342966935056
+i,0.5,scp_a / norm / krg,krg,rho_cell_env,0.8785714285714284
+i,0.5,scp_a / norm / krg,krg,n_cell_env,15
+i,0.5,scp_a / norm / krg,krg,n_dep,660
+i,0.5,scp_a / norm / krg,krg,slope_pp,23.207088741967997
+i,0.5,scp_b / abs / krg,krg,rho_cell_env,0.9285714285714284
+i,0.5,scp_b / abs / krg,krg,n_cell_env,15
+i,0.5,scp_b / abs / krg,krg,n_dep,660
+i,0.5,scp_b / abs / krg,krg,slope_pp,22.847388394346556
+i,0.5,scp_c / abs / krg,krg,rho_cell_env,0.9035714285714285
+i,0.5,scp_c / abs / krg,krg,n_cell_env,15
+i,0.5,scp_c / abs / krg,krg,n_dep,660
+i,0.5,scp_c / abs / krg,krg,slope_pp,22.07181427589526
+i,0.5,lscp_jx / abs / lr,lr,rho_cell_env,0.907142857142857
+i,0.5,lscp_jx / abs / lr,lr,n_cell_env,15
+i,0.5,lscp_jx / abs / lr,lr,n_dep,660
+i,0.5,lscp_jx / abs / lr,lr,slope_pp,27.265983172150502
+i,1.0,clustercp / abs / krg,krg,rho_cell_env,0.8785714285714284
+i,1.0,clustercp / abs / krg,krg,n_cell_env,15
+i,1.0,clustercp / abs / krg,krg,n_dep,660
+i,1.0,clustercp / abs / krg,krg,slope_pp,23.291186056003617
+i,1.0,clustercp / norm / krg,krg,rho_cell_env,0.8607142857142854
+i,1.0,clustercp / norm / krg,krg,n_cell_env,15
+i,1.0,clustercp / norm / krg,krg,n_dep,660
+i,1.0,clustercp / norm / krg,krg,slope_pp,23.679501299119906
+i,1.0,geocp_alg1 / abs / krg,krg,rho_cell_env,0.8785714285714284
+i,1.0,geocp_alg1 / abs / krg,krg,n_cell_env,15
+i,1.0,geocp_alg1 / abs / krg,krg,n_dep,660
+i,1.0,geocp_alg1 / abs / krg,krg,slope_pp,22.015541213676364
+i,1.0,scp_a / abs / krg,krg,rho_cell_env,0.8999999999999999
+i,1.0,scp_a / abs / krg,krg,n_cell_env,15
+i,1.0,scp_a / abs / krg,krg,n_dep,660
+i,1.0,scp_a / abs / krg,krg,slope_pp,21.815580522515756
+i,1.0,scp_a / norm / krg,krg,rho_cell_env,0.8571428571428571
+i,1.0,scp_a / norm / krg,krg,n_cell_env,15
+i,1.0,scp_a / norm / krg,krg,n_dep,660
+i,1.0,scp_a / norm / krg,krg,slope_pp,22.90105194165341
+i,1.0,scp_b / abs / krg,krg,rho_cell_env,0.9107142857142855
+i,1.0,scp_b / abs / krg,krg,n_cell_env,15
+i,1.0,scp_b / abs / krg,krg,n_dep,660
+i,1.0,scp_b / abs / krg,krg,slope_pp,22.47984001317318
+i,1.0,scp_c / abs / krg,krg,rho_cell_env,0.8857142857142855
+i,1.0,scp_c / abs / krg,krg,n_cell_env,15
+i,1.0,scp_c / abs / krg,krg,n_dep,660
+i,1.0,scp_c / abs / krg,krg,slope_pp,21.713546751239857
+i,1.0,lscp_jx / abs / lr,lr,rho_cell_env,0.8714285714285712
+i,1.0,lscp_jx / abs / lr,lr,n_cell_env,15
+i,1.0,lscp_jx / abs / lr,lr,n_dep,660
+i,1.0,lscp_jx / abs / lr,lr,slope_pp,26.778477671857292
+i,2.0,clustercp / abs / krg,krg,rho_cell_env,0.8857142857142855
+i,2.0,clustercp / abs / krg,krg,n_cell_env,15
+i,2.0,clustercp / abs / krg,krg,n_dep,660
+i,2.0,clustercp / abs / krg,krg,slope_pp,23.21415407614254
+i,2.0,clustercp / norm / krg,krg,rho_cell_env,0.8678571428571429
+i,2.0,clustercp / norm / krg,krg,n_cell_env,15
+i,2.0,clustercp / norm / krg,krg,n_dep,660
+i,2.0,clustercp / norm / krg,krg,slope_pp,23.640486974837753
+i,2.0,geocp_alg1 / abs / krg,krg,rho_cell_env,0.8857142857142855
+i,2.0,geocp_alg1 / abs / krg,krg,n_cell_env,15
+i,2.0,geocp_alg1 / abs / krg,krg,n_dep,660
+i,2.0,geocp_alg1 / abs / krg,krg,slope_pp,21.950496675692058
+i,2.0,scp_a / abs / krg,krg,rho_cell_env,0.8999999999999999
+i,2.0,scp_a / abs / krg,krg,n_cell_env,15
+i,2.0,scp_a / abs / krg,krg,n_dep,660
+i,2.0,scp_a / abs / krg,krg,slope_pp,21.644633643102647
+i,2.0,scp_a / norm / krg,krg,rho_cell_env,0.8678571428571429
+i,2.0,scp_a / norm / krg,krg,n_cell_env,15
+i,2.0,scp_a / norm / krg,krg,n_dep,660
+i,2.0,scp_a / norm / krg,krg,slope_pp,22.869816462412324
+i,2.0,scp_b / abs / krg,krg,rho_cell_env,0.9107142857142855
+i,2.0,scp_b / abs / krg,krg,n_cell_env,15
+i,2.0,scp_b / abs / krg,krg,n_dep,660
+i,2.0,scp_b / abs / krg,krg,slope_pp,22.303089632682806
+i,2.0,scp_c / abs / krg,krg,rho_cell_env,0.8857142857142855
+i,2.0,scp_c / abs / krg,krg,n_cell_env,15
+i,2.0,scp_c / abs / krg,krg,n_dep,660
+i,2.0,scp_c / abs / krg,krg,slope_pp,21.544149606739886
+i,2.0,lscp_jx / abs / lr,lr,rho_cell_env,0.9107142857142855
+i,2.0,lscp_jx / abs / lr,lr,n_cell_env,15
+i,2.0,lscp_jx / abs / lr,lr,n_dep,660
+i,2.0,lscp_jx / abs / lr,lr,slope_pp,26.712394505839892
+i,0.5,min,all,rho_cell_env,0.8714285714285712
+i,0.5,max,all,rho_cell_env,0.9285714285714284
+i,1.0,min,all,rho_cell_env,0.8571428571428571
+i,1.0,max,all,rho_cell_env,0.9107142857142855
+i,2.0,min,all,rho_cell_env,0.8678571428571429
+i,2.0,max,all,rho_cell_env,0.9107142857142855
+ii,0.5,2024,krg,rho,0.7660191181005243
+ii,0.5,2024,krg,n_states,46
+ii,0.5,2024,krg,mean_pred,0.8550264335820132
+ii,0.5,2024,krg,mean_realized,0.88140420310122
+ii,0.5,2024,krg,line_slope,-0.2271090842473009
+ii,0.5,2024,krg,line_intercept,0.9088870770964204
+ii,0.5,2024,krg,n_train,60
+ii,0.5,2024,lr,rho,0.792291088498304
+ii,0.5,2024,lr,n_states,46
+ii,0.5,2024,lr,mean_pred,0.8508230545013901
+ii,0.5,2024,lr,mean_realized,0.8718534688960974
+ii,0.5,2024,lr,line_slope,-0.22927956425216076
+ii,0.5,2024,lr,line_intercept,0.9090361488423215
+ii,0.5,2024,lr,n_train,60
+ii,0.5,2022,krg,rho,0.7350295762093834
+ii,0.5,2022,krg,n_states,42
+ii,0.5,2022,krg,mean_pred,0.8528529498098878
+ii,0.5,2022,krg,mean_realized,0.873713013699778
+ii,0.5,2022,krg,line_slope,-0.2271090842473009
+ii,0.5,2022,krg,line_intercept,0.9088870770964204
+ii,0.5,2022,krg,n_train,60
+ii,0.5,2022,lr,rho,0.7515598411798072
+ii,0.5,2022,lr,n_states,42
+ii,0.5,2022,lr,mean_pred,0.8485413384095969
+ii,0.5,2022,lr,mean_realized,0.8701863810841323
+ii,0.5,2022,lr,line_slope,-0.22927956425216076
+ii,0.5,2022,lr,line_intercept,0.9090361488423215
+ii,0.5,2022,lr,n_train,60
+ii,0.5,median_slope,krg,b1,0.1875626944491286
+ii,0.5,median_slope,krg,b2,0.06230831101078299
+ii,0.5,median_slope,krg,b3,0.01084324987456238
+ii,0.5,median_slope,lr,b1,0.2102630097619283
+ii,0.5,median_slope,lr,b2,0.0709339328391708
+ii,0.5,median_slope,lr,b3,0.02228735293473986
+ii,1.0,2024,krg,rho,0.76404563675609
+ii,1.0,2024,krg,n_states,46
+ii,1.0,2024,krg,mean_pred,0.8544996466331034
+ii,1.0,2024,krg,mean_realized,0.88140420310122
+ii,1.0,2024,krg,line_slope,-0.22319778047506347
+ii,1.0,2024,krg,line_intercept,0.9095234160457684
+ii,1.0,2024,krg,n_train,60
+ii,1.0,2024,lr,rho,0.792291088498304
+ii,1.0,2024,lr,n_states,46
+ii,1.0,2024,lr,mean_pred,0.8502728819728845
+ii,1.0,2024,lr,mean_realized,0.8718534688960974
+ii,1.0,2024,lr,line_slope,-0.22918652374335857
+ii,1.0,2024,lr,line_intercept,0.9102426802402569
+ii,1.0,2024,lr,n_train,60
+ii,1.0,2022,krg,rho,0.7317883477838102
+ii,1.0,2022,krg,n_states,42
+ii,1.0,2022,krg,mean_pred,0.8521011698520607
+ii,1.0,2022,krg,mean_realized,0.873713013699778
+ii,1.0,2022,krg,line_slope,-0.22319778047506347
+ii,1.0,2022,krg,line_intercept,0.9095234160457684
+ii,1.0,2022,krg,n_train,60
+ii,1.0,2022,lr,rho,0.7465359371201685
+ii,1.0,2022,lr,n_states,42
+ii,1.0,2022,lr,mean_pred,0.8478174666150615
+ii,1.0,2022,lr,mean_realized,0.8701863810841323
+ii,1.0,2022,lr,line_slope,-0.22918652374335857
+ii,1.0,2022,lr,line_intercept,0.9102426802402569
+ii,1.0,2022,lr,n_train,60
+ii,1.0,median_slope,krg,b1,0.18117924368692756
+ii,1.0,median_slope,krg,b2,0.04918257125632894
+ii,1.0,median_slope,krg,b3,-0.012376637673894773
+ii,1.0,median_slope,lr,b1,0.20157114572712947
+ii,1.0,median_slope,lr,b2,0.05608209942198389
+ii,1.0,median_slope,lr,b3,-0.0018340622618156952
+ii,2.0,2024,krg,rho,0.7692260252852298
+ii,2.0,2024,krg,n_states,46
+ii,2.0,2024,krg,mean_pred,0.8550285488424909
+ii,2.0,2024,krg,mean_realized,0.88140420310122
+ii,2.0,2024,krg,line_slope,-0.21792814501949284
+ii,2.0,2024,krg,line_intercept,0.9092136740622014
+ii,2.0,2024,krg,n_train,60
+ii,2.0,2024,lr,rho,0.7968547641073079
+ii,2.0,2024,lr,n_states,46
+ii,2.0,2024,lr,mean_pred,0.8505827772923643
+ii,2.0,2024,lr,mean_realized,0.8718534688960974
+ii,2.0,2024,lr,line_slope,-0.22261535970795077
+ii,2.0,2024,lr,line_intercept,0.9101139586051727
+ii,2.0,2024,lr,n_train,60
+ii,2.0,2022,krg,rho,0.7394052345839073
+ii,2.0,2022,krg,n_states,42
+ii,2.0,2022,krg,mean_pred,0.852704086485978
+ii,2.0,2022,krg,mean_realized,0.873713013699778
+ii,2.0,2022,krg,line_slope,-0.21792814501949284
+ii,2.0,2022,krg,line_intercept,0.9092136740622014
+ii,2.0,2022,krg,n_train,60
+ii,2.0,2022,lr,rho,0.755935499554331
+ii,2.0,2022,lr,n_states,42
+ii,2.0,2022,lr,mean_pred,0.8480838202830644
+ii,2.0,2022,lr,mean_realized,0.8701863810841323
+ii,2.0,2022,lr,line_slope,-0.22261535970795077
+ii,2.0,2022,lr,line_intercept,0.9101139586051727
+ii,2.0,2022,lr,n_train,60
+ii,2.0,median_slope,krg,b1,0.18014574514447845
+ii,2.0,median_slope,krg,b2,0.04347580782009089
+ii,2.0,median_slope,krg,b3,-0.025840470805693003
+ii,2.0,median_slope,lr,b1,0.1995106430330265
+ii,2.0,median_slope,lr,b2,0.04086978691794109
+ii,2.0,median_slope,lr,b3,-0.027416471271261622
+reading,all,item1,all,abs_diff_min_end,0.0
+reading,all,item1,all,abs_diff_max_end,0.0
+reading,all,item1,all,max_abs_diff_row,0.0
+reading,all,item2,all,cond_i,True
+reading,all,item2,krg,cond_ii,True
+reading,all,item2,lr,cond_ii,True
+reading,all,branch,all,text,"Falls under item 2 (does not change with R), (ii) with the KRG predictor (the one behind 0.76 and 0.73 in the paper)."

@@ -1,0 +1,242 @@
+{
+ "design": "plan/E17_design.md section 2.1 (pool rule fam)",
+ "pool_rule": "fam: Gamma_adm(T) = the other kept administrative units of the same dataset (e13_admin.admin_units, ADMIN_RULES), one mask per unit = all its sensors, in unit order; stored with type label 'cluster' (MASK_TYPES code 1), within = 0..n-1, fracs = |M| / |O|, n_clusters = -1; xm copied from the base",
+ "type_label_note": "every 'full' mask is stored with type 'cluster' only because downstream code knows only MASK_TYPES; it is one whole other administrative unit, not a k-means cluster",
+ "k_context_min": 6,
+ "data_dir": "data_e23/eea2025",
+ "base_splits_dir": "splits/e23_eea2025_admin",
+ "inputs_sha256": {
+  "splits/e23_eea2025_admin/admin_units.csv": "94444e309ee3f9bcc1eb945a027f41115876118f12d12bb1e5d7ebae10a1828a",
+  "splits/e23_eea2025_admin/splits_aqs_pm25_cluster_1000-1023.npz": "fc367e5a57969020d691bf28d95883e41c22e9702ff600e78e4d1e1b05e334f2",
+  "data_e23/eea2025/clean/aqs_pm25.npz": "7011ab17b8bbeb40f8ff19d73537d2f13e8a0abc162afc23f6816ae91ea67bd0"
+ },
+ "code_sha256": {
+  "e17_fampool.py": "6b07798e25d621cf4117136376937c571624ffdcce765961cf0c88f9e2f70489",
+  "e13_admin.py": "9c27278a53158233e6f29e7d822e93054a2d1d9c5f9498c75eb7a6aa006cd962",
+  "e12_splits.py": "c4414d61a6d63fea217bf34811d9a8bfa8cae93ac6b841af403c88a6650d9c18",
+  "e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798"
+ },
+ "admin_units_csv_sha256": "94444e309ee3f9bcc1eb945a027f41115876118f12d12bb1e5d7ebae10a1828a",
+ "datasets": {
+  "aqs_pm25": {
+   "n_kept": 23,
+   "deploy_start": 1000,
+   "deploy_end": 1023,
+   "npz": "splits_aqs_pm25_cluster_1000-1023.npz",
+   "npz_sha256": "0341f45f44c30fd860ce18aa9ecb118ce27651a7d8294fcc08a5877d3f6a38bf",
+   "base_npz_sha256": "fc367e5a57969020d691bf28d95883e41c22e9702ff600e78e4d1e1b05e334f2",
+   "deployments": [
+    {
+     "deploy": 1000,
+     "unit_id": "59",
+     "n_targets": 77,
+     "n_observed": 1492,
+     "n_masks": 22,
+     "n_pseudo_units": 1487,
+     "min_context": 1159
+    },
+    {
+     "deploy": 1001,
+     "unit_id": "60",
+     "n_targets": 12,
+     "n_observed": 1557,
+     "n_masks": 22,
+     "n_pseudo_units": 1552,
+     "min_context": 1224
+    },
+    {
+     "deploy": 1002,
+     "unit_id": "61",
+     "n_targets": 82,
+     "n_observed": 1487,
+     "n_masks": 22,
+     "n_pseudo_units": 1482,
+     "min_context": 1154
+    },
+    {
+     "deploy": 1003,
+     "unit_id": "65",
+     "n_targets": 78,
+     "n_observed": 1491,
+     "n_masks": 22,
+     "n_pseudo_units": 1486,
+     "min_context": 1158
+    },
+    {
+     "deploy": 1004,
+     "unit_id": "67",
+     "n_targets": 333,
+     "n_observed": 1236,
+     "n_masks": 22,
+     "n_pseudo_units": 1231,
+     "min_context": 1002
+    },
+    {
+     "deploy": 1005,
+     "unit_id": "70",
+     "n_targets": 203,
+     "n_observed": 1366,
+     "n_masks": 22,
+     "n_pseudo_units": 1361,
+     "min_context": 1033
+    },
+    {
+     "deploy": 1006,
+     "unit_id": "71",
+     "n_targets": 23,
+     "n_observed": 1546,
+     "n_masks": 22,
+     "n_pseudo_units": 1541,
+     "min_context": 1213
+    },
+    {
+     "deploy": 1007,
+     "unit_id": "73",
+     "n_targets": 234,
+     "n_observed": 1335,
+     "n_masks": 22,
+     "n_pseudo_units": 1330,
+     "min_context": 1002
+    },
+    {
+     "deploy": 1008,
+     "unit_id": "76",
+     "n_targets": 24,
+     "n_observed": 1545,
+     "n_masks": 22,
+     "n_pseudo_units": 1540,
+     "min_context": 1212
+    },
+    {
+     "deploy": 1009,
+     "unit_id": "77",
+     "n_targets": 10,
+     "n_observed": 1559,
+     "n_masks": 22,
+     "n_pseudo_units": 1554,
+     "min_context": 1226
+    },
+    {
+     "deploy": 1010,
+     "unit_id": "83",
+     "n_targets": 94,
+     "n_observed": 1475,
+     "n_masks": 22,
+     "n_pseudo_units": 1470,
+     "min_context": 1142
+    },
+    {
+     "deploy": 1011,
+     "unit_id": "84",
+     "n_targets": 12,
+     "n_observed": 1557,
+     "n_masks": 22,
+     "n_pseudo_units": 1552,
+     "min_context": 1224
+    },
+    {
+     "deploy": 1012,
+     "unit_id": "86",
+     "n_targets": 5,
+     "n_observed": 1564,
+     "n_masks": 22,
+     "n_pseudo_units": 1559,
+     "min_context": 1231
+    },
+    {
+     "deploy": 1013,
+     "unit_id": "88",
+     "n_targets": 17,
+     "n_observed": 1552,
+     "n_masks": 22,
+     "n_pseudo_units": 1547,
+     "min_context": 1219
+    },
+    {
+     "deploy": 1014,
+     "unit_id": "90",
+     "n_targets": 54,
+     "n_observed": 1515,
+     "n_masks": 22,
+     "n_pseudo_units": 1510,
+     "min_context": 1182
+    },
+    {
+     "deploy": 1015,
+     "unit_id": "91",
+     "n_targets": 54,
+     "n_observed": 1515,
+     "n_masks": 22,
+     "n_pseudo_units": 1510,
+     "min_context": 1182
+    },
+    {
+     "deploy": 1016,
+     "unit_id": "92",
+     "n_targets": 88,
+     "n_observed": 1481,
+     "n_masks": 22,
+     "n_pseudo_units": 1476,
+     "min_context": 1148
+    },
+    {
+     "deploy": 1017,
+     "unit_id": "93",
+     "n_targets": 16,
+     "n_observed": 1553,
+     "n_masks": 22,
+     "n_pseudo_units": 1548,
+     "min_context": 1220
+    },
+    {
+     "deploy": 1018,
+     "unit_id": "94",
+     "n_targets": 34,
+     "n_observed": 1535,
+     "n_masks": 22,
+     "n_pseudo_units": 1530,
+     "min_context": 1202
+    },
+    {
+     "deploy": 1019,
+     "unit_id": "95",
+     "n_targets": 11,
+     "n_observed": 1558,
+     "n_masks": 22,
+     "n_pseudo_units": 1553,
+     "min_context": 1225
+    },
+    {
+     "deploy": 1020,
+     "unit_id": "96",
+     "n_targets": 43,
+     "n_observed": 1526,
+     "n_masks": 22,
+     "n_pseudo_units": 1521,
+     "min_context": 1193
+    },
+    {
+     "deploy": 1021,
+     "unit_id": "97",
+     "n_targets": 13,
+     "n_observed": 1556,
+     "n_masks": 22,
+     "n_pseudo_units": 1551,
+     "min_context": 1223
+    },
+    {
+     "deploy": 1022,
+     "unit_id": "98",
+     "n_targets": 47,
+     "n_observed": 1522,
+     "n_masks": 22,
+     "n_pseudo_units": 1517,
+     "min_context": 1189
+    }
+   ]
+  }
+ },
+ "created": "2026-11-17T15:37:46+00:00",
+ "command": "/Users/wangzhihao/Developer/TKDE/TKDE1/.venv/bin/python -I code/e17_fampool.py make-splits --data-dir data_e23/eea2025 --base-splits-dir splits/e23_eea2025_admin --out-dir splits/e23_eea2025_fam --datasets aqs_pm25",
+ "sec_total": 0.1959425830282271
+}

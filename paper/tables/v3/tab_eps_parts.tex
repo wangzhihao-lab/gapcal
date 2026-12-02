@@ -1,0 +1,17 @@
+% generated 2026-11-13 07:12:35 by: code/paper_tables_supp_v3.py build --out-dir paper/tables/v3
+% E18_family section 1, name hcp (HCP-R), stat mean over deployments, times (K + 1)/K so that the sums over regions are divided by K as in the paper; percentage points; $^{\ast}$ = data not used before the method was frozen
+\begin{tabular}{@{}l*{6}{r}@{}}
+\toprule
+ & \multicolumn{3}{c}{Kriging predictor} & \multicolumn{3}{c}{Linear predictor} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Data & Time & Context & Total & Time & Context & Total \\
+\midrule
+AQI-437 & $+0.031$ & $-0.106$ & $-0.075$ & $+0.026$ & $-0.134$ & $-0.108$ \\ % aqi437_2023 hcp, divided by K
+AQS 2023 & $-0.012$ & $+0.006$ & $-0.006$ & $-0.015$ & $+0.021$ & $+0.006$ \\ % aqs_pm25_2023 hcp, divided by K
+AURN 2023 & $-0.098$ & $-0.027$ & $-0.124$ & $-0.105$ & $-0.034$ & $-0.139$ \\ % aurn_pm25_2023 hcp, divided by K
+\cmidrule(lr){1-7}
+AQS 2024$^{\ast}$ & $-0.025$ & $-0.011$ & $-0.036$ & $-0.023$ & $+0.013$ & $-0.010$ \\ % aqs_pm25_y2024 hcp, divided by K
+AQS 2022$^{\ast}$ & $+0.000$ & $-0.018$ & $-0.018$ & $+0.001$ & $-0.046$ & $-0.044$ \\ % aqs_pm25_y2022 hcp, divided by K
+AURN 2024$^{\ast}$ & $+0.007$ & $-0.043$ & $-0.036$ & $+0.014$ & $-0.064$ & $-0.050$ \\ % aurn_pm25_aurn2024 hcp, divided by K
+\bottomrule
+\end{tabular}

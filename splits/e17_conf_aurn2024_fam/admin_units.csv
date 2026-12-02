@@ -1,0 +1,13 @@
+dataset,deploy,unit_type,unit_id,n_targets,n_observed
+aurn_pm25,1000,region,Central Scotland,6,100
+aurn_pm25,1001,region,East Midlands,9,97
+aurn_pm25,1002,region,Eastern,10,96
+aurn_pm25,1003,region,Greater London,8,98
+aurn_pm25,1004,region,North East,6,100
+aurn_pm25,1005,region,North West & Merseyside,12,94
+aurn_pm25,1006,region,Northern Ireland,3,103
+aurn_pm25,1007,region,South East,13,93
+aurn_pm25,1008,region,South Wales,6,100
+aurn_pm25,1009,region,South West,10,96
+aurn_pm25,1010,region,West Midlands,8,98
+aurn_pm25,1011,region,Yorkshire & Humberside,12,94

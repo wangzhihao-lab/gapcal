@@ -1,0 +1,47 @@
+% generated 2026-11-18 00:21:07 by: code/e21_report.py
+% development data only; GapCal (gam_t_global_f01) under one changed hyperparameter at a time; evidence/E21_sens.md
+% Cov. bold = nominal (mean >= 89%, t 95% upper >= 90%) and at most 5% unbounded pairs; Ratio = interval score / that of the frozen setting, per deployment, geometric mean, circle: 95% interval contains 1; empty = not run (AURN, family a quarter: 11 regions, a quarter is 3, fewer than the 5 folds); -- = no result
+% failed deployments: none
+\begin{tabular}{@{}l*{6}{r}@{}}
+\toprule
+ & \multicolumn{2}{c}{AQI-437 (40)} & \multicolumn{2}{c}{AQS 2023 (44)} & \multicolumn{2}{c}{AURN 2023 (12)} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Setting & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Kriging predictor}} \\
+Frozen setting & \textbf{90.4} & 1.00 & \textbf{92.3} & 1.00 & \textbf{90.9} & 1.00 \\ % frozen
+\addlinespace[2pt]
+Calibration times, half & \textbf{90.5} & 1.00$^{\circ}$ & \textbf{92.3} & 1.00$^{\circ}$ & \textbf{91.2} & 1.00$^{\circ}$ \\ % cal050
+Calibration times, quarter & \textbf{90.6} & 1.01$^{\circ}$ & \textbf{92.3} & 1.00$^{\circ}$ & \textbf{91.4} & 1.02 \\ % cal025
+\addlinespace[2pt]
+Regions in the family, half & \textbf{91.0} & 1.01$^{\circ}$ & \textbf{92.4} & 1.02 & \textbf{93.1} & 1.03$^{\circ}$ \\ % fam050
+Regions in the family, quarter & \textbf{91.9} & 1.05 & \textbf{92.4} & 1.02$^{\circ}$ &  &  \\ % fam025
+\addlinespace[2pt]
+Iteration cap 100 & \textbf{90.5} & 1.00 & \textbf{92.2} & 0.99 & \textbf{90.8} & 1.00 \\ % iter050
+Iteration cap 400 & \textbf{90.5} & 1.00 & \textbf{92.4} & 1.01 & \textbf{90.9} & 1.00 \\ % iter200
+\addlinespace[2pt]
+Leaves 7 & \textbf{90.4} & 1.00 & \textbf{92.2} & 0.99 & \textbf{90.8} & 1.00 \\ % depthm1
+Leaves 31 & \textbf{90.5} & 1.00 & \textbf{92.4} & 1.01 & \textbf{91.0} & 1.00 \\ % depthp1
+\addlinespace[2pt]
+Neighbors 3 & \textbf{90.7} & 1.01 & \textbf{92.1} & 1.00$^{\circ}$ & \textbf{90.9} & 1.02 \\ % nbr050
+Neighbors 10 & \textbf{90.1} & 0.98 & \textbf{92.2} & 0.99 & \textbf{91.1} & 1.00$^{\circ}$ \\ % nbr200
+\midrule
+\multicolumn{7}{@{}l}{\emph{Linear predictor}} \\
+Frozen setting & \textbf{90.6} & 1.00 & \textbf{92.4} & 1.00 & \textbf{90.4} & 1.00 \\ % frozen
+\addlinespace[2pt]
+Calibration times, half & \textbf{90.6} & 1.00$^{\circ}$ & \textbf{92.4} & 1.00$^{\circ}$ & \textbf{90.6} & 1.00$^{\circ}$ \\ % cal050
+Calibration times, quarter & \textbf{90.6} & 1.01 & \textbf{92.4} & 1.00$^{\circ}$ & \textbf{91.2} & 1.02 \\ % cal025
+\addlinespace[2pt]
+Regions in the family, half & \textbf{91.3} & 1.01$^{\circ}$ & \textbf{92.5} & 1.02 & \textbf{92.6} & 1.03$^{\circ}$ \\ % fam050
+Regions in the family, quarter & \textbf{92.0} & 1.04 & \textbf{92.2} & 1.02$^{\circ}$ &  &  \\ % fam025
+\addlinespace[2pt]
+Iteration cap 100 & \textbf{90.6} & 1.00 & \textbf{92.3} & 0.99 & \textbf{90.4} & 1.00 \\ % iter050
+Iteration cap 400 & \textbf{90.6} & 1.00 & \textbf{92.4} & 1.01 & \textbf{90.5} & 1.00$^{\circ}$ \\ % iter200
+\addlinespace[2pt]
+Leaves 7 & \textbf{90.5} & 1.00 & \textbf{92.3} & 0.99 & \textbf{90.3} & 1.00 \\ % depthm1
+Leaves 31 & \textbf{90.6} & 1.00 & \textbf{92.4} & 1.01 & \textbf{90.5} & 1.00 \\ % depthp1
+\addlinespace[2pt]
+Neighbors 3 & \textbf{90.8} & 1.01 & \textbf{92.2} & 1.00 & \textbf{90.7} & 1.01 \\ % nbr050
+Neighbors 10 & \textbf{90.2} & 0.99$^{\circ}$ & \textbf{92.3} & 1.00$^{\circ}$ & \textbf{90.7} & 1.00$^{\circ}$ \\ % nbr200
+\bottomrule
+\end{tabular}

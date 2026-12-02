@@ -1,0 +1,882 @@
+{
+  "figure": "Fig. 1 (plan/figures_v46_spec.md sections 4 and 8)",
+  "dataset": "EEA 2024 hourly PM2.5 (data_e23/eea2024)",
+  "predictor": "krg",
+  "alpha": 0.1,
+  "deploy": 1017,
+  "country_code": "PT",
+  "targets": [
+    1360,
+    1361,
+    1362,
+    1363,
+    1364,
+    1365,
+    1366,
+    1367,
+    1368,
+    1369,
+    1370,
+    1371,
+    1372,
+    1373,
+    1374,
+    1375,
+    1376,
+    1377,
+    1378
+  ],
+  "rules": {
+    "country_rank": 12,
+    "n_countries": 23,
+    "b_eligible": 12,
+    "b_min_pairs": 1800.0,
+    "window_min_observed": 60,
+    "window_margin": 1.06,
+    "week_hours": 168,
+    "week_min_valid": 0.8,
+    "a_rule": "the monitored sensor inside the map window whose distance to the nearest other monitored sensor is closest to the network median of that distance (plan/figures_v46_spec.md sections 4 and 8; a geometric marker on the map)",
+    "week_rule": "B alone (plan/figures_v46_spec.md section 8)"
+  },
+  "B": {
+    "index": 1374,
+    "id": "93-000-0059",
+    "cc": "PT",
+    "eoi": "PT04002",
+    "name": "Monte Velho",
+    "area": "rural",
+    "nearest_monitored": 653,
+    "nearest_km": 187.6072259988931
+  },
+  "A": {
+    "index": 759,
+    "id": "70-000-0739",
+    "cc": "ES",
+    "eoi": "ES2178A",
+    "name": "LA LIEBRE 2",
+    "area": "",
+    "nearest_monitored": 586,
+    "nearest_km": 8.463044700543294,
+    "network_median_nearest_km": 8.304951954672237,
+    "split_cp_cov_test_times": 0.7925887802367473,
+    "n_test_pairs": 1943,
+    "eligible_under_coverage_rule": true
+  },
+  "A_coverage_rule": {
+    "index": 673,
+    "id": "70-000-0408",
+    "cc": "ES",
+    "eoi": "ES1810A",
+    "name": "VILLA DEL PRADO",
+    "area": "rural-remote",
+    "nearest_monitored": 691,
+    "nearest_km": 38.87566048615698,
+    "split_cp_cov_test_times": 0.8386283408976298,
+    "n_test_pairs": 1983,
+    "n_in_window": 75,
+    "n_eligible": 61,
+    "rank_in_eligible": 31,
+    "min_pairs": 1800.0,
+    "eligible_cov_min": 0.12612137203166227,
+    "eligible_cov_max": 0.9620901639344263,
+    "eligible_cov_median": 0.8386283408976298,
+    "rule": "plan/figures_v46_spec.md section 7 (not used for the figure, section 8): among the monitored sensors inside the map window with valid leave-one-out pairs on at least 90% of the test times, the middle (lower middle) of the Split CP coverage on the test times"
+  },
+  "A_candidates": [
+    {
+      "sensor": 575,
+      "eoi": "ES0118A",
+      "nearest_km": 2.1156750892315648,
+      "n_test_pairs": 1959,
+      "split_cp_cov_test_times": 0.8095967330270546,
+      "eligible": true
+    },
+    {
+      "sensor": 579,
+      "eoi": "ES0556A",
+      "nearest_km": 0.49974160447433935,
+      "n_test_pairs": 1903,
+      "split_cp_cov_test_times": 0.6904887020493957,
+      "eligible": true
+    },
+    {
+      "sensor": 580,
+      "eoi": "ES0557A",
+      "nearest_km": 0.6952381625041038,
+      "n_test_pairs": 1773,
+      "split_cp_cov_test_times": 0.9007332205301748,
+      "eligible": false
+    },
+    {
+      "sensor": 582,
+      "eoi": "ES0629A",
+      "nearest_km": 1.3471849036937664,
+      "n_test_pairs": 1798,
+      "split_cp_cov_test_times": 0.9065628476084538,
+      "eligible": false
+    },
+    {
+      "sensor": 583,
+      "eoi": "ES0634A",
+      "nearest_km": 2.4410997503304386,
+      "n_test_pairs": 1525,
+      "split_cp_cov_test_times": 0.8472131147540983,
+      "eligible": false
+    },
+    {
+      "sensor": 584,
+      "eoi": "ES0712A",
+      "nearest_km": 1.3471849036937664,
+      "n_test_pairs": 1287,
+      "split_cp_cov_test_times": 0.728049728049728,
+      "eligible": false
+    },
+    {
+      "sensor": 586,
+      "eoi": "ES0817A",
+      "nearest_km": 1.7060229564743372,
+      "n_test_pairs": 525,
+      "split_cp_cov_test_times": 0.7790476190476191,
+      "eligible": false
+    },
+    {
+      "sensor": 589,
+      "eoi": "ES0890A",
+      "nearest_km": 4.006984638404148,
+      "n_test_pairs": 1483,
+      "split_cp_cov_test_times": 0.7626432906271072,
+      "eligible": false
+    },
+    {
+      "sensor": 590,
+      "eoi": "ES0893A",
+      "nearest_km": 2.3806790326459466,
+      "n_test_pairs": 1946,
+      "split_cp_cov_test_times": 0.8920863309352518,
+      "eligible": true
+    },
+    {
+      "sensor": 591,
+      "eoi": "ES0894A",
+      "nearest_km": 1.8850505168327465,
+      "n_test_pairs": 1889,
+      "split_cp_cov_test_times": 0.7638962413975648,
+      "eligible": true
+    },
+    {
+      "sensor": 593,
+      "eoi": "ES1072A",
+      "nearest_km": 1.6416862505476428,
+      "n_test_pairs": 1570,
+      "split_cp_cov_test_times": 0.8878980891719745,
+      "eligible": false
+    },
+    {
+      "sensor": 594,
+      "eoi": "ES1074A",
+      "nearest_km": 1.8850505168327465,
+      "n_test_pairs": 1386,
+      "split_cp_cov_test_times": 0.9155844155844156,
+      "eligible": false
+    },
+    {
+      "sensor": 595,
+      "eoi": "ES1076A",
+      "nearest_km": 2.3806790326459466,
+      "n_test_pairs": 1927,
+      "split_cp_cov_test_times": 0.5832900882200311,
+      "eligible": true
+    },
+    {
+      "sensor": 596,
+      "eoi": "ES1096A",
+      "nearest_km": 34.71305218829374,
+      "n_test_pairs": 1895,
+      "split_cp_cov_test_times": 0.12612137203166227,
+      "eligible": true
+    },
+    {
+      "sensor": 597,
+      "eoi": "ES1137A",
+      "nearest_km": 1.05794646803985,
+      "n_test_pairs": 1859,
+      "split_cp_cov_test_times": 0.9085529854760624,
+      "eligible": true
+    },
+    {
+      "sensor": 599,
+      "eoi": "ES1161A",
+      "nearest_km": 77.11441615910954,
+      "n_test_pairs": 1988,
+      "split_cp_cov_test_times": 0.8968812877263581,
+      "eligible": true
+    },
+    {
+      "sensor": 600,
+      "eoi": "ES1162A",
+      "nearest_km": 36.43469467728211,
+      "n_test_pairs": 1991,
+      "split_cp_cov_test_times": 0.9241587142139628,
+      "eligible": true
+    },
+    {
+      "sensor": 603,
+      "eoi": "ES1193A",
+      "nearest_km": 4.586601947827985,
+      "n_test_pairs": 1943,
+      "split_cp_cov_test_times": 0.8018528049408131,
+      "eligible": true
+    },
+    {
+      "sensor": 607,
+      "eoi": "ES1253A",
+      "nearest_km": 34.50442300630407,
+      "n_test_pairs": 1961,
+      "split_cp_cov_test_times": 0.731769505354411,
+      "eligible": true
+    },
+    {
+      "sensor": 616,
+      "eoi": "ES1440A",
+      "nearest_km": 1.05794646803985,
+      "n_test_pairs": 1988,
+      "split_cp_cov_test_times": 0.8133802816901409,
+      "eligible": true
+    },
+    {
+      "sensor": 617,
+      "eoi": "ES1443A",
+      "nearest_km": 68.47506885498716,
+      "n_test_pairs": 1946,
+      "split_cp_cov_test_times": 0.9146968139773896,
+      "eligible": true
+    },
+    {
+      "sensor": 619,
+      "eoi": "ES1450A",
+      "nearest_km": 1.7060229564743372,
+      "n_test_pairs": 1926,
+      "split_cp_cov_test_times": 0.8369678089304258,
+      "eligible": true
+    },
+    {
+      "sensor": 630,
+      "eoi": "ES1525A",
+      "nearest_km": 1.4980275245832975,
+      "n_test_pairs": 1982,
+      "split_cp_cov_test_times": 0.9374369323915237,
+      "eligible": true
+    },
+    {
+      "sensor": 633,
+      "eoi": "ES1560A",
+      "nearest_km": 66.89677811936805,
+      "n_test_pairs": 1997,
+      "split_cp_cov_test_times": 0.6940410615923885,
+      "eligible": true
+    },
+    {
+      "sensor": 635,
+      "eoi": "ES1567A",
+      "nearest_km": 4.24397122433648,
+      "n_test_pairs": 1878,
+      "split_cp_cov_test_times": 0.9222577209797657,
+      "eligible": true
+    },
+    {
+      "sensor": 638,
+      "eoi": "ES1593A",
+      "nearest_km": 54.506261185128835,
+      "n_test_pairs": 1906,
+      "split_cp_cov_test_times": 0.8945435466946485,
+      "eligible": true
+    },
+    {
+      "sensor": 643,
+      "eoi": "ES1631A",
+      "nearest_km": 1.2052533331862925,
+      "n_test_pairs": 1958,
+      "split_cp_cov_test_times": 0.9279877425944841,
+      "eligible": true
+    },
+    {
+      "sensor": 644,
+      "eoi": "ES1632A",
+      "nearest_km": 1.1617177040492426,
+      "n_test_pairs": 1914,
+      "split_cp_cov_test_times": 0.9597701149425287,
+      "eligible": true
+    },
+    {
+      "sensor": 646,
+      "eoi": "ES1634A",
+      "nearest_km": 1.6416862505476428,
+      "n_test_pairs": 1651,
+      "split_cp_cov_test_times": 0.7649909145972138,
+      "eligible": false
+    },
+    {
+      "sensor": 647,
+      "eoi": "ES1636A",
+      "nearest_km": 1.2052533331862925,
+      "n_test_pairs": 1953,
+      "split_cp_cov_test_times": 0.9216589861751152,
+      "eligible": true
+    },
+    {
+      "sensor": 648,
+      "eoi": "ES1637A",
+      "nearest_km": 3.2600629932470047,
+      "n_test_pairs": 1487,
+      "split_cp_cov_test_times": 0.7921990585070612,
+      "eligible": false
+    },
+    {
+      "sensor": 649,
+      "eoi": "ES1648A",
+      "nearest_km": 16.56001035331593,
+      "n_test_pairs": 1710,
+      "split_cp_cov_test_times": 0.8771929824561403,
+      "eligible": false
+    },
+    {
+      "sensor": 651,
+      "eoi": "ES1654A",
+      "nearest_km": 70.85125705126235,
+      "n_test_pairs": 1963,
+      "split_cp_cov_test_times": 0.5955170657157413,
+      "eligible": true
+    },
+    {
+      "sensor": 652,
+      "eoi": "ES1656A",
+      "nearest_km": 34.50442300630407,
+      "n_test_pairs": 1895,
+      "split_cp_cov_test_times": 0.8137203166226913,
+      "eligible": true
+    },
+    {
+      "sensor": 653,
+      "eoi": "ES1658A",
+      "nearest_km": 82.67031975330673,
+      "n_test_pairs": 1848,
+      "split_cp_cov_test_times": 0.571969696969697,
+      "eligible": true
+    },
+    {
+      "sensor": 666,
+      "eoi": "ES1752A",
+      "nearest_km": 5.872854099824629,
+      "n_test_pairs": 1522,
+      "split_cp_cov_test_times": 0.8114323258869908,
+      "eligible": false
+    },
+    {
+      "sensor": 670,
+      "eoi": "ES1802A",
+      "nearest_km": 34.521655613679314,
+      "n_test_pairs": 1870,
+      "split_cp_cov_test_times": 0.7909090909090909,
+      "eligible": true
+    },
+    {
+      "sensor": 671,
+      "eoi": "ES1803A",
+      "nearest_km": 21.726226935291336,
+      "n_test_pairs": 1963,
+      "split_cp_cov_test_times": 0.5537442689760571,
+      "eligible": true
+    },
+    {
+      "sensor": 672,
+      "eoi": "ES1809A",
+      "nearest_km": 9.28505698619087,
+      "n_test_pairs": 1985,
+      "split_cp_cov_test_times": 0.8065491183879093,
+      "eligible": true
+    },
+    {
+      "sensor": 673,
+      "eoi": "ES1810A",
+      "nearest_km": 38.87566048615698,
+      "n_test_pairs": 1983,
+      "split_cp_cov_test_times": 0.8386283408976298,
+      "eligible": true
+    },
+    {
+      "sensor": 675,
+      "eoi": "ES1818A",
+      "nearest_km": 35.008006784984254,
+      "n_test_pairs": 1957,
+      "split_cp_cov_test_times": 0.8543689320388349,
+      "eligible": true
+    },
+    {
+      "sensor": 676,
+      "eoi": "ES1822A",
+      "nearest_km": 63.4406753509928,
+      "n_test_pairs": 1630,
+      "split_cp_cov_test_times": 0.8503067484662576,
+      "eligible": false
+    },
+    {
+      "sensor": 680,
+      "eoi": "ES1838A",
+      "nearest_km": 16.842170028839053,
+      "n_test_pairs": 1995,
+      "split_cp_cov_test_times": 0.9263157894736842,
+      "eligible": true
+    },
+    {
+      "sensor": 681,
+      "eoi": "ES1857A",
+      "nearest_km": 37.9750079075302,
+      "n_test_pairs": 1901,
+      "split_cp_cov_test_times": 0.7985270910047344,
+      "eligible": true
+    },
+    {
+      "sensor": 684,
+      "eoi": "ES1868A",
+      "nearest_km": 2.6318171165848967,
+      "n_test_pairs": 1952,
+      "split_cp_cov_test_times": 0.9620901639344263,
+      "eligible": true
+    },
+    {
+      "sensor": 685,
+      "eoi": "ES1869A",
+      "nearest_km": 5.872854099824629,
+      "n_test_pairs": 1991,
+      "split_cp_cov_test_times": 0.8819688598694123,
+      "eligible": true
+    },
+    {
+      "sensor": 690,
+      "eoi": "ES1889A",
+      "nearest_km": 72.84052428983229,
+      "n_test_pairs": 1975,
+      "split_cp_cov_test_times": 0.829873417721519,
+      "eligible": true
+    },
+    {
+      "sensor": 691,
+      "eoi": "ES1890A",
+      "nearest_km": 6.716951419045288,
+      "n_test_pairs": 1984,
+      "split_cp_cov_test_times": 0.7918346774193549,
+      "eligible": true
+    },
+    {
+      "sensor": 692,
+      "eoi": "ES1897A",
+      "nearest_km": 36.299822267805204,
+      "n_test_pairs": 1811,
+      "split_cp_cov_test_times": 0.8923246824958586,
+      "eligible": true
+    },
+    {
+      "sensor": 693,
+      "eoi": "ES1898A",
+      "nearest_km": 36.299822267805204,
+      "n_test_pairs": 1975,
+      "split_cp_cov_test_times": 0.8177215189873418,
+      "eligible": true
+    },
+    {
+      "sensor": 694,
+      "eoi": "ES1901A",
+      "nearest_km": 2.6318171165848967,
+      "n_test_pairs": 1947,
+      "split_cp_cov_test_times": 0.9573703133025167,
+      "eligible": true
+    },
+    {
+      "sensor": 695,
+      "eoi": "ES1905A",
+      "nearest_km": 5.874276954093584,
+      "n_test_pairs": 1965,
+      "split_cp_cov_test_times": 0.8381679389312977,
+      "eligible": true
+    },
+    {
+      "sensor": 701,
+      "eoi": "ES1922A",
+      "nearest_km": 43.52596892649767,
+      "n_test_pairs": 1975,
+      "split_cp_cov_test_times": 0.92,
+      "eligible": true
+    },
+    {
+      "sensor": 702,
+      "eoi": "ES1925A",
+      "nearest_km": 0.49974160447433935,
+      "n_test_pairs": 1896,
+      "split_cp_cov_test_times": 0.9409282700421941,
+      "eligible": true
+    },
+    {
+      "sensor": 704,
+      "eoi": "ES1937A",
+      "nearest_km": 2.6517178350961075,
+      "n_test_pairs": 1987,
+      "split_cp_cov_test_times": 0.9245093105183694,
+      "eligible": true
+    },
+    {
+      "sensor": 705,
+      "eoi": "ES1938A",
+      "nearest_km": 1.4980275245832975,
+      "n_test_pairs": 1968,
+      "split_cp_cov_test_times": 0.8541666666666666,
+      "eligible": true
+    },
+    {
+      "sensor": 706,
+      "eoi": "ES1940A",
+      "nearest_km": 2.746160009908408,
+      "n_test_pairs": 1968,
+      "split_cp_cov_test_times": 0.8150406504065041,
+      "eligible": true
+    },
+    {
+      "sensor": 707,
+      "eoi": "ES1943A",
+      "nearest_km": 3.085265993399701,
+      "n_test_pairs": 1973,
+      "split_cp_cov_test_times": 0.8616320324379118,
+      "eligible": true
+    },
+    {
+      "sensor": 708,
+      "eoi": "ES1944A",
+      "nearest_km": 3.9472727428238095,
+      "n_test_pairs": 1982,
+      "split_cp_cov_test_times": 0.9061553985872856,
+      "eligible": true
+    },
+    {
+      "sensor": 712,
+      "eoi": "ES2005A",
+      "nearest_km": 51.783958443969176,
+      "n_test_pairs": 1992,
+      "split_cp_cov_test_times": 0.8694779116465864,
+      "eligible": true
+    },
+    {
+      "sensor": 715,
+      "eoi": "ES2010A",
+      "nearest_km": 1.1617177040492426,
+      "n_test_pairs": 1946,
+      "split_cp_cov_test_times": 0.9367934224049332,
+      "eligible": true
+    },
+    {
+      "sensor": 716,
+      "eoi": "ES2014A",
+      "nearest_km": 26.500197591607794,
+      "n_test_pairs": 1923,
+      "split_cp_cov_test_times": 0.8476339053562143,
+      "eligible": true
+    },
+    {
+      "sensor": 718,
+      "eoi": "ES2028A",
+      "nearest_km": 4.24397122433648,
+      "n_test_pairs": 1979,
+      "split_cp_cov_test_times": 0.8923698837796867,
+      "eligible": true
+    },
+    {
+      "sensor": 722,
+      "eoi": "ES2061A",
+      "nearest_km": 24.378991069230285,
+      "n_test_pairs": 1921,
+      "split_cp_cov_test_times": 0.7313899010931806,
+      "eligible": true
+    },
+    {
+      "sensor": 724,
+      "eoi": "ES2084A",
+      "nearest_km": 38.6059921030921,
+      "n_test_pairs": 1933,
+      "split_cp_cov_test_times": 0.8323848939472323,
+      "eligible": true
+    },
+    {
+      "sensor": 725,
+      "eoi": "ES2085A",
+      "nearest_km": 26.500197591607794,
+      "n_test_pairs": 1928,
+      "split_cp_cov_test_times": 0.8029045643153527,
+      "eligible": true
+    },
+    {
+      "sensor": 727,
+      "eoi": "ES2093A",
+      "nearest_km": 21.726226935291336,
+      "n_test_pairs": 1946,
+      "split_cp_cov_test_times": 0.6798561151079137,
+      "eligible": true
+    },
+    {
+      "sensor": 730,
+      "eoi": "ES2100A",
+      "nearest_km": 29.776992292851908,
+      "n_test_pairs": 1707,
+      "split_cp_cov_test_times": 0.7973052138254247,
+      "eligible": false
+    },
+    {
+      "sensor": 743,
+      "eoi": "ES2135A",
+      "nearest_km": 37.9750079075302,
+      "n_test_pairs": 1964,
+      "split_cp_cov_test_times": 0.8314663951120163,
+      "eligible": true
+    },
+    {
+      "sensor": 744,
+      "eoi": "ES2137A",
+      "nearest_km": 35.008006784984254,
+      "n_test_pairs": 1949,
+      "split_cp_cov_test_times": 0.7839917906618779,
+      "eligible": true
+    },
+    {
+      "sensor": 752,
+      "eoi": "ES2159A",
+      "nearest_km": 5.634431622305436,
+      "n_test_pairs": 1988,
+      "split_cp_cov_test_times": 0.8782696177062375,
+      "eligible": true
+    },
+    {
+      "sensor": 753,
+      "eoi": "ES2160A",
+      "nearest_km": 9.28505698619087,
+      "n_test_pairs": 1975,
+      "split_cp_cov_test_times": 0.9149367088607595,
+      "eligible": true
+    },
+    {
+      "sensor": 756,
+      "eoi": "ES2172A",
+      "nearest_km": 5.874276954093584,
+      "n_test_pairs": 1955,
+      "split_cp_cov_test_times": 0.8010230179028133,
+      "eligible": true
+    },
+    {
+      "sensor": 759,
+      "eoi": "ES2178A",
+      "nearest_km": 8.463044700543294,
+      "n_test_pairs": 1943,
+      "split_cp_cov_test_times": 0.7925887802367473,
+      "eligible": true
+    },
+    {
+      "sensor": 760,
+      "eoi": "ES2182A",
+      "nearest_km": 27.284384148555556,
+      "n_test_pairs": 1911,
+      "split_cp_cov_test_times": 0.9215070643642073,
+      "eligible": true
+    }
+  ],
+  "map_window": {
+    "lat0": 38.9749421053104,
+    "lon0": -8.688215789455006,
+    "half_km": 458.1529213674089,
+    "n_observed": 75
+  },
+  "coverage_frozen": {
+    "b_split_cp": 0.807392,
+    "b_gapcal": 0.9385736596,
+    "deploy_split_cp": 0.7769516728624535
+  },
+  "coverage_local": {
+    "b_split_cp": 0.8073919833420093,
+    "b_gapcal": 0.9385736595523165,
+    "a_split_cp_test_times": 0.7925887802367473,
+    "a_n_test_pairs": 1943
+  },
+  "q": 6.740276895287463,
+  "q_hat": 1.0528745336310255,
+  "sigma_floor": 3.435146739613369,
+  "checks": {
+    "b_scp_cov_local": 0.8073919833420093,
+    "b_scp_cov_frozen": 0.807392,
+    "b_scp_cov_diff": -1.6657990653534682e-08,
+    "b_scp_cov_frozen_e17fam_loo_global_sc": 0.8073919833,
+    "b_scp_cov_diff_vs_loo_global_sc": 4.200939596188391e-11,
+    "b_n_test_pairs_local": 1921,
+    "b_n_test_pairs_frozen": 1921,
+    "b_gapcal_cov_local": 0.9385736595523165,
+    "b_gapcal_cov_frozen": 0.9385736596,
+    "b_gapcal_cov_diff": -4.768352379613816e-11,
+    "q_local": 6.740276895287463,
+    "q_frozen_q_median": 6.74027688769716,
+    "q_rel_diff_q_median": 1.1261115267675284e-09,
+    "q_frozen_width_half": 6.7402768876971635,
+    "q_rel_diff_width_half": 1.1261109996803268e-09,
+    "all_targets_scp_cov_max_abs_diff": 4.084507042589891e-07,
+    "all_targets_gapcal_cov_max_abs_diff": 4.768352379613816e-11,
+    "q_hat_local": 1.0528745336310255,
+    "q_hat_frozen": 1.052874531,
+    "q_hat_rel_diff": 2.49889737103738e-09,
+    "floor_local": 3.435146739613369,
+    "floor_frozen": 3.435146746,
+    "floor_rel_diff": 1.8592018612633202e-09,
+    "b_hourly_scp_cov_test_times": 0.8073919833420093,
+    "b_hourly_gapcal_cov_test_times": 0.9385736595523165,
+    "frozen_fam_failures": [],
+    "b_keep_equal_prepare": true,
+    "b_abs_err_max_diff_vs_prepare": 0.0,
+    "b_sigma_max_diff_vs_fit_scale": 0.0,
+    "b_half_gapcal_max_diff_vs_e12": 0.0,
+    "candidates_cal_pairs_equal_pool_b": true,
+    "candidates_cal_residual_max_diff_vs_pool_b": 0.0,
+    "seconds": {
+      "run_deployment": 99.60358520795126,
+      "gapcal": 17.24005454091821,
+      "split_cp": 11.172680708928965,
+      "hourly": 1.6032454170053825
+    },
+    "a_cal_pairs_equal_pool_b": true,
+    "a_cal_residual_max_diff_vs_pool_b": 0.0,
+    "tolerances": {
+      "coverage_abs": 0.002,
+      "q_rel": 1e-06,
+      "internal_abs": 1e-06
+    },
+    "main_passed": true,
+    "internal_passed": true,
+    "passed": true
+  },
+  "network": {
+    "n_sensors": 1520,
+    "median_nearest_other_km": 8.499683198575443,
+    "country_d1_median_km": {
+      "1000": 57.966,
+      "1001": 112.2,
+      "1002": 41.1454,
+      "1003": 49.8591,
+      "1004": 115.072,
+      "1005": 243.114,
+      "1006": 334.1305,
+      "1007": 210.093,
+      "1008": 231.658,
+      "1009": 69.485,
+      "1010": 199.9855,
+      "1011": 116.5745,
+      "1012": 103.371,
+      "1013": 139.365,
+      "1014": 70.67750000000001,
+      "1015": 206.226,
+      "1016": 162.863,
+      "1017": 216.686,
+      "1018": 357.209,
+      "1019": 137.81,
+      "1020": 196.801,
+      "1021": 46.7346,
+      "1022": 74.7754
+    },
+    "country_codes": {
+      "1000": "AT",
+      "1001": "BA",
+      "1002": "BE",
+      "1003": "CZ",
+      "1004": "DE",
+      "1005": "ES",
+      "1006": "FI",
+      "1007": "FR",
+      "1008": "GR",
+      "1009": "HR",
+      "1010": "IT",
+      "1011": "LT",
+      "1012": "LV",
+      "1013": "MK",
+      "1014": "NL",
+      "1015": "NO",
+      "1016": "PL",
+      "1017": "PT",
+      "1018": "RO",
+      "1019": "RS",
+      "1020": "SE",
+      "1021": "SI",
+      "1022": "SK"
+    },
+    "n_countries": 23,
+    "median_country_d1_median_km": 137.81,
+    "d1_recomputed_max_abs_diff_km": 0.0004986183412540868,
+    "algorithm": "(i) every one of the n_sensors stations: haversine distance to the nearest other station (uk_core.haversine_matrix), median over the stations; (ii) every held-out country (deployment, targets from splits/e23_eea2024_fam): median over its stations of d1_km (distance to the nearest monitored station, runs/e23_eea/eea2024/cheap/*/sites.csv), then the median of the country medians; d1_km recomputed from the coordinates as a check"
+  },
+  "n_test_t": 2000,
+  "n_cal_t": 1000,
+  "evaluation_period": {
+    "first": "2024-07-02T00:00Z",
+    "last": "2024-12-31T23:00Z"
+  },
+  "week": {
+    "start_utc": "2024-07-21T00:00Z",
+    "end_utc": "2024-07-27T23:00Z",
+    "t_index_start": 4848,
+    "n_candidates": 177,
+    "n_eligible": 165,
+    "b_valid_hours": 168,
+    "a_valid_hours": 168,
+    "b_split_cp_cov": 0.8095238095238095,
+    "b_gapcal_cov": 0.9226190476190477,
+    "a_split_cp_cov": 0.9285714285714286,
+    "b_missed_split_cp": 32,
+    "b_missed_gapcal": 13,
+    "a_missed_split_cp": 12,
+    "hours_in_test_times": 78,
+    "hours_in_cal_times": 40,
+    "b_half_gapcal_min": 5.492349711634281,
+    "b_half_gapcal_max": 17.058429476232916
+  },
+  "environment": {
+    "python": "3.12.12",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "code_sha256": {
+      "fig1_example.py": "e464d876fa10b1d6277774dc2d18547c0b3695e1b025b0f1240d0c61004a4052",
+      "e17_dev.py": "0372b38685616b06df08df2cfc2f78c05671c4221f17c07730029517aa17db4b",
+      "e12_ours.py": "6668ce0361a35ce510123187e0968bbe0034968c36caf1336ee3cf3f53e24578",
+      "e12_splits.py": "c4414d61a6d63fea217bf34811d9a8bfa8cae93ac6b841af403c88a6650d9c18",
+      "e11_dev.py": "6f1a07d670c09cdc173071cd441363b29cdb19e0f69a7fc5dea228ab33df063a",
+      "e10_local.py": "8a4c2262720cef4dc2e6b19b4d04243d2db341575bb909a90b7cbc40f595d568",
+      "e7_assumptions.py": "c7aa131e5226891bc75c27520a5420b5424501341bc6fd2c55d583a16b9adc6b",
+      "e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798",
+      "e7_ours.py": "b9d6bc02cbac59d34804fb086c42a2b291590947e1a5c32d0cf787fa67430360",
+      "uk_core.py": "ab1b3ed96fd7fa7c27a9d11630d4d6c6c092db499570519ed022d90adee0fec9",
+      "uk_gate1.py": "e0d139a99b8ebd3e76350f7c7fb7adb535d1fd11b78cc93d26f03c8141266e6c",
+      "uk_e6.py": "8a84a32e4f02743fcd6c49a4dd9947d6d2ae957b5bc11be7dfef07f32d729781",
+      "uk_e7.py": "ae4808c83b3cf9572b8594c1f53ab9e11336459c4f636c45556ca975c2cdc8c1"
+    },
+    "code_equal_frozen_e17fam": {
+      "e17_dev.py": true,
+      "e12_ours.py": true,
+      "e12_splits.py": true,
+      "e11_dev.py": true,
+      "e10_local.py": true,
+      "uk_e6.py": true,
+      "e7_assumptions.py": true,
+      "uk_e7.py": true,
+      "e7_common.py": true,
+      "e7_ours.py": true,
+      "uk_core.py": true,
+      "uk_gate1.py": true
+    },
+    "input_sha256": {
+      "aqs_pm25.npz": "4998037b721d451268790a6670077ceb1c7325522029f6c73c60861b99ec6553",
+      "fam/splits_aqs_pm25_cluster_1000-1023.npz": "57b8ff31853132c283bdf216d716dea512c94dc771db7f3e7f400b841fae2740",
+      "admin/splits_aqs_pm25_cluster_1000-1023.npz": "03b68653653d1ebd9b4f562a55f2420477659cb340c02926ccde69247265f1c6"
+    }
+  },
+  "seconds": 130.24245950009208
+}

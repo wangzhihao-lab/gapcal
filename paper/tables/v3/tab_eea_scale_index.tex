@@ -1,0 +1,18 @@
+% generated 2026-11-18 00:53:58 by: code/paper_tables_e24.py
+% post hoc (computed after the outcome of the external confirmation was known); source evidence/E24_scale_index.csv (code/e24_posthoc.py); one deployment per held-out region (countries, states, regions)
+% every cell: kriging / linear predictor; Spearman rank correlation over the deployments, two decimals
+% Predicted: coverage of split CP predicted before the runs from the density deficit (stored prediction pred_loo_global_sc; E8 for EEA) against the realized coverage of split CP (loo_global_sc)
+% Width ratio: mean interval width of GapCal (gam_t_global_f01) / mean interval width of split CP in the same deployment (both computed without any reading in the gap), against the realized coverage of split CP. The correlation of the width ratio with the coverage gained by GapCal is not shown: a wider interval gains coverage by construction
+\begin{tabular}{@{}lrcc@{}}
+\toprule
+ & & \multicolumn{2}{c}{Rank correlation with the coverage of split CP} \\
+\cmidrule(lr){3-4}
+Data & Regions & Predicted coverage & Width ratio \\
+\midrule
+EEA 2024 & 23 & 0.05 / 0.08 & $-0.86$ / $-0.88$ \\
+EEA 2025 & 23 & 0.14 / 0.18 & $-0.83$ / $-0.85$ \\
+AQS 2024 & 46 & 0.76 / 0.79 & $-0.78$ / $-0.84$ \\
+AQS 2022 & 42 & 0.73 / 0.75 & $-0.75$ / $-0.78$ \\
+AURN 2024 & 12 & 0.73 / 0.79 & $-0.26$ / $-0.27$ \\
+\bottomrule
+\end{tabular}

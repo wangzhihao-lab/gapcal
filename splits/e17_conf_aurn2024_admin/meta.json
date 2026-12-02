@@ -1,0 +1,109 @@
+{
+ "system": "Darwin",
+ "machine": "arm64",
+ "processor": "arm",
+ "python": "3.12.12 (main, Feb 12 2026, 00:42:34) [Clang 21.1.4 ]",
+ "numpy": "2.5.4",
+ "scipy": "1.18.1",
+ "sklearn": "1.9.1",
+ "threadpoolctl": "3.8.0",
+ "threadpool_info": [
+  {
+   "user_api": "openmp",
+   "internal_api": "openmp",
+   "num_threads": 1,
+   "prefix": "libomp",
+   "filepath": "/Users/wangzhihao/Developer/TKDE/TKDE1/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+   "version": null
+  }
+ ],
+ "design": "plan/E13_design.md section 2",
+ "admin_base": 1000,
+ "scheme": "cluster",
+ "rules": {
+  "aurn_pm25": {
+   "unit_type": "region",
+   "min_sensors": 3
+  }
+ },
+ "gamma": "e7_common.gamma_masks(ds, O, e12_splits.cfg_e11(), (dataset, 'cluster', deploy)); xm with exclude_type='cluster'; threadpool_limits(limits=1)",
+ "cfg_fields_read": {
+  "n_per_type": 50,
+  "k": 5,
+  "isolated_pool_frac": 0.4,
+  "frac_random": [
+   0.1,
+   0.3
+  ],
+  "frac_cluster": [
+   0.1,
+   0.3
+  ],
+  "frac_disc": [
+   0.05,
+   0.3
+  ],
+  "frac_isolated": [
+   0.1,
+   0.25
+  ],
+  "max_redraw": 50,
+  "k_clusters_lo": 8,
+  "k_clusters_hi": 15,
+  "small_sizes": [
+   1,
+   2,
+   3
+  ]
+ },
+ "files_sha256": {
+  "data_e17/aurn2024/clean/aurn_pm25.npz": "c7aacc6dfb663be2920d345373a8bfd428e1cee5de48b6f104ed2f556797bad5",
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/e13_admin.py": "9c27278a53158233e6f29e7d822e93054a2d1d9c5f9498c75eb7a6aa006cd962",
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/e12_splits.py": "c4414d61a6d63fea217bf34811d9a8bfa8cae93ac6b841af403c88a6650d9c18",
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/e7_common.py": "f6d9d969bc57127a7e09085637d4f11ed41c3e641d5a18862bd5cbab5af21798",
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/uk_gate1.py": "e0d139a99b8ebd3e76350f7c7fb7adb535d1fd11b78cc93d26f03c8141266e6c",
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/e10_local.py": "8a4c2262720cef4dc2e6b19b4d04243d2db341575bb909a90b7cbc40f595d568",
+  "/Users/wangzhihao/Developer/TKDE/TKDE1/code/uk_e6.py": "8a84a32e4f02743fcd6c49a4dd9947d6d2ae957b5bc11be7dfef07f32d729781"
+ },
+ "datasets": {
+  "aurn_pm25": {
+   "n_sensors": 106,
+   "unit_type": "region",
+   "min_sensors": 3,
+   "deploy_start": 1000,
+   "deploy_end": 1012,
+   "n_kept": 12,
+   "excluded": [
+    {
+     "unit_id": "Highland",
+     "n_sensors": 1
+    },
+    {
+     "unit_id": "North East Scotland",
+     "n_sensors": 1
+    },
+    {
+     "unit_id": "North Wales",
+     "n_sensors": 1
+    }
+   ],
+   "npz": "splits_aurn_pm25_cluster_1000-1012.npz",
+   "npz_sha256": "534136b1d9e6d8e9ed9d4bcabcf299de4848286917fa0252ecc5cf3ce3c3ba91",
+   "sec_per_deploy_mean": 0.06155892008124889,
+   "sec_per_deploy_max": 0.0707247499958612
+  }
+ },
+ "units_csv_sha256": "486e088b0f93569623dd9be68f35dbf78f6dbfa7fda8c7f3da9c6d4ed4646499",
+ "created": "2026-11-12T14:08:33+00:00",
+ "argv": [
+  "code/e13_admin.py",
+  "make-splits",
+  "--data-dir",
+  "data_e17/aurn2024",
+  "--out-dir",
+  "splits/e17_conf_aurn2024_admin",
+  "--datasets",
+  "aurn_pm25"
+ ],
+ "sec_total": 0.8182484999997541
+}
